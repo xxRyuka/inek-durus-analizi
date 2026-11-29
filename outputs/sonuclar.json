@@ -1,0 +1,71 @@
+{
+  "dataset_doi": "10.5281/zenodo.20426189",
+  "opencv_version": "4.14.0",
+  "label_order": [
+    "Yatıyor",
+    "Ayakta"
+  ],
+  "record_groups": {
+    "train": [
+      "BarnCam-01-01",
+      "BarnCam-01-03",
+      "BarnCam-01-04",
+      "BarnCam-01-06",
+      "BarnCam-01-07",
+      "BarnCam-01-08",
+      "BarnCam-01-09"
+    ],
+    "validation": [
+      "BarnCam-01-05",
+      "BarnCam-01-10"
+    ],
+    "test": [
+      "BarnCam-01-02",
+      "BarnCam-01-11"
+    ]
+  },
+  "image_counts": {
+    "train": 515,
+    "validation": 112,
+    "test": 142
+  },
+  "train_original_boxes": 6314,
+  "train_samples_with_augmentation": 18942,
+  "validation_macro_f1_by_c": {
+    "0.01": 0.4558530252859723,
+    "0.05": 0.8563478495412699,
+    "0.1": 0.8407573369757294,
+    "0.15": 0.8109614782336361,
+    "0.3": 0.8101716328073049,
+    "1.0": 0.5376961596731586
+  },
+  "selected_c": 0.05,
+  "test": {
+    "accuracy": 0.8095577746077033,
+    "macro_f1": 0.804614601683304,
+    "class_scores": {
+      "Yatıyor": {
+        "precision": 0.784971098265896,
+        "recall": 0.8934210526315789,
+        "f1": 0.8356923076923077,
+        "support": 760
+      },
+      "Ayakta": {
+        "precision": 0.8491620111731844,
+        "recall": 0.7102803738317757,
+        "f1": 0.7735368956743003,
+        "support": 642
+      }
+    },
+    "confusion_matrix": [
+      [
+        679,
+        81
+      ],
+      [
+        186,
+        456
+      ]
+    ]
+  }
+}

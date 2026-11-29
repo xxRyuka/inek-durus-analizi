@@ -1,0 +1,1416 @@
+{
+  "source": "Wikimedia Commons",
+  "downloaded_candidates": 126,
+  "selection": "Her fotoğrafta duruşu görülebilen bir hayvan seçildi. Belirsiz duruşlar, uzak konular, fotoğraf olmayan görseller ve belirgin tekrarlar elendi. Duruş ve kutu koordinatları model çalıştırılmadan önce görsel olarak belirlendi.",
+  "roi_format": "Normalize x1, y1, x2, y2",
+  "classes": [
+    "Yatıyor",
+    "Ayakta"
+  ],
+  "samples": [
+    {
+      "id": "W002",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_H%C3%BCttschlag_05.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Cattle_in_H%C3%BCttschlag_05.jpg/500px-Cattle_in_H%C3%BCttschlag_05.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Cattle_in_H%C3%BCttschlag_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle in Hüttschlag 05.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "flightlog",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.08,
+        0.35,
+        0.54,
+        0.72
+      ]
+    },
+    {
+      "id": "W003",
+      "page": "https://commons.wikimedia.org/wiki/File:2021-07-21_Tierpark_Berlin_187.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/2021-07-21_Tierpark_Berlin_187.jpg/500px-2021-07-21_Tierpark_Berlin_187.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/64/2021-07-21_Tierpark_Berlin_187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2021-07-21 Tierpark Berlin 187.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Geoprofi Lars",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.01,
+        0.09,
+        0.99,
+        0.98
+      ]
+    },
+    {
+      "id": "W004",
+      "page": "https://commons.wikimedia.org/wiki/File:Guiguinto_Municipality_in_Bulacan_10.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Guiguinto_Municipality_in_Bulacan_10.jpg/500px-Guiguinto_Municipality_in_Bulacan_10.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Guiguinto_Municipality_in_Bulacan_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Guiguinto Municipality in Bulacan 10.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "SwarmCheng",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.05,
+        0.13,
+        0.77,
+        0.65
+      ]
+    },
+    {
+      "id": "W005",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_Austria_4.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cattle_in_Austria_4.jpg/500px-Cattle_in_Austria_4.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Cattle_in_Austria_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle in Austria 4.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.06,
+        0.18,
+        0.85,
+        0.87
+      ]
+    },
+    {
+      "id": "W006",
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_at_the_Doorwerth_heather_Park,_to_keep_the_vegetation_short_and_to_give_the_heather_possibilities_to_grow_-_panoramio.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Cows_at_the_Doorwerth_heather_Park%2C_to_keep_the_vegetation_short_and_to_give_the_heather_possibilities_to_grow_-_panoramio.jpg/500px-Cows_at_the_Doorwerth_heather_Park%2C_to_keep_the_vegetation_short_and_to_give_the_heather_possibilities_to_grow_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/98/Cows_at_the_Doorwerth_heather_Park%2C_to_keep_the_vegetation_short_and_to_give_the_heather_possibilities_to_grow_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cows at the Doorwerth heather Park, to keep the vegetation short and to give the heather possibilities to grow - panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Henk Monster",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.12,
+        0.52,
+        0.49,
+        0.89
+      ]
+    },
+    {
+      "id": "W007",
+      "page": "https://commons.wikimedia.org/wiki/File:Desierto_de_Tar_(2002)_04.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Desierto_de_Tar_%282002%29_04.jpg/500px-Desierto_de_Tar_%282002%29_04.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/96/Desierto_de_Tar_%282002%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Desierto de Tar (2002) 04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "LBM1948",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.36,
+        0.69,
+        0.68,
+        0.98
+      ]
+    },
+    {
+      "id": "W009",
+      "page": "https://commons.wikimedia.org/wiki/File:Cortina_(50162449076).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cortina_%2850162449076%29.jpg/500px-Cortina_%2850162449076%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Cortina_%2850162449076%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cortina (50162449076).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Luca Sartoni from Vienna, Austria",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.31,
+        0.19,
+        0.97,
+        0.97
+      ]
+    },
+    {
+      "id": "W010",
+      "page": "https://commons.wikimedia.org/wiki/File:Calving_in_Laos_(6_of_9).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Calving_in_Laos_%286_of_9%29.jpg/500px-Calving_in_Laos_%286_of_9%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Calving_in_Laos_%286_of_9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Calving in Laos (6 of 9).jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Basile Morin",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.23,
+        0.29,
+        0.99,
+        0.89
+      ]
+    },
+    {
+      "id": "W012",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_Austria_3.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Cattle_in_Austria_3.jpg/500px-Cattle_in_Austria_3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/91/Cattle_in_Austria_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle in Austria 3.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.04,
+        0.51,
+        0.34,
+        0.81
+      ]
+    },
+    {
+      "id": "W013",
+      "page": "https://commons.wikimedia.org/wiki/File:Braunvieh_Kuh_liegend.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Braunvieh_Kuh_liegend.JPG/500px-Braunvieh_Kuh_liegend.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Braunvieh_Kuh_liegend.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Braunvieh Kuh liegend.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.21,
+        0.93,
+        0.88
+      ]
+    },
+    {
+      "id": "W014",
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_in_Gyumri.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cows_in_Gyumri.jpg/500px-Cows_in_Gyumri.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cows_in_Gyumri.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cows in Gyumri.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.48,
+        0.46,
+        0.99,
+        0.91
+      ]
+    },
+    {
+      "id": "W016",
+      "page": "https://commons.wikimedia.org/wiki/File:2021-07-21_Tierpark_Berlin_188.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/2021-07-21_Tierpark_Berlin_188.jpg/500px-2021-07-21_Tierpark_Berlin_188.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1f/2021-07-21_Tierpark_Berlin_188.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2021-07-21 Tierpark Berlin 188.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Geoprofi Lars",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.17,
+        0.26,
+        0.84,
+        0.88
+      ]
+    },
+    {
+      "id": "W017",
+      "page": "https://commons.wikimedia.org/wiki/File:Berlin_Tierpark_lub_2025-09-13_img19_Fj%C3%A4ll-Rind.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Berlin_Tierpark_lub_2025-09-13_img19_Fj%C3%A4ll-Rind.jpg/500px-Berlin_Tierpark_lub_2025-09-13_img19_Fj%C3%A4ll-Rind.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Berlin_Tierpark_lub_2025-09-13_img19_Fj%C3%A4ll-Rind.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Berlin Tierpark lub 2025-09-13 img19 Fjäll-Rind.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Lukas Beck",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.26,
+        0.28,
+        0.78,
+        0.75
+      ]
+    },
+    {
+      "id": "W018",
+      "page": "https://commons.wikimedia.org/wiki/File:Brown_calves.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Brown_calves.jpg/500px-Brown_calves.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Brown_calves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Brown calves.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.15,
+        0.77,
+        0.97
+      ]
+    },
+    {
+      "id": "W019",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_on_Tux_Alps.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Cattle_on_Tux_Alps.jpg/500px-Cattle_on_Tux_Alps.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Cattle_on_Tux_Alps.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle on Tux Alps.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.66,
+        0.54,
+        0.99,
+        0.96
+      ]
+    },
+    {
+      "id": "W021",
+      "page": "https://commons.wikimedia.org/wiki/File:Cow._Mordovia._Russia._%D0%A2%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%BA._%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B8%D1%8F._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_-_panoramio.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Cow._Mordovia._Russia._%D0%A2%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%BA._%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B8%D1%8F._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_-_panoramio.jpg/500px-Cow._Mordovia._Russia._%D0%A2%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%BA._%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B8%D1%8F._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Cow._Mordovia._Russia._%D0%A2%D0%B5%D0%BB%D0%B5%D0%BD%D0%BE%D0%BA._%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D0%B8%D1%8F._%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cow. Mordovia. Russia. Теленок. Мордовия. Россия - panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "kikiwis",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.17,
+        0.16,
+        0.84,
+        0.88
+      ]
+    },
+    {
+      "id": "W022",
+      "page": "https://commons.wikimedia.org/wiki/File:2019-06-23_Kalb_in_Bayern.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/2019-06-23_Kalb_in_Bayern.jpg/500px-2019-06-23_Kalb_in_Bayern.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1a/2019-06-23_Kalb_in_Bayern.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2019-06-23 Kalb in Bayern.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Geoprofi Lars",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.17,
+        0.1,
+        0.84,
+        0.91
+      ]
+    },
+    {
+      "id": "W023",
+      "page": "https://commons.wikimedia.org/wiki/File:Calving_in_Laos_(5_of_9).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Calving_in_Laos_%285_of_9%29.jpg/500px-Calving_in_Laos_%285_of_9%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/46/Calving_in_Laos_%285_of_9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Calving in Laos (5 of 9).jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Basile Morin",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.28,
+        0.32,
+        0.81,
+        0.81
+      ]
+    },
+    {
+      "id": "W024",
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_poblado_de_Huanaspampa_04.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Centro_poblado_de_Huanaspampa_04.jpg/500px-Centro_poblado_de_Huanaspampa_04.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Centro_poblado_de_Huanaspampa_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Centro poblado de Huanaspampa 04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Shitvia",
+      "category": "Lying cattle",
+      "class_id": 1,
+      "roi": [
+        0.01,
+        0.54,
+        0.39,
+        0.79
+      ]
+    },
+    {
+      "id": "W025",
+      "page": "https://commons.wikimedia.org/wiki/File:G%C3%B6rlitz_-_Tierpark_-_Calf_01_ies.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/G%C3%B6rlitz_-_Tierpark_-_Calf_01_ies.jpg/500px-G%C3%B6rlitz_-_Tierpark_-_Calf_01_ies.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7e/G%C3%B6rlitz_-_Tierpark_-_Calf_01_ies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Görlitz - Tierpark - Calf 01 ies.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Frank Vincentz",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.1,
+        0.17,
+        0.96,
+        0.91
+      ]
+    },
+    {
+      "id": "W027",
+      "page": "https://commons.wikimedia.org/wiki/File:Cow_(8071543228).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Cow_%288071543228%29.jpg/500px-Cow_%288071543228%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Cow_%288071543228%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cow (8071543228).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Martin Abegglen from Bern, Switzerland",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.06,
+        0.79,
+        0.98
+      ]
+    },
+    {
+      "id": "W028",
+      "page": "https://commons.wikimedia.org/wiki/File:2012-07-13_Zoo_Rostock_25.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2012-07-13_Zoo_Rostock_25.jpg/500px-2012-07-13_Zoo_Rostock_25.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2012-07-13_Zoo_Rostock_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2012-07-13 Zoo Rostock 25.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Meine Mutter (Erlaubnis liegt vor)",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.16,
+        0.31,
+        0.59,
+        0.9
+      ]
+    },
+    {
+      "id": "W032",
+      "page": "https://commons.wikimedia.org/wiki/File:Highland_cattle_calf.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Highland_cattle_calf.jpg/500px-Highland_cattle_calf.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Highland_cattle_calf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Highland cattle calf.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.12,
+        0.26,
+        0.89,
+        0.81
+      ]
+    },
+    {
+      "id": "W033",
+      "page": "https://commons.wikimedia.org/wiki/File:Coo.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Coo.jpg/500px-Coo.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/43/Coo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Coo.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Hellinterface",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.05,
+        0.22,
+        0.87,
+        0.78
+      ]
+    },
+    {
+      "id": "W034",
+      "page": "https://commons.wikimedia.org/wiki/File:Brown_calf_lying_in_the_countryside_of_Don_Det_Laos.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Brown_calf_lying_in_the_countryside_of_Don_Det_Laos.jpg/500px-Brown_calf_lying_in_the_countryside_of_Don_Det_Laos.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Brown_calf_lying_in_the_countryside_of_Don_Det_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Brown calf lying in the countryside of Don Det Laos.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Basile Morin",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.12,
+        0.1,
+        0.91,
+        0.93
+      ]
+    },
+    {
+      "id": "W035",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_Georgia.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Cattle_in_Georgia.jpg/500px-Cattle_in_Georgia.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/35/Cattle_in_Georgia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle in Georgia.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.32,
+        0.6,
+        0.94
+      ]
+    },
+    {
+      "id": "W041",
+      "page": "https://commons.wikimedia.org/wiki/File:26759_Hinte,_Germany_-_panoramio_(1).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/26759_Hinte%2C_Germany_-_panoramio_%281%29.jpg/500px-26759_Hinte%2C_Germany_-_panoramio_%281%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a1/26759_Hinte%2C_Germany_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:26759 Hinte, Germany - panoramio (1).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Foto Fitti",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.53,
+        0.65,
+        0.95,
+        0.96
+      ]
+    },
+    {
+      "id": "W043",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_in_Austria_2.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Cattle_in_Austria_2.jpg/500px-Cattle_in_Austria_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cattle_in_Austria_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle in Austria 2.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.11,
+        0.19,
+        0.92,
+        0.81
+      ]
+    },
+    {
+      "id": "W044",
+      "page": "https://commons.wikimedia.org/wiki/File:006548_-_Vacas.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/006548_-_Vacas.jpg/500px-006548_-_Vacas.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9a/006548_-_Vacas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:006548 - Vacas.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "M.Peinado  M.Peinado",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.12,
+        0.37,
+        0.96,
+        0.97
+      ]
+    },
+    {
+      "id": "W045",
+      "page": "https://commons.wikimedia.org/wiki/File:Cow_on_Seebenalm.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Cow_on_Seebenalm.jpg/500px-Cow_on_Seebenalm.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Cow_on_Seebenalm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cow on Seebenalm.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tiia Monto",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.28,
+        0.49,
+        0.74,
+        0.97
+      ]
+    },
+    {
+      "id": "W046",
+      "page": "https://commons.wikimedia.org/wiki/File:9681_Ranum,_Denmark_-_panoramio_(7).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/9681_Ranum%2C_Denmark_-_panoramio_%287%29.jpg/500px-9681_Ranum%2C_Denmark_-_panoramio_%287%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/9681_Ranum%2C_Denmark_-_panoramio_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:9681 Ranum, Denmark - panoramio (7).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Lars Vad",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.48,
+        0.5,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "W047",
+      "page": "https://commons.wikimedia.org/wiki/File:Grown-up_Scottish_cows_at_Deelerwoud,_as_spotted_very_often_when_walking_there_-_panoramio.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Grown-up_Scottish_cows_at_Deelerwoud%2C_as_spotted_very_often_when_walking_there_-_panoramio.jpg/500px-Grown-up_Scottish_cows_at_Deelerwoud%2C_as_spotted_very_often_when_walking_there_-_panoramio.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/99/Grown-up_Scottish_cows_at_Deelerwoud%2C_as_spotted_very_often_when_walking_there_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Grown-up Scottish cows at Deelerwoud, as spotted very often when walking there - panoramio.jpg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Henk Monster",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.08,
+        0.39,
+        0.58,
+        0.83
+      ]
+    },
+    {
+      "id": "W048",
+      "page": "https://commons.wikimedia.org/wiki/File:Bos_taurus_(Torrestio).001_-_San_Emiliano_(Leon).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Bos_taurus_%28Torrestio%29.001_-_San_Emiliano_%28Leon%29.jpg/500px-Bos_taurus_%28Torrestio%29.001_-_San_Emiliano_%28Leon%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bos_taurus_%28Torrestio%29.001_-_San_Emiliano_%28Leon%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bos taurus (Torrestio).001 - San Emiliano (Leon).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Drow male",
+      "category": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.1,
+        0.43,
+        0.57,
+        0.85
+      ]
+    },
+    {
+      "id": "W049",
+      "page": "https://commons.wikimedia.org/wiki/File:Cow_3.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Cow_3.JPG/500px-Cow_3.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/83/Cow_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cow 3.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tael",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.05,
+        1.0,
+        0.97
+      ]
+    },
+    {
+      "id": "W050",
+      "page": "https://commons.wikimedia.org/wiki/File:Aubrac_et_son_veau.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Aubrac_et_son_veau.jpg/500px-Aubrac_et_son_veau.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Aubrac_et_son_veau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Aubrac et son veau.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Flaurentine",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.13,
+        0.24,
+        0.64,
+        0.7
+      ]
+    },
+    {
+      "id": "W051",
+      "page": "https://commons.wikimedia.org/wiki/File:Barcaggio_plage,_touristes_et_bovins.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Barcaggio_plage%2C_touristes_et_bovins.jpg/500px-Barcaggio_plage%2C_touristes_et_bovins.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/51/Barcaggio_plage%2C_touristes_et_bovins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Barcaggio plage, touristes et bovins.jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "luiginter",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.24,
+        0.64,
+        0.96
+      ]
+    },
+    {
+      "id": "W053",
+      "page": "https://commons.wikimedia.org/wiki/File:Bison_bonasus_K%C3%BChe_mit_Jungtier.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Bison_bonasus_K%C3%BChe_mit_Jungtier.JPG/500px-Bison_bonasus_K%C3%BChe_mit_Jungtier.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Bison_bonasus_K%C3%BChe_mit_Jungtier.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bison bonasus Kühe mit Jungtier.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.01,
+        0.37,
+        0.92,
+        0.89
+      ]
+    },
+    {
+      "id": "W054",
+      "page": "https://commons.wikimedia.org/wiki/File:CH_cow_2.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/CH_cow_2.jpg/500px-CH_cow_2.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fb/CH_cow_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:CH cow 2.jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "artist": "Daniel Schwen",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.06,
+        0.49,
+        0.85,
+        0.94
+      ]
+    },
+    {
+      "id": "W056",
+      "page": "https://commons.wikimedia.org/wiki/File:Bollingen_IMG_9571.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bollingen_IMG_9571.JPG/500px-Bollingen_IMG_9571.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bollingen_IMG_9571.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bollingen IMG 9571.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Roland zh",
+      "category": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.06,
+        0.35,
+        0.89,
+        0.9
+      ]
+    },
+    {
+      "id": "W060",
+      "page": "https://commons.wikimedia.org/wiki/File:Bull_grazing_Progardes_Desmanthus_cv_JCU_6.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Bull_grazing_Progardes_Desmanthus_cv_JCU_6.jpg/500px-Bull_grazing_Progardes_Desmanthus_cv_JCU_6.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bull_grazing_Progardes_Desmanthus_cv_JCU_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bull grazing Progardes Desmanthus cv JCU 6.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Btcpg",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.03,
+        0.0,
+        0.73,
+        0.87
+      ]
+    },
+    {
+      "id": "W061",
+      "page": "https://commons.wikimedia.org/wiki/File:2019-06-30_Heiterwanger_See_Tirol_15.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2019-06-30_Heiterwanger_See_Tirol_15.jpg/500px-2019-06-30_Heiterwanger_See_Tirol_15.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/2019-06-30_Heiterwanger_See_Tirol_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2019-06-30 Heiterwanger See Tirol 15.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Geoprofi Lars",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.08,
+        0.23,
+        0.51,
+        0.91
+      ]
+    },
+    {
+      "id": "W062",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Veau_03.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Alb%C3%A8res_-_Veau_03.jpg/500px-Alb%C3%A8res_-_Veau_03.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Alb%C3%A8res_-_Veau_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Albères - Veau 03.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Tylwyth Eldar",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.08,
+        0.11,
+        0.74,
+        0.9
+      ]
+    },
+    {
+      "id": "W065",
+      "page": "https://commons.wikimedia.org/wiki/File:Bovinos_pastando.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Bovinos_pastando.jpg/500px-Bovinos_pastando.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bovinos_pastando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bovinos pastando.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Juan Emilio Prades Bel",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.27,
+        0.47,
+        0.62,
+        0.83
+      ]
+    },
+    {
+      "id": "W066",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Veau_05.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Alb%C3%A8res_-_Veau_05.jpg/500px-Alb%C3%A8res_-_Veau_05.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Alb%C3%A8res_-_Veau_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Albères - Veau 05.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Tylwyth Eldar",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.16,
+        0.1,
+        0.81,
+        0.88
+      ]
+    },
+    {
+      "id": "W069",
+      "page": "https://commons.wikimedia.org/wiki/File:Benkid77_Grin_Low_4_080809.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Benkid77_Grin_Low_4_080809.JPG/500px-Benkid77_Grin_Low_4_080809.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/72/Benkid77_Grin_Low_4_080809.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Benkid77 Grin Low 4 080809.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Rept0n1x",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.36,
+        0.46,
+        0.57,
+        0.77
+      ]
+    },
+    {
+      "id": "W070",
+      "page": "https://commons.wikimedia.org/wiki/File:Belted_Galloway_Cattle_Grazing_In_Pasture.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Belted_Galloway_Cattle_Grazing_In_Pasture.jpg/500px-Belted_Galloway_Cattle_Grazing_In_Pasture.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Belted_Galloway_Cattle_Grazing_In_Pasture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Belted Galloway Cattle Grazing In Pasture.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Midget Skeeter",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.31,
+        0.06,
+        0.69,
+        0.66
+      ]
+    },
+    {
+      "id": "W071",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Vache_04.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Alb%C3%A8res_-_Vache_04.jpg/500px-Alb%C3%A8res_-_Vache_04.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/95/Alb%C3%A8res_-_Vache_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Albères - Vache 04.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Tylwyth Eldar",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.28,
+        0.14,
+        0.73,
+        0.96
+      ]
+    },
+    {
+      "id": "W076",
+      "page": "https://commons.wikimedia.org/wiki/File:CATTLE_GRAZING.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CATTLE_GRAZING.jpg/500px-CATTLE_GRAZING.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fc/CATTLE_GRAZING.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:CATTLE GRAZING.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "T.K. Naliaka",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.06,
+        0.48,
+        0.95,
+        0.99
+      ]
+    },
+    {
+      "id": "W079",
+      "page": "https://commons.wikimedia.org/wiki/File:Bull_in_the_pasture_near_Santa_Fe.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Bull_in_the_pasture_near_Santa_Fe.jpg/500px-Bull_in_the_pasture_near_Santa_Fe.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/05/Bull_in_the_pasture_near_Santa_Fe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bull in the pasture near Santa Fe.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "FranHogan",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.16,
+        0.18,
+        0.74,
+        0.77
+      ]
+    },
+    {
+      "id": "W080",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_Bos_Taurus.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cattle_Bos_Taurus.jpg/500px-Cattle_Bos_Taurus.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/52/Cattle_Bos_Taurus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cattle Bos Taurus.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Bramans",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.18,
+        0.04,
+        0.75,
+        0.93
+      ]
+    },
+    {
+      "id": "W081",
+      "page": "https://commons.wikimedia.org/wiki/File:Campo_Imperatore.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Campo_Imperatore.jpg/500px-Campo_Imperatore.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/6/69/Campo_Imperatore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Campo Imperatore.jpg",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+      "artist": "Original uploader was MGerety at en.wikipedia",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.12,
+        0.5,
+        0.35,
+        0.96
+      ]
+    },
+    {
+      "id": "W082",
+      "page": "https://commons.wikimedia.org/wiki/File:Campo_Imperatore_15(RaBoe).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Campo_Imperatore_15%28RaBoe%29.jpg/500px-Campo_Imperatore_15%28RaBoe%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Campo_Imperatore_15%28RaBoe%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Campo Imperatore 15(RaBoe).jpg",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Ra Boe",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.03,
+        0.4,
+        0.54,
+        0.91
+      ]
+    },
+    {
+      "id": "W089",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Vache_02.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Alb%C3%A8res_-_Vache_02.jpg/500px-Alb%C3%A8res_-_Vache_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Alb%C3%A8res_-_Vache_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Albères - Vache 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Tylwyth Eldar",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.2,
+        0.0,
+        1.0,
+        0.9
+      ]
+    },
+    {
+      "id": "W090",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Vache_06.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Alb%C3%A8res_-_Vache_06.jpg/500px-Alb%C3%A8res_-_Vache_06.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Alb%C3%A8res_-_Vache_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Albères - Vache 06.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Tylwyth Eldar",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.02,
+        0.14,
+        0.92,
+        0.83
+      ]
+    },
+    {
+      "id": "W092",
+      "page": "https://commons.wikimedia.org/wiki/File:A_picture_of_cattle_grazing_on_a_field.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/A_picture_of_cattle_grazing_on_a_field.jpg/500px-A_picture_of_cattle_grazing_on_a_field.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/3a/A_picture_of_cattle_grazing_on_a_field.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A picture of cattle grazing on a field.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Nii Quaye",
+      "category": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.6,
+        0.49,
+        0.96,
+        0.82
+      ]
+    },
+    {
+      "id": "W095",
+      "page": "https://commons.wikimedia.org/wiki/File:A_cow_living_in_Gediz_Delta.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/A_cow_living_in_Gediz_Delta.jpg/500px-A_cow_living_in_Gediz_Delta.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9e/A_cow_living_in_Gediz_Delta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A cow living in Gediz Delta.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Emoboy1331",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.35,
+        0.42,
+        0.67,
+        0.73
+      ]
+    },
+    {
+      "id": "W096",
+      "page": "https://commons.wikimedia.org/wiki/File:20211007_vache_sauzaie17_8233.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/20211007_vache_sauzaie17_8233.jpg/500px-20211007_vache_sauzaie17_8233.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f9/20211007_vache_sauzaie17_8233.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:20211007 vache sauzaie17 8233.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Greenbox",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.13,
+        0.16,
+        0.89,
+        0.95
+      ]
+    },
+    {
+      "id": "W098",
+      "page": "https://commons.wikimedia.org/wiki/File:2023_Wisconsin_State_Fair_65_(Dairy_Lane--cows).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/2023_Wisconsin_State_Fair_65_%28Dairy_Lane--cows%29.jpg/500px-2023_Wisconsin_State_Fair_65_%28Dairy_Lane--cows%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/56/2023_Wisconsin_State_Fair_65_%28Dairy_Lane--cows%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2023 Wisconsin State Fair 65 (Dairy Lane--cows).jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael Barera",
+      "category": "Cows",
+      "class_id": 0,
+      "roi": [
+        0.58,
+        0.37,
+        0.98,
+        0.9
+      ]
+    },
+    {
+      "id": "W100",
+      "page": "https://commons.wikimedia.org/wiki/File:A7403779.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/A7403779.jpg/500px-A7403779.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fa/A7403779.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A7403779.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Astrid Prévost",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.24,
+        0.19,
+        0.86,
+        0.95
+      ]
+    },
+    {
+      "id": "W101",
+      "page": "https://commons.wikimedia.org/wiki/File:2017_09_08-21.29.01.607-CDT.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2017_09_08-21.29.01.607-CDT.jpg/500px-2017_09_08-21.29.01.607-CDT.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/2017_09_08-21.29.01.607-CDT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2017 09 08-21.29.01.607-CDT.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Sierra National Forest, United States Forest Service",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.63,
+        0.26,
+        0.95,
+        0.9
+      ]
+    },
+    {
+      "id": "W102",
+      "page": "https://commons.wikimedia.org/wiki/File:A_cow_-_Turiec-_Slovakia_02.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/A_cow_-_Turiec-_Slovakia_02.jpg/500px-A_cow_-_Turiec-_Slovakia_02.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/A_cow_-_Turiec-_Slovakia_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A cow - Turiec- Slovakia 02.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oto Zapletal",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.1,
+        0.19,
+        0.91,
+        0.92
+      ]
+    },
+    {
+      "id": "W103",
+      "page": "https://commons.wikimedia.org/wiki/File:A_healthy_cow.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/A_healthy_cow.jpg/500px-A_healthy_cow.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d2/A_healthy_cow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A healthy cow.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Jeya.s1997",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.11,
+        0.23,
+        0.94,
+        0.94
+      ]
+    },
+    {
+      "id": "W105",
+      "page": "https://commons.wikimedia.org/wiki/File:20150730-P7300908.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/20150730-P7300908.jpg/500px-20150730-P7300908.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/af/20150730-P7300908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:20150730-P7300908.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Joshuay04",
+      "category": "Cows",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.14,
+        0.93,
+        0.93
+      ]
+    },
+    {
+      "id": "W106",
+      "page": "https://commons.wikimedia.org/wiki/File:20230905-USDA-OC-PSD-0278_Agriculture_in_the_United_States_(United_States_Department_of_Agriculture)_USDA_images.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/20230905-USDA-OC-PSD-0278_Agriculture_in_the_United_States_%28United_States_Department_of_Agriculture%29_USDA_images.jpg/500px-20230905-USDA-OC-PSD-0278_Agriculture_in_the_United_States_%28United_States_Department_of_Agriculture%29_USDA_images.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/20230905-USDA-OC-PSD-0278_Agriculture_in_the_United_States_%28United_States_Department_of_Agriculture%29_USDA_images.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:20230905-USDA-OC-PSD-0278 Agriculture in the United States (United States Department of Agriculture) USDA images.jpg",
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "USDAgov",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.24,
+        0.32,
+        0.7,
+        0.82
+      ]
+    },
+    {
+      "id": "W107",
+      "page": "https://commons.wikimedia.org/wiki/File:500px_photo_(140362265).jpeg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/500px_photo_%28140362265%29.jpeg/500px-500px_photo_%28140362265%29.jpeg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e6/500px_photo_%28140362265%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:500px photo (140362265).jpeg",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "J Doll",
+      "category": "Cows",
+      "class_id": 0,
+      "roi": [
+        0.43,
+        0.43,
+        0.78,
+        0.77
+      ]
+    },
+    {
+      "id": "W108",
+      "page": "https://commons.wikimedia.org/wiki/File:A_cowboy%27s_work_is_never_done_-_Flickr_-_marneejill.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/A_cowboy%27s_work_is_never_done_-_Flickr_-_marneejill.jpg/500px-A_cowboy%27s_work_is_never_done_-_Flickr_-_marneejill.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/34/A_cowboy%27s_work_is_never_done_-_Flickr_-_marneejill.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A cowboy's work is never done - Flickr - marneejill.jpg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "marneejill from Canada",
+      "category": "Cows",
+      "class_id": 0,
+      "roi": [
+        0.36,
+        0.57,
+        0.68,
+        0.92
+      ]
+    },
+    {
+      "id": "W110",
+      "page": "https://commons.wikimedia.org/wiki/File:A_cow_at_Odem_Forest_Reserve.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/A_cow_at_Odem_Forest_Reserve.JPG/500px-A_cow_at_Odem_Forest_Reserve.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/A_cow_at_Odem_Forest_Reserve.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:A cow at Odem Forest Reserve.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Ronen Rothfarb",
+      "category": "Cows",
+      "class_id": 1,
+      "roi": [
+        0.45,
+        0.15,
+        0.85,
+        0.95
+      ]
+    },
+    {
+      "id": "W113",
+      "page": "https://commons.wikimedia.org/wiki/File:Herde_Charolais_2011.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Herde_Charolais_2011.JPG/500px-Herde_Charolais_2011.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/86/Herde_Charolais_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Herde Charolais 2011.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.03,
+        0.57,
+        0.36,
+        0.98
+      ]
+    },
+    {
+      "id": "W114",
+      "page": "https://commons.wikimedia.org/wiki/File:Cow_and_Coyote_(2066553400).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Cow_and_Coyote_%282066553400%29.jpg/500px-Cow_and_Coyote_%282066553400%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cow_and_Coyote_%282066553400%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Cow and Coyote (2066553400).jpg",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "John Morgan from Walnut Creek, CA, USA",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.15,
+        0.17,
+        0.92,
+        0.92
+      ]
+    },
+    {
+      "id": "W115",
+      "page": "https://commons.wikimedia.org/wiki/File:Charolais_mit_K%C3%A4lbern_2011.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Charolais_mit_K%C3%A4lbern_2011.JPG/500px-Charolais_mit_K%C3%A4lbern_2011.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/04/Charolais_mit_K%C3%A4lbern_2011.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Charolais mit Kälbern 2011.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.36,
+        0.39,
+        0.99,
+        0.92
+      ]
+    },
+    {
+      "id": "W116",
+      "page": "https://commons.wikimedia.org/wiki/File:Bos_taurus_DT_-I_Chontal-_(21848403566).jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Bos_taurus_DT_-I_Chontal-_%2821848403566%29.jpg/500px-Bos_taurus_DT_-I_Chontal-_%2821848403566%29.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Bos_taurus_DT_-I_Chontal-_%2821848403566%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Bos taurus DT -I Chontal- (21848403566).jpg",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Diego Tirira from Quito, Ecuador",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.57,
+        0.36,
+        1.0,
+        0.91
+      ]
+    },
+    {
+      "id": "W117",
+      "page": "https://commons.wikimedia.org/wiki/File:Stier_Charolais_Linnenbach.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Stier_Charolais_Linnenbach.JPG/500px-Stier_Charolais_Linnenbach.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Stier_Charolais_Linnenbach.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Stier Charolais Linnenbach.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.23,
+        0.17,
+        0.98,
+        0.76
+      ]
+    },
+    {
+      "id": "W118",
+      "page": "https://commons.wikimedia.org/wiki/File:Kr%C3%A4ftige_Milchkuh.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Kr%C3%A4ftige_Milchkuh.JPG/500px-Kr%C3%A4ftige_Milchkuh.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Kr%C3%A4ftige_Milchkuh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Kräftige Milchkuh.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.06,
+        0.07,
+        0.97,
+        0.99
+      ]
+    },
+    {
+      "id": "W121",
+      "page": "https://commons.wikimedia.org/wiki/File:Abbildz%C3%BCchtung_des_Auerochsen_Wildpark_Rheing%C3%B6nheim.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Abbildz%C3%BCchtung_des_Auerochsen_Wildpark_Rheing%C3%B6nheim.JPG/500px-Abbildz%C3%BCchtung_des_Auerochsen_Wildpark_Rheing%C3%B6nheim.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/4/45/Abbildz%C3%BCchtung_des_Auerochsen_Wildpark_Rheing%C3%B6nheim.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Abbildzüchtung des Auerochsen Wildpark Rheingönheim.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.06,
+        0.18,
+        0.7,
+        0.8
+      ]
+    },
+    {
+      "id": "W122",
+      "page": "https://commons.wikimedia.org/wiki/File:2021-07-03_Wehrheim_Milchkuh_28.jpg",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/2021-07-03_Wehrheim_Milchkuh_28.jpg/500px-2021-07-03_Wehrheim_Milchkuh_28.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e8/2021-07-03_Wehrheim_Milchkuh_28.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:2021-07-03 Wehrheim Milchkuh 28.jpg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Geoprofi Lars",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.12,
+        0.08,
+        0.9,
+        0.98
+      ]
+    },
+    {
+      "id": "W123",
+      "page": "https://commons.wikimedia.org/wiki/File:Braunvieh_2009.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Braunvieh_2009.JPG/500px-Braunvieh_2009.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/82/Braunvieh_2009.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Braunvieh 2009.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.01,
+        0.14,
+        0.95,
+        0.89
+      ]
+    },
+    {
+      "id": "W124",
+      "page": "https://commons.wikimedia.org/wiki/File:Charolais_Stier_davor_Kalb_im_Gras.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Charolais_Stier_davor_Kalb_im_Gras.JPG/500px-Charolais_Stier_davor_Kalb_im_Gras.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/09/Charolais_Stier_davor_Kalb_im_Gras.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Charolais Stier davor Kalb im Gras.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.16,
+        0.18,
+        0.94,
+        0.84
+      ]
+    },
+    {
+      "id": "W126",
+      "page": "https://commons.wikimedia.org/wiki/File:Sich_leckende_Milchkuh.JPG",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Sich_leckende_Milchkuh.JPG/500px-Sich_leckende_Milchkuh.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sich_leckende_Milchkuh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "title": "File:Sich leckende Milchkuh.JPG",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "4028mdk09",
+      "category": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.25,
+        0.11,
+        0.96,
+        0.96
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+/.venv/
+/data/
+/build/
+/dist/
+/InekDurusAnalizi.spec
+__pycache__/
+*.pyc

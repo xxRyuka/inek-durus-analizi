@@ -1,0 +1,795 @@
+{
+  "source": "Wikimedia Commons",
+  "downloaded_candidates": 126,
+  "evaluated_photos": 78,
+  "scores": {
+    "seçili bölge": {
+      "accuracy": 0.7564102564102564,
+      "macro_f1": 0.7514673821901727,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.7446808510638298,
+          "recall": 0.8333333333333334,
+          "f1": 0.7865168539325843,
+          "support": 42
+        },
+        "Ayakta": {
+          "precision": 0.7741935483870968,
+          "recall": 0.6666666666666666,
+          "f1": 0.7164179104477612,
+          "support": 36
+        }
+      },
+      "confusion_matrix": [
+        [
+          35,
+          7
+        ],
+        [
+          12,
+          24
+        ]
+      ]
+    },
+    "geniş bölge": {
+      "accuracy": 0.7564102564102564,
+      "macro_f1": 0.7470558115719406,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.7254901960784313,
+          "recall": 0.8809523809523809,
+          "f1": 0.7956989247311828,
+          "support": 42
+        },
+        "Ayakta": {
+          "precision": 0.8148148148148148,
+          "recall": 0.6111111111111112,
+          "f1": 0.6984126984126984,
+          "support": 36
+        }
+      },
+      "confusion_matrix": [
+        [
+          37,
+          5
+        ],
+        [
+          14,
+          22
+        ]
+      ]
+    },
+    "tam kare": {
+      "accuracy": 0.717948717948718,
+      "macro_f1": 0.6884531590413943,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.6666666666666666,
+          "recall": 0.9523809523809523,
+          "f1": 0.7843137254901961,
+          "support": 42
+        },
+        "Ayakta": {
+          "precision": 0.8888888888888888,
+          "recall": 0.4444444444444444,
+          "f1": 0.5925925925925926,
+          "support": 36
+        }
+      },
+      "confusion_matrix": [
+        [
+          40,
+          2
+        ],
+        [
+          20,
+          16
+        ]
+      ]
+    }
+  },
+  "samples": [
+    {
+      "id": "W002",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W003",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W004",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W005",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W006",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W007",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W009",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W010",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W012",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W013",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W014",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W016",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W017",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W018",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W019",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W021",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W022",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W023",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W024",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W025",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W027",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W028",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W032",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W033",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W034",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W035",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W041",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W043",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W044",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W045",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W046",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W047",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W048",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W049",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W050",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W051",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W053",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W054",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W056",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W060",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W061",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W062",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W065",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W066",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W069",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W070",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W071",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W076",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W079",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W080",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W081",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W082",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W089",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W090",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W092",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W095",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W096",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W098",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W100",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W101",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W102",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W103",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W105",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W106",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W107",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W108",
+      "expected": "Yatıyor",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W110",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W113",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W114",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W115",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W116",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W117",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W118",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W121",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W122",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Yatıyor",
+        "tam kare": "Yatıyor"
+      }
+    },
+    {
+      "id": "W123",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W124",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Ayakta",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Ayakta"
+      }
+    },
+    {
+      "id": "W126",
+      "expected": "Ayakta",
+      "predictions": {
+        "seçili bölge": "Yatıyor",
+        "geniş bölge": "Ayakta",
+        "tam kare": "Yatıyor"
+      }
+    }
+  ]
+}

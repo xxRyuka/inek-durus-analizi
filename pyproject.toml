@@ -1,0 +1,8 @@
+[project]
+name = "inek-durus-analizi"
+version = "1.0.0"
+requires-python = ">=3.11,<3.15"
+dependencies = [
+    "numpy>=2,<3",
+    "opencv-python>=4.12,<5",
+]
