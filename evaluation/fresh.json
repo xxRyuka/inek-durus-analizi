@@ -1,0 +1,1758 @@
+{
+  "source": "Wikimedia Commons",
+  "downloaded_candidates": 193,
+  "selection": "Her fotoğrafta bir sığırın duruşu ve kutusu, sonuçlara bakılmadan önce görsel olarak işaretlendi. Sanat eserleri, belirsiz veya çok uzak vakalar ve bariz tekrarlar elendi.",
+  "roi_format": "Normalize x1, y1, x2, y2",
+  "classes": [
+    "Yatıyor",
+    "Ayakta"
+  ],
+  "samples": [
+    {
+      "id": "N001",
+      "title": "File:Bull in a farm in Gujarat, India.jpg",
+      "artist": "RndmCrs",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Bull_in_a_farm_in_Gujarat%2C_India.jpg/500px-Bull_in_a_farm_in_Gujarat%2C_India.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bull_in_a_farm_in_Gujarat,_India.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.2,
+        0.4,
+        0.83,
+        0.78
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N003",
+      "title": "File:Bos frontalis gaurus.jpg",
+      "artist": "This illustration was made by Citron\nYou must credit this : Citron / CC-BY-SA-3.0",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bos_frontalis_gaurus.jpg/500px-Bos_frontalis_gaurus.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bos_frontalis_gaurus.jpg",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.25,
+        0.29,
+        0.93,
+        0.88
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N005",
+      "title": "File:Bollingen IMG 5792.JPG",
+      "artist": "Roland zh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Bollingen_IMG_5792.JPG/500px-Bollingen_IMG_5792.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bollingen_IMG_5792.JPG",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.43,
+        0.82,
+        0.97
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N006",
+      "title": "File:Cows in mountain.JPG",
+      "artist": "Pudelek (Marcin Szala)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Cows_in_mountain.JPG/500px-Cows_in_mountain.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_in_mountain.JPG",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.4,
+        0.33,
+        0.99,
+        0.94
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N007",
+      "title": "File:A sacred Udipi temple Muth bull(24-1-08)Udipi(India).JPG",
+      "artist": "Rudolph.A.furtado",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/A_sacred_Udipi_temple_Muth_bull%2824-1-08%29Udipi%28India%29.JPG/500px-A_sacred_Udipi_temple_Muth_bull%2824-1-08%29Udipi%28India%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:A_sacred_Udipi_temple_Muth_bull(24-1-08)Udipi(India).JPG",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.1,
+        0.04,
+        1.0,
+        0.77
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N008",
+      "title": "File:Askania-Nova- 05.jpg",
+      "artist": "UlaBond",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Askania-Nova-_05.jpg/500px-Askania-Nova-_05.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Askania-Nova-_05.jpg",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.23,
+        0.35,
+        0.66,
+        0.68
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N009",
+      "title": "File:Boi (68329435).jpeg",
+      "artist": "Pedro Costa",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Boi_%2868329435%29.jpeg/500px-Boi_%2868329435%29.jpeg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boi_(68329435).jpeg",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.11,
+        0.15,
+        0.85,
+        0.76
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N012",
+      "title": "File:Cows decorated for Diwali.jpg",
+      "artist": "Grace from Seattle, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Cows_decorated_for_Diwali.jpg/500px-Cows_decorated_for_Diwali.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_decorated_for_Diwali.jpg",
+      "query": "Sleeping and resting bovines",
+      "class_id": 0,
+      "roi": [
+        0.19,
+        0.49,
+        0.64,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N015",
+      "title": "File:Albères - Veau 01.jpg",
+      "artist": "Tylwyth Eldar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Alb%C3%A8res_-_Veau_01.jpg/500px-Alb%C3%A8res_-_Veau_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Veau_01.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.09,
+        0.43,
+        0.69,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N016",
+      "title": "File:Blonde d'Aquitaine Vallée Campan 2009.jpg",
+      "artist": "JLPC",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Blonde_d%27Aquitaine_Vall%C3%A9e_Campan_2009.jpg/500px-Blonde_d%27Aquitaine_Vall%C3%A9e_Campan_2009.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Blonde_d%27Aquitaine_Vall%C3%A9e_Campan_2009.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.15,
+        0.31,
+        0.69,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N022",
+      "title": "File:Kuhherde im August 2011.jpg",
+      "artist": "Sebastian Martin Dicke",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Kuhherde_im_August_2011.jpg/500px-Kuhherde_im_August_2011.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuhherde_im_August_2011.jpg",
+      "query": "Resting cattle",
+      "class_id": 1,
+      "roi": [
+        0.14,
+        0.32,
+        0.36,
+        0.62
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N023",
+      "title": "File:Meitei cattle (Meitei cows and Meitei bulls), the indigenous cattle breed of Kangleipak (Manipur).jpg",
+      "artist": "Haoreima",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Meitei_cattle_%28Meitei_cows_and_Meitei_bulls%29%2C_the_indigenous_cattle_breed_of_Kangleipak_%28Manipur%29.jpg/500px-Meitei_cattle_%28Meitei_cows_and_Meitei_bulls%29%2C_the_indigenous_cattle_breed_of_Kangleipak_%28Manipur%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Meitei_cattle_(Meitei_cows_and_Meitei_bulls),_the_indigenous_cattle_breed_of_Kangleipak_(Manipur).jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.12,
+        0.37,
+        0.53,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N025",
+      "title": "File:Pforzheim Wildpark Hochlandrind.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pforzheim_Wildpark_Hochlandrind.JPG/500px-Pforzheim_Wildpark_Hochlandrind.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Pforzheim_Wildpark_Hochlandrind.JPG",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.04,
+        0.18,
+        0.99,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N026",
+      "title": "File:Kalb mit Ohrmarken Tromm 2011 ruhend.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kalb_mit_Ohrmarken_Tromm_2011_ruhend.JPG/500px-Kalb_mit_Ohrmarken_Tromm_2011_ruhend.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Kalb_mit_Ohrmarken_Tromm_2011_ruhend.JPG",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.09,
+        0.1,
+        0.93,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N027",
+      "title": "File:Les vaches au beneton - panoramio.jpg",
+      "artist": "chisloup",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Les_vaches_au_beneton_-_panoramio.jpg/500px-Les_vaches_au_beneton_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Les_vaches_au_beneton_-_panoramio.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.57,
+        0.66,
+        0.94,
+        1.0
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N030",
+      "title": "File:Naturreservatet Dalby fälad no 5, Lunds kommun (05).jpg",
+      "artist": "Jiří Komárek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Naturreservatet_Dalby_f%C3%A4lad_no_5%2C_Lunds_kommun_%2805%29.jpg/500px-Naturreservatet_Dalby_f%C3%A4lad_no_5%2C_Lunds_kommun_%2805%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Naturreservatet_Dalby_f%C3%A4lad_no_5,_Lunds_kommun_(05).jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.44,
+        0.47,
+        0.92,
+        0.9
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N031",
+      "title": "File:2016 Bordżomi, Byki leżące na trawie.jpg",
+      "artist": "Marcin Konsek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/2016_Bord%C5%BComi%2C_Byki_le%C5%BC%C4%85ce_na_trawie.jpg/500px-2016_Bord%C5%BComi%2C_Byki_le%C5%BC%C4%85ce_na_trawie.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2016_Bord%C5%BComi,_Byki_le%C5%BC%C4%85ce_na_trawie.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.4,
+        0.3,
+        0.99,
+        0.83
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N032",
+      "title": "File:Stier und Kalb.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Stier_und_Kalb.JPG/500px-Stier_und_Kalb.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Stier_und_Kalb.JPG",
+      "query": "Resting cattle",
+      "class_id": 1,
+      "roi": [
+        0.4,
+        0.26,
+        0.98,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N034",
+      "title": "File:A red Holstein cow.jpg",
+      "artist": "Absol13",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/A_red_Holstein_cow.jpg/500px-A_red_Holstein_cow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_red_Holstein_cow.jpg",
+      "query": "\"cow lying\" grass",
+      "class_id": 0,
+      "roi": [
+        0.03,
+        0.36,
+        0.81,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N036",
+      "title": "File:Cattle resting, Tattraconnaghty - geograph.org.uk - 6552996.jpg",
+      "artist": "Kenneth  Allen",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Cattle_resting%2C_Tattraconnaghty_-_geograph.org.uk_-_6552996.jpg/500px-Cattle_resting%2C_Tattraconnaghty_-_geograph.org.uk_-_6552996.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_resting,_Tattraconnaghty_-_geograph.org.uk_-_6552996.jpg",
+      "query": "\"cattle resting\"",
+      "class_id": 0,
+      "roi": [
+        0.09,
+        0.42,
+        0.56,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N040",
+      "title": "File:A herd of Cattle.jpg",
+      "artist": "Seimawu Sugri Seidu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/A_herd_of_Cattle.jpg/500px-A_herd_of_Cattle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_herd_of_Cattle.jpg",
+      "query": "\"cattle resting\"",
+      "class_id": 0,
+      "roi": [
+        0.23,
+        0.49,
+        0.83,
+        0.88
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N042",
+      "title": "File:Cattle resting - geograph.org.uk - 7234447.jpg",
+      "artist": "N Chadwick",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Cattle_resting_-_geograph.org.uk_-_7234447.jpg/500px-Cattle_resting_-_geograph.org.uk_-_7234447.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_resting_-_geograph.org.uk_-_7234447.jpg",
+      "query": "\"cattle resting\"",
+      "class_id": 0,
+      "roi": [
+        0.66,
+        0.49,
+        0.99,
+        0.88
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N044",
+      "title": "File:Cattle resting with Hawkslee beyond - geograph.org.uk - 6534941.jpg",
+      "artist": "Neil Theasby",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cattle_resting_with_Hawkslee_beyond_-_geograph.org.uk_-_6534941.jpg/500px-Cattle_resting_with_Hawkslee_beyond_-_geograph.org.uk_-_6534941.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_resting_with_Hawkslee_beyond_-_geograph.org.uk_-_6534941.jpg",
+      "query": "\"cattle resting\"",
+      "class_id": 0,
+      "roi": [
+        0.51,
+        0.75,
+        0.78,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N049",
+      "title": "File:Tierpark Bretten Hinterwälder Rind.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tierpark_Bretten_Hinterw%C3%A4lder_Rind.JPG/500px-Tierpark_Bretten_Hinterw%C3%A4lder_Rind.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Tierpark_Bretten_Hinterw%C3%A4lder_Rind.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.08,
+        0.1,
+        0.98,
+        0.93
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N050",
+      "title": "File:Bos mutus Pfungstadt.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Bos_mutus_Pfungstadt.JPG/500px-Bos_mutus_Pfungstadt.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bos_mutus_Pfungstadt.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.0,
+        0.17,
+        0.97,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N052",
+      "title": "File:Cattle and Tatry mountains.jpg",
+      "artist": "Pudelek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Cattle_and_Tatry_mountains.jpg/500px-Cattle_and_Tatry_mountains.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_and_Tatry_mountains.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.24,
+        0.39,
+        0.82,
+        0.9
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N053",
+      "title": "File:Imposanter Stier und Kuh.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Imposanter_Stier_und_Kuh.JPG/500px-Imposanter_Stier_und_Kuh.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Imposanter_Stier_und_Kuh.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.06,
+        0.21,
+        0.96,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N055",
+      "title": "File:Uganda (30774190943).jpg",
+      "artist": "Nina R from Africa",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Uganda_%2830774190943%29.jpg/500px-Uganda_%2830774190943%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Uganda_(30774190943).jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.02,
+        0.18,
+        0.99,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N058",
+      "title": "File:Männliches Watussirind Zoo Landau Juni 2011.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/M%C3%A4nnliches_Watussirind_Zoo_Landau_Juni_2011.JPG/500px-M%C3%A4nnliches_Watussirind_Zoo_Landau_Juni_2011.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:M%C3%A4nnliches_Watussirind_Zoo_Landau_Juni_2011.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.07,
+        0.2,
+        0.92,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N059",
+      "title": "File:Kalb Schottisches Hochlandrind bei Buchfart.jpg",
+      "artist": "NutzerAusBerlin",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Kalb_Schottisches_Hochlandrind_bei_Buchfart.jpg/500px-Kalb_Schottisches_Hochlandrind_bei_Buchfart.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kalb_Schottisches_Hochlandrind_bei_Buchfart.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.32,
+        0.24,
+        0.82,
+        0.94
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N060",
+      "title": "File:Nordrhein-Westfalen weidende Milchkühe.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Nordrhein-Westfalen_weidende_Milchk%C3%BChe.JPG/500px-Nordrhein-Westfalen_weidende_Milchk%C3%BChe.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Nordrhein-Westfalen_weidende_Milchk%C3%BChe.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.08,
+        0.12,
+        0.89,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N061",
+      "title": "File:Nose-licking calf.jpg",
+      "artist": "Lene, also called Manisha",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nose-licking_calf.jpg/500px-Nose-licking_calf.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nose-licking_calf.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.09,
+        0.24,
+        0.65,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N062",
+      "title": "File:Wiederkäuendes Hinterwälder-Rind Tierpark Bretten.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Wiederk%C3%A4uendes_Hinterw%C3%A4lder-Rind_Tierpark_Bretten.JPG/500px-Wiederk%C3%A4uendes_Hinterw%C3%A4lder-Rind_Tierpark_Bretten.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Wiederk%C3%A4uendes_Hinterw%C3%A4lder-Rind_Tierpark_Bretten.JPG",
+      "query": "Side views of cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.28,
+        0.97,
+        0.9
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N063",
+      "title": "File:Stier Kuh Kalb Rheingönheim.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Stier_Kuh_Kalb_Rheing%C3%B6nheim.JPG/500px-Stier_Kuh_Kalb_Rheing%C3%B6nheim.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Stier_Kuh_Kalb_Rheing%C3%B6nheim.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.0,
+        0.11,
+        0.8,
+        0.97
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N065",
+      "title": "File:Govs, Skrundas pagasts, Skrundas novads, Latvia - panoramio.jpg",
+      "artist": "M.Strīķis",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Govs%2C_Skrundas_pagasts%2C_Skrundas_novads%2C_Latvia_-_panoramio.jpg/500px-Govs%2C_Skrundas_pagasts%2C_Skrundas_novads%2C_Latvia_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Govs,_Skrundas_pagasts,_Skrundas_novads,_Latvia_-_panoramio.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.31,
+        0.35,
+        0.77,
+        0.79
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N066",
+      "title": "File:MLF Unforgettable 911W.jpg",
+      "artist": "Atsme",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/MLF_Unforgettable_911W.jpg/500px-MLF_Unforgettable_911W.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:MLF_Unforgettable_911W.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.15,
+        0.24,
+        0.88,
+        0.88
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N067",
+      "title": "File:Rotes Höhenvieh Kuh mit Kuhkalb.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Rotes_H%C3%B6henvieh_Kuh_mit_Kuhkalb.JPG/500px-Rotes_H%C3%B6henvieh_Kuh_mit_Kuhkalb.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Rotes_H%C3%B6henvieh_Kuh_mit_Kuhkalb.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.04,
+        0.06,
+        0.92,
+        0.94
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N069",
+      "title": "File:Charrolaise.jpg",
+      "artist": "Original uploader was Cyrille BERNIZET",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Charrolaise.jpg/500px-Charrolaise.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Charrolaise.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.02,
+        0.15,
+        0.88,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N070",
+      "title": "File:Centro poblado de Huanaspampa 02.jpg",
+      "artist": "Shitvia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Centro_poblado_de_Huanaspampa_02.jpg/500px-Centro_poblado_de_Huanaspampa_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_poblado_de_Huanaspampa_02.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.12,
+        0.4,
+        0.55,
+        0.74
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N073",
+      "title": "File:Bullenkalb.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Bullenkalb.JPG/500px-Bullenkalb.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Bullenkalb.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.05,
+        0.15,
+        0.98,
+        0.97
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N074",
+      "title": "File:Imposanter Bulle Tromm 2011.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Imposanter_Bulle_Tromm_2011.JPG/500px-Imposanter_Bulle_Tromm_2011.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Imposanter_Bulle_Tromm_2011.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.07,
+        0.24,
+        0.95,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N075",
+      "title": "File:Brahman cattle SB013.jpg",
+      "artist": "Sam Berry",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Brahman_cattle_SB013.jpg/500px-Brahman_cattle_SB013.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Brahman_cattle_SB013.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.16,
+        0.2,
+        0.82,
+        0.87
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N076",
+      "title": "File:Seitenansicht Milchkuh mit prallem Euter.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Seitenansicht_Milchkuh_mit_prallem_Euter.JPG/500px-Seitenansicht_Milchkuh_mit_prallem_Euter.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Seitenansicht_Milchkuh_mit_prallem_Euter.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.07,
+        0.25,
+        0.96,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N077",
+      "title": "File:Flehmender Bulle November 2011.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flehmender_Bulle_November_2011.JPG/500px-Flehmender_Bulle_November_2011.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Flehmender_Bulle_November_2011.JPG",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.05,
+        0.28,
+        0.57,
+        0.86
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N078",
+      "title": "File:Schotse hooglanders nabij Allardsoog.jpg",
+      "artist": "Jarig",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Schotse_hooglanders_nabij_Allardsoog.jpg/500px-Schotse_hooglanders_nabij_Allardsoog.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schotse_hooglanders_nabij_Allardsoog.jpg",
+      "query": "Side views of cattle",
+      "class_id": 1,
+      "roi": [
+        0.14,
+        0.29,
+        0.82,
+        0.86
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N079",
+      "title": "File:Albères - Vache 05.jpg",
+      "artist": "Tylwyth Eldar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Alb%C3%A8res_-_Vache_05.jpg/500px-Alb%C3%A8res_-_Vache_05.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Vache_05.jpg",
+      "query": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.1,
+        0.29,
+        0.89,
+        0.94
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N081",
+      "title": "File:Cattle - Eldorado, Misiones (31449238075).jpg",
+      "artist": "Papa Pic from Eldorado, Argentina",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Cattle_-_Eldorado%2C_Misiones_%2831449238075%29.jpg/500px-Cattle_-_Eldorado%2C_Misiones_%2831449238075%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cattle_-_Eldorado,_Misiones_(31449238075).jpg",
+      "query": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.43,
+        0.03,
+        0.91,
+        0.93
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N088",
+      "title": "File:Begrazing uiterwaarden TN.jpg",
+      "artist": "Nijeholt at Dutch Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Begrazing_uiterwaarden_TN.jpg/500px-Begrazing_uiterwaarden_TN.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Begrazing_uiterwaarden_TN.jpg",
+      "query": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.44,
+        0.52,
+        0.81,
+        0.94
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N091",
+      "title": "File:Bos taurus 122570383.jpg",
+      "artist": "Vincent Oostelbos",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bos_taurus_122570383.jpg/500px-Bos_taurus_122570383.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bos_taurus_122570383.jpg",
+      "query": "Grazing cattle",
+      "class_id": 1,
+      "roi": [
+        0.28,
+        0.36,
+        0.99,
+        0.89
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N093",
+      "title": "File:Jersey = 世界の牛 ジャージー（雌） (36660260116).jpg",
+      "artist": "JIRCAS Library from Tsukuba, Japan",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Jersey_%3D_%E4%B8%96%E7%95%8C%E3%81%AE%E7%89%9B_%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%EF%BC%88%E9%9B%8C%EF%BC%89_%2836660260116%29.jpg/500px-Jersey_%3D_%E4%B8%96%E7%95%8C%E3%81%AE%E7%89%9B_%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%EF%BC%88%E9%9B%8C%EF%BC%89_%2836660260116%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_%3D_%E4%B8%96%E7%95%8C%E3%81%AE%E7%89%9B_%E3%82%B8%E3%83%A3%E3%83%BC%E3%82%B8%E3%83%BC%EF%BC%88%E9%9B%8C%EF%BC%89_(36660260116).jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.25,
+        0.3,
+        0.8,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N094",
+      "title": "File:Jersey Cow 01.jpg",
+      "artist": "Ganesh Mohan T",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Jersey_Cow_01.jpg/500px-Jersey_Cow_01.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_Cow_01.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.29,
+        0.31,
+        0.74,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N095",
+      "title": "File:Jersey Cow.jpg",
+      "artist": "David Merrett",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Jersey_Cow.jpg/500px-Jersey_Cow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_Cow.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.04,
+        0.03,
+        0.96,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N097",
+      "title": "File:A Jersey cow relaxing on a CRP Grassland site in Chippewa County, Michigan.jpg",
+      "artist": "USDAgov",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/A_Jersey_cow_relaxing_on_a_CRP_Grassland_site_in_Chippewa_County%2C_Michigan.jpg/500px-A_Jersey_cow_relaxing_on_a_CRP_Grassland_site_in_Chippewa_County%2C_Michigan.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:A_Jersey_cow_relaxing_on_a_CRP_Grassland_site_in_Chippewa_County,_Michigan.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.44,
+        0.42,
+        0.74,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N098",
+      "title": "File:Jersey cow J2.jpg",
+      "artist": "Jamain",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jersey_cow_J2.jpg/500px-Jersey_cow_J2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_cow_J2.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.04,
+        0.01,
+        0.95,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N099",
+      "title": "File:Jersey cow J4.jpg",
+      "artist": "Jamain",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Jersey_cow_J4.jpg/500px-Jersey_cow_J4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_cow_J4.jpg",
+      "query": "Jersey cows",
+      "class_id": 0,
+      "roi": [
+        0.03,
+        0.08,
+        0.97,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N100",
+      "title": "File:Jersey Cow (3716707634).jpg",
+      "artist": "David Merrett from Daventry, England",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Jersey_Cow_%283716707634%29.jpg/500px-Jersey_Cow_%283716707634%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_Cow_(3716707634).jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.0,
+        0.01,
+        0.94,
+        1.0
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N101",
+      "title": "File:Jersey calf from Kerala 02.jpg",
+      "artist": "Ganesh Mohan T",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Jersey_calf_from_Kerala_02.jpg/500px-Jersey_calf_from_Kerala_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_calf_from_Kerala_02.jpg",
+      "query": "Jersey cows",
+      "class_id": 0,
+      "roi": [
+        0.13,
+        0.1,
+        0.79,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N103",
+      "title": "File:Grouville - Vache jersiaise 20181231.jpg",
+      "artist": "Pymouss",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Grouville_-_Vache_jersiaise_20181231.jpg/500px-Grouville_-_Vache_jersiaise_20181231.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grouville_-_Vache_jersiaise_20181231.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.19,
+        0.18,
+        0.85,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N104",
+      "title": "File:Vaque Jèrriaise.jpg",
+      "artist": "Man vyi",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Vaque_J%C3%A8rriaise.jpg/500px-Vaque_J%C3%A8rriaise.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vaque_J%C3%A8rriaise.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.03,
+        0.04,
+        0.98,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N105",
+      "title": "File:Jersey cow J1.jpg",
+      "artist": "Jamain",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jersey_cow_J1.jpg/500px-Jersey_cow_J1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_cow_J1.jpg",
+      "query": "Jersey cows",
+      "class_id": 0,
+      "roi": [
+        0.01,
+        0.07,
+        0.97,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N107",
+      "title": "File:Jersey cows near Brighstone, Isle of Wight, England.jpg",
+      "artist": "ITookSomePhotos",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Jersey_cows_near_Brighstone%2C_Isle_of_Wight%2C_England.jpg/500px-Jersey_cows_near_Brighstone%2C_Isle_of_Wight%2C_England.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_cows_near_Brighstone,_Isle_of_Wight,_England.jpg",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.11,
+        0.42,
+        0.4,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N108",
+      "title": "File:Jersey cow.png",
+      "artist": "Tlarson at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Jersey_cow.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Jersey_cow.png",
+      "query": "Jersey cows",
+      "class_id": 1,
+      "roi": [
+        0.05,
+        0.04,
+        0.99,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N116",
+      "title": "File:Lehmät kesälaitumella.jpg",
+      "artist": "Somelastu",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Lehm%C3%A4t_kes%C3%A4laitumella.jpg/500px-Lehm%C3%A4t_kes%C3%A4laitumella.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lehm%C3%A4t_kes%C3%A4laitumella.jpg",
+      "query": "Dairy cattle",
+      "class_id": 0,
+      "roi": [
+        0.27,
+        0.63,
+        0.79,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N117",
+      "title": "File:2024 Sonoma-Marin Fair - Sarah Stierch 12.jpg",
+      "artist": "Missvain",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/2024_Sonoma-Marin_Fair_-_Sarah_Stierch_12.jpg/500px-2024_Sonoma-Marin_Fair_-_Sarah_Stierch_12.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2024_Sonoma-Marin_Fair_-_Sarah_Stierch_12.jpg",
+      "query": "Dairy cattle",
+      "class_id": 1,
+      "roi": [
+        0.01,
+        0.3,
+        0.39,
+        0.88
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N119",
+      "title": "File:Moxey Farms.jpg",
+      "artist": "Fitwebnet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Moxey_Farms.jpg/500px-Moxey_Farms.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Moxey_Farms.jpg",
+      "query": "Dairy cattle",
+      "class_id": 0,
+      "roi": [
+        0.01,
+        0.35,
+        0.83,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N125",
+      "title": "File:Cows and calves in the project dairy barn - DPLA - 72944358489c909d9085531ee0ff2c67.jpg",
+      "artist": "Rothstein, Arthur",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Cows_and_calves_in_the_project_dairy_barn_-_DPLA_-_72944358489c909d9085531ee0ff2c67.jpg/500px-Cows_and_calves_in_the_project_dairy_barn_-_DPLA_-_72944358489c909d9085531ee0ff2c67.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cows_and_calves_in_the_project_dairy_barn_-_DPLA_-_72944358489c909d9085531ee0ff2c67.jpg",
+      "query": "\"cow\" standing barn",
+      "class_id": 1,
+      "roi": [
+        0.19,
+        0.04,
+        0.99,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N126",
+      "title": "File:DairyBarnOttawa.jpg",
+      "artist": "M. Rehemtulla",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/DairyBarnOttawa.jpg/500px-DairyBarnOttawa.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:DairyBarnOttawa.jpg",
+      "query": "\"cow\" standing barn",
+      "class_id": 1,
+      "roi": [
+        0.15,
+        0.2,
+        1.0,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N132",
+      "title": "File:Schottisches Hochlandrind Naturschutzgebiet Bogenseekette und Lietzengrabenniederung 02.jpg",
+      "artist": "Geoprofi Lars",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Schottisches_Hochlandrind_Naturschutzgebiet_Bogenseekette_und_Lietzengrabenniederung_02.jpg/500px-Schottisches_Hochlandrind_Naturschutzgebiet_Bogenseekette_und_Lietzengrabenniederung_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schottisches_Hochlandrind_Naturschutzgebiet_Bogenseekette_und_Lietzengrabenniederung_02.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.18,
+        0.22,
+        0.91,
+        0.85
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N133",
+      "title": "File:Looking towards New Cumnock - geograph.org.uk - 433780.jpg",
+      "artist": "Stuart  Brabbs",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Looking_towards_New_Cumnock_-_geograph.org.uk_-_433780.jpg/500px-Looking_towards_New_Cumnock_-_geograph.org.uk_-_433780.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Looking_towards_New_Cumnock_-_geograph.org.uk_-_433780.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.51,
+        0.29,
+        0.75
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N134",
+      "title": "File:Kuh in Emmerich am Rhein PM15 1.jpg",
+      "artist": "Pieter Delicaat",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Kuh_in_Emmerich_am_Rhein_PM15_1.jpg/500px-Kuh_in_Emmerich_am_Rhein_PM15_1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kuh_in_Emmerich_am_Rhein_PM15_1.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.13,
+        0.98,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N135",
+      "title": "File:Villavieja del Lozoya 1990 09.jpg",
+      "artist": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Villavieja_del_Lozoya_1990_09.jpg/500px-Villavieja_del_Lozoya_1990_09.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Villavieja_del_Lozoya_1990_09.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.5,
+        1.0,
+        1.0
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N137",
+      "title": "File:Mostaganeme.jpg",
+      "artist": "Haidra777",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Mostaganeme.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mostaganeme.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.16,
+        0.34,
+        0.71,
+        0.81
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N140",
+      "title": "File:Lying cattle.jpg",
+      "artist": "Tiia Monto",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Lying_cattle.jpg/500px-Lying_cattle.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lying_cattle.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.03,
+        0.14,
+        0.73,
+        0.91
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N141",
+      "title": "File:Weitental - cattle 2.jpg",
+      "artist": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Weitental_-_cattle_2.jpg/500px-Weitental_-_cattle_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Weitental_-_cattle_2.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.21,
+        0.47,
+        0.87,
+        0.97
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N142",
+      "title": "File:Rayastán, animales (2002) 02.jpg",
+      "artist": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Rayast%C3%A1n%2C_animales_%282002%29_02.jpg/500px-Rayast%C3%A1n%2C_animales_%282002%29_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rayast%C3%A1n,_animales_(2002)_02.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.13,
+        0.01,
+        0.83,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N144",
+      "title": "File:Un œil noir te regarde... (50549810128).jpg",
+      "artist": "Avel-Breizh from Le Faouët (Morbihan), Bretagne / Europe / Earth",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Un_%C5%93il_noir_te_regarde..._%2850549810128%29.jpg/500px-Un_%C5%93il_noir_te_regarde..._%2850549810128%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Un_%C5%93il_noir_te_regarde..._(50549810128).jpg",
+      "query": "Lying cattle",
+      "class_id": 1,
+      "roi": [
+        0.04,
+        0.13,
+        0.49,
+        0.87
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N145",
+      "title": "File:Lazing and Grazing (48931368737).jpg",
+      "artist": "Andy  Morffew from Itchen Abbas, Hampshire, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Lazing_and_Grazing_%2848931368737%29.jpg/500px-Lazing_and_Grazing_%2848931368737%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lazing_and_Grazing_(48931368737).jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.11,
+        0.39,
+        0.63,
+        0.8
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N146",
+      "title": "File:Jaisalmer, fuerte (2002) 06.jpg",
+      "artist": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Jaisalmer%2C_fuerte_%282002%29_06.jpg/500px-Jaisalmer%2C_fuerte_%282002%29_06.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Jaisalmer,_fuerte_(2002)_06.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.0,
+        0.68,
+        0.73,
+        1.0
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N147",
+      "title": "File:Navajeda (2008) 02.jpg",
+      "artist": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Navajeda_%282008%29_02.jpg/500px-Navajeda_%282008%29_02.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Navajeda_(2008)_02.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.37,
+        0.54,
+        0.79,
+        0.9
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N148",
+      "title": "File:Velbert, Grundscheidsweg in Höhe Zufahrt zu Nr. 5, Kälber, Bild 1.jpg",
+      "artist": "Im Fokus",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Velbert%2C_Grundscheidsweg_in_H%C3%B6he_Zufahrt_zu_Nr._5%2C_K%C3%A4lber%2C_Bild_1.jpg/500px-Velbert%2C_Grundscheidsweg_in_H%C3%B6he_Zufahrt_zu_Nr._5%2C_K%C3%A4lber%2C_Bild_1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Velbert,_Grundscheidsweg_in_H%C3%B6he_Zufahrt_zu_Nr._5,_K%C3%A4lber,_Bild_1.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.17,
+        0.43,
+        0.65,
+        0.87
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N149",
+      "title": "File:Lying cow.jpg",
+      "artist": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Lying_cow.jpg/500px-Lying_cow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lying_cow.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.15,
+        0.19,
+        0.97,
+        0.9
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N150",
+      "title": "File:UCV DSC04690 (22380133336).jpg",
+      "artist": "Autharite",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/UCV_DSC04690_%2822380133336%29.jpg/500px-UCV_DSC04690_%2822380133336%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:UCV_DSC04690_(22380133336).jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.49,
+        0.59,
+        0.99,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N151",
+      "title": "File:Tierpark Bretten schläfrige Zwergziege.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Tierpark_Bretten_schl%C3%A4frige_Zwergziege.JPG/500px-Tierpark_Bretten_schl%C3%A4frige_Zwergziege.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Tierpark_Bretten_schl%C3%A4frige_Zwergziege.JPG",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.03,
+        0.07,
+        0.99,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N152",
+      "title": "File:Small Level Milking.jpg",
+      "artist": "Himanshu Gupta",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Small_Level_Milking.jpg/500px-Small_Level_Milking.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Small_Level_Milking.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.11,
+        0.02,
+        0.83,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N153",
+      "title": "File:Tiroler Mittelland 2013-07 Mattes (246).JPG",
+      "artist": "User:Mattes",
+      "license": "CC BY 2.0 de",
+      "license_url": "https://creativecommons.org/licenses/by/2.0/de/deed.en",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Tiroler_Mittelland_2013-07_Mattes_%28246%29.JPG/500px-Tiroler_Mittelland_2013-07_Mattes_%28246%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Tiroler_Mittelland_2013-07_Mattes_(246).JPG",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.13,
+        0.42,
+        0.68,
+        0.76
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N154",
+      "title": "File:Schottisches Hochland Rind entspannt uter den Bäumen der Falkenber Rieselfelder Berlin.jpg",
+      "artist": "Luana 113",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Schottisches_Hochland_Rind_entspannt_uter_den_B%C3%A4umen_der_Falkenber_Rieselfelder_Berlin.jpg/500px-Schottisches_Hochland_Rind_entspannt_uter_den_B%C3%A4umen_der_Falkenber_Rieselfelder_Berlin.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Schottisches_Hochland_Rind_entspannt_uter_den_B%C3%A4umen_der_Falkenber_Rieselfelder_Berlin.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.53,
+        0.73,
+        1.0,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N155",
+      "title": "File:Urubici- Rio dos Bugres (16254490918).jpg",
+      "artist": "Otávio Nogueira from Fortaleza, BR",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Urubici-_Rio_dos_Bugres_%2816254490918%29.jpg/500px-Urubici-_Rio_dos_Bugres_%2816254490918%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Urubici-_Rio_dos_Bugres_(16254490918).jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.32,
+        0.54,
+        1.0,
+        1.0
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N156",
+      "title": "File:Kälbermassage.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/K%C3%A4lbermassage.JPG/500px-K%C3%A4lbermassage.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%A4lbermassage.JPG",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.5,
+        0.1,
+        1.0,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N158",
+      "title": "File:Val Languard - cattle 2.jpg",
+      "artist": "Tiia Monto",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Val_Languard_-_cattle_2.jpg/500px-Val_Languard_-_cattle_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Val_Languard_-_cattle_2.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.14,
+        0.25,
+        0.99,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N161",
+      "title": "File:Hustai National Park 19.JPG",
+      "artist": "Brücke-Osteuropa",
+      "license": "Public domain",
+      "license_url": "",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Hustai_National_Park_19.JPG/500px-Hustai_National_Park_19.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Hustai_National_Park_19.JPG",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.16,
+        0.07,
+        0.82,
+        0.92
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N162",
+      "title": "File:Puddle of cows in a field of yellow flowers (DSC 4526).jpg",
+      "artist": "Trougnouf (Benoit Brummer)",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Puddle_of_cows_in_a_field_of_yellow_flowers_%28DSC_4526%29.jpg/500px-Puddle_of_cows_in_a_field_of_yellow_flowers_%28DSC_4526%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Puddle_of_cows_in_a_field_of_yellow_flowers_(DSC_4526).jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.72,
+        0.48,
+        0.98,
+        0.78
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N163",
+      "title": "File:Villavieja del Lozoya 1990 08.jpg",
+      "artist": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Villavieja_del_Lozoya_1990_08.jpg/500px-Villavieja_del_Lozoya_1990_08.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Villavieja_del_Lozoya_1990_08.jpg",
+      "query": "Lying cattle",
+      "class_id": 0,
+      "roi": [
+        0.63,
+        0.65,
+        0.92,
+        0.99
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N165",
+      "title": "File:Kälberstall Zweierbesetzung.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/K%C3%A4lberstall_Zweierbesetzung.JPG/500px-K%C3%A4lberstall_Zweierbesetzung.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:K%C3%A4lberstall_Zweierbesetzung.JPG",
+      "query": "Lying cattle",
+      "class_id": 1,
+      "roi": [
+        0.08,
+        0.12,
+        0.98,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N167",
+      "title": "File:Vaches Parc Town Moor Newcastle Tyne 45.jpg",
+      "artist": "Chabe01",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Vaches_Parc_Town_Moor_Newcastle_Tyne_45.jpg/500px-Vaches_Parc_Town_Moor_Newcastle_Tyne_45.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vaches_Parc_Town_Moor_Newcastle_Tyne_45.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.13,
+        0.15,
+        0.96,
+        0.98
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N169",
+      "title": "File:Tur (zoo Vyškov- czech republic).JPG",
+      "artist": "cs:User:Pernak",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tur_%28zoo_Vy%C5%A1kov-_czech_republic%29.JPG/500px-Tur_%28zoo_Vy%C5%A1kov-_czech_republic%29.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Tur_(zoo_Vy%C5%A1kov-_czech_republic).JPG",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.02,
+        0.0,
+        0.91,
+        0.96
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N173",
+      "title": "File:Albères - Veau 04.jpg",
+      "artist": "Tylwyth Eldar",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Alb%C3%A8res_-_Veau_04.jpg/500px-Alb%C3%A8res_-_Veau_04.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Alb%C3%A8res_-_Veau_04.jpg",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.06,
+        0.25,
+        0.95,
+        0.95
+      ],
+      "media_type": "photo"
+    },
+    {
+      "id": "N174",
+      "title": "File:Liegende Kuh Highland cattle.JPG",
+      "artist": "4028mdk09",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "media": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Liegende_Kuh_Highland_cattle.JPG/500px-Liegende_Kuh_Highland_cattle.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Liegende_Kuh_Highland_cattle.JPG",
+      "query": "Resting cattle",
+      "class_id": 0,
+      "roi": [
+        0.07,
+        0.16,
+        0.99,
+        0.85
+      ],
+      "media_type": "photo"
+    }
+  ]
+}

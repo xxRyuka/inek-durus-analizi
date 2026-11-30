@@ -1,0 +1,773 @@
+{
+  "source": "CattleBehaviours6",
+  "samples": [
+    {
+      "source": "lying-ruminating/00137.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00137.mp4"
+    },
+    {
+      "source": "lying-ruminating/00083.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00083.mp4"
+    },
+    {
+      "source": "lying-ruminating/00145.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00145.mp4"
+    },
+    {
+      "source": "lying-ruminating/00169.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00169.mp4"
+    },
+    {
+      "source": "lying-ruminating/00122.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00122.mp4"
+    },
+    {
+      "source": "lying-ruminating/00175.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00175.mp4"
+    },
+    {
+      "source": "lying-ruminating/00239.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00239.mp4"
+    },
+    {
+      "source": "lying-ruminating/00091.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00091.mp4"
+    },
+    {
+      "source": "lying-ruminating/00046.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00046.mp4"
+    },
+    {
+      "source": "lying-ruminating/00195.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00195.mp4"
+    },
+    {
+      "source": "lying-ruminating/00010.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00010.mp4"
+    },
+    {
+      "source": "lying-ruminating/00085.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00085.mp4"
+    },
+    {
+      "source": "lying-ruminating/00187.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00187.mp4"
+    },
+    {
+      "source": "lying-ruminating/00225.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00225.mp4"
+    },
+    {
+      "source": "lying-ruminating/00099.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00099.mp4"
+    },
+    {
+      "source": "lying-ruminating/00009.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00009.mp4"
+    },
+    {
+      "source": "lying-ruminating/00235.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00235.mp4"
+    },
+    {
+      "source": "lying-ruminating/00104.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00104.mp4"
+    },
+    {
+      "source": "lying-ruminating/00001.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00001.mp4"
+    },
+    {
+      "source": "lying-ruminating/00294.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00294.mp4"
+    },
+    {
+      "source": "lying-ruminating/00241.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00241.mp4"
+    },
+    {
+      "source": "lying-ruminating/00200.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00200.mp4"
+    },
+    {
+      "source": "lying-ruminating/00173.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00173.mp4"
+    },
+    {
+      "source": "lying-ruminating/00102.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-ruminating__00102.mp4"
+    },
+    {
+      "source": "lying-ruminating/00115.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00115.mp4"
+    },
+    {
+      "source": "lying-ruminating/00301.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00301.mp4"
+    },
+    {
+      "source": "lying-ruminating/00157.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00157.mp4"
+    },
+    {
+      "source": "lying-ruminating/00255.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00255.mp4"
+    },
+    {
+      "source": "lying-ruminating/00117.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00117.mp4"
+    },
+    {
+      "source": "lying-ruminating/00068.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00068.mp4"
+    },
+    {
+      "source": "lying-ruminating/00211.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00211.mp4"
+    },
+    {
+      "source": "lying-ruminating/00019.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-ruminating__00019.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00082.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00082.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00085.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00085.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00148.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00148.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00185.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00185.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00149.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00149.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00103.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00103.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00078.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00078.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00140.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00140.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00102.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00102.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00076.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00076.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00047.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00047.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00178.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00178.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00152.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00152.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00126.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00126.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00177.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00177.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00138.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00138.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00170.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00170.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00180.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00180.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00011.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00011.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00181.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00181.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00194.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00194.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00137.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00137.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00052.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00052.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00176.mp4",
+      "split": "train",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00176.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00015.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00015.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00022.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00022.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00067.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00067.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00156.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00156.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00166.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00166.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00012.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00012.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00117.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00117.mp4"
+    },
+    {
+      "source": "lying-self-grooming/00112.mp4",
+      "split": "validation",
+      "class_id": 0,
+      "cache": "lying-self-grooming__00112.mp4"
+    },
+    {
+      "source": "standing-ruminating/00122.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00122.mp4"
+    },
+    {
+      "source": "standing-ruminating/00100.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00100.mp4"
+    },
+    {
+      "source": "standing-ruminating/00220.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00220.mp4"
+    },
+    {
+      "source": "standing-ruminating/00172.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00172.mp4"
+    },
+    {
+      "source": "standing-ruminating/00102.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00102.mp4"
+    },
+    {
+      "source": "standing-ruminating/00086.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00086.mp4"
+    },
+    {
+      "source": "standing-ruminating/00275.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00275.mp4"
+    },
+    {
+      "source": "standing-ruminating/00264.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00264.mp4"
+    },
+    {
+      "source": "standing-ruminating/00009.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00009.mp4"
+    },
+    {
+      "source": "standing-ruminating/00251.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00251.mp4"
+    },
+    {
+      "source": "standing-ruminating/00091.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00091.mp4"
+    },
+    {
+      "source": "standing-ruminating/00279.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00279.mp4"
+    },
+    {
+      "source": "standing-ruminating/00101.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00101.mp4"
+    },
+    {
+      "source": "standing-ruminating/00250.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00250.mp4"
+    },
+    {
+      "source": "standing-ruminating/00030.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00030.mp4"
+    },
+    {
+      "source": "standing-ruminating/00234.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00234.mp4"
+    },
+    {
+      "source": "standing-ruminating/00232.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00232.mp4"
+    },
+    {
+      "source": "standing-ruminating/00246.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00246.mp4"
+    },
+    {
+      "source": "standing-ruminating/00120.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00120.mp4"
+    },
+    {
+      "source": "standing-ruminating/00190.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00190.mp4"
+    },
+    {
+      "source": "standing-ruminating/00285.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00285.mp4"
+    },
+    {
+      "source": "standing-ruminating/00052.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00052.mp4"
+    },
+    {
+      "source": "standing-ruminating/00139.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00139.mp4"
+    },
+    {
+      "source": "standing-ruminating/00036.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-ruminating__00036.mp4"
+    },
+    {
+      "source": "standing-ruminating/00022.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00022.mp4"
+    },
+    {
+      "source": "standing-ruminating/00065.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00065.mp4"
+    },
+    {
+      "source": "standing-ruminating/00208.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00208.mp4"
+    },
+    {
+      "source": "standing-ruminating/00013.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00013.mp4"
+    },
+    {
+      "source": "standing-ruminating/00210.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00210.mp4"
+    },
+    {
+      "source": "standing-ruminating/00113.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00113.mp4"
+    },
+    {
+      "source": "standing-ruminating/00119.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00119.mp4"
+    },
+    {
+      "source": "standing-ruminating/00257.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-ruminating__00257.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00294.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00294.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00044.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00044.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00050.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00050.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00362.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00362.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00266.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00266.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00052.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00052.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00137.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00137.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00201.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00201.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00333.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00333.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00316.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00316.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00323.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00323.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00047.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00047.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00078.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00078.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00046.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00046.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00075.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00075.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00007.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00007.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00093.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00093.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00197.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00197.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00313.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00313.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00298.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00298.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00034.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00034.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00239.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00239.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00168.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00168.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00045.mp4",
+      "split": "train",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00045.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00300.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00300.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00308.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00308.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00070.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00070.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00304.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00304.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00017.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00017.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00022.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00022.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00205.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00205.mp4"
+    },
+    {
+      "source": "standing-self-grooming/00065.mp4",
+      "split": "validation",
+      "class_id": 1,
+      "cache": "standing-self-grooming__00065.mp4"
+    }
+  ]
+}

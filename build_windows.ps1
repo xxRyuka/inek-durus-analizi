@@ -4,9 +4,12 @@ try {
     $options = @(
         '--noconfirm', '--log-level=WARN', '--onefile', '--windowed',
         '--name', 'InekDurusAnalizi',
-        '--add-data', 'outputs/model.xml:outputs',
-        '--add-data', 'examples/ayakta.mp4:examples',
-        '--add-data', 'examples/yatiyor.mp4:examples',
+        '--add-data', 'models:models',
+        '--add-data', 'evaluation/fresh.json:evaluation',
+        '--add-data', 'evaluation/clips.json:evaluation',
+        '--add-data', 'evaluation/fresh_results.json:evaluation',
+        '--add-data', 'evaluation/photos:evaluation/photos',
+        '--add-data', 'evaluation/clips:evaluation/clips',
         'uygulama.py'
     )
     uv run --with pyinstaller==6.22.3 python -m PyInstaller @options

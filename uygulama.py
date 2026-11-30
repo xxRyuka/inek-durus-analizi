@@ -2,6 +2,8 @@
 
 import os
 import queue
+import shutil
+import tempfile
 import threading
 import tkinter as tk
 import webbrowser
@@ -10,31 +12,37 @@ from tkinter import filedialog, messagebox, ttk
 
 import cv2
 
-from inek_durus import AnalysisCancelled, LABELS, analyze_image, analyze_video, read_preview
+from inek_durus import AnalysisCancelled, DISPLAY_LABELS, analyze_image, analyze_video, read_preview
+from internet_galerisi import InternetGallery
 
 
 ROOT = Path(__file__).resolve().parent
-MODEL = ROOT / "outputs/model.xml"
+PHOTO_MODEL = ROOT / "models/posture.json"
+VIDEO_MODEL = ROOT / "models/video-posture.json"
 VIDEO_TYPES = {".mp4", ".mov", ".avi", ".mkv", ".webm"}
-BG = "#0D1823"
-PANEL = "#162636"
-CANVAS = "#0A121A"
-LINE = "#2C4254"
-TEXT = "#F0F6FA"
-MUTED = "#A9C0CF"
-MINT = "#72E0B4"
-BLUE = "#8DC6FF"
-RED = "#FFC3B4"
+BG = "#F0F5F2"
+PANEL = "#FFFFFF"
+CANVAS = "#182E28"
+LINE = "#DDE9E3"
+TEXT = "#192E27"
+MUTED = "#4B6259"
+MINT = "#12614D"
+BLUE = "#275C8C"
+RED = "#9A3527"
+AMBER = "#825615"
 
 
 class Application:
     def __init__(self, window):
+        cv2.setNumThreads(4)
         self.window = window
         self.source = None
         self.output = None
         self.frame = None
         self.result_frame = None
         self.roi = None
+        self.region_ready = False
+        self.expected = None
         self.anchor = None
         self.hover = None
         self.canvas_map = None
@@ -43,15 +51,16 @@ class Application:
         self.cancel = threading.Event()
         self.busy = False
         self.closing = False
+        self.work_dir = tempfile.TemporaryDirectory(prefix='inek-uygulama-', ignore_cleanup_errors=True)
+        self.job_number = 0
 
         window.title("İnek Duruş Analizi")
         window.configure(bg=BG)
-        window.minsize(960, 660)
-        window.geometry("1100x730")
+        window.minsize(1000, 690)
+        window.geometry("1180x790")
         window.protocol("WM_DELETE_WINDOW", self.close)
         self.build()
         self.window.after(60, self.poll)
-        self.window.after_idle(lambda: self.load(ROOT / "examples/ayakta.mp4"))
         self.window.after_idle(self.window.deiconify)
 
     @staticmethod
@@ -64,55 +73,68 @@ class Application:
         return tk.Button(
             parent, text=text, command=action, font=("Segoe UI", 10, "bold"),
             anchor="center", bg=MINT if primary else LINE, fg=BG if primary else TEXT,
-            activebackground="#9BEACA" if primary else "#405C71",
-            activeforeground=BG if primary else TEXT, disabledforeground="#78909D",
+            activebackground="#0B4737" if primary else "#C8DAD0",
+            activeforeground=BG if primary else TEXT, disabledforeground="#648078",
             relief="flat", borderwidth=0, padx=12, pady=10, cursor="hand2",
             highlightthickness=1, highlightbackground=PANEL, highlightcolor=BLUE,
         )
 
     def build(self):
         header = tk.Frame(self.window, bg=BG)
-        header.pack(fill="x", padx=26, pady=(22, 18))
+        header.pack(fill="x", padx=24, pady=(16, 12))
         heading = tk.Frame(header, bg=BG)
         heading.pack(side="left")
         self.label(heading, "İnek Duruş Analizi", 25, background=BG, bold=True).pack(anchor="w")
-        self.label(heading, "Tek inek  ·  Fotoğraf ve video  ·  Çevrimdışı", 11, MUTED, BG).pack(anchor="w", pady=(4, 0))
+        self.label(heading, "Yatıyor / Ayakta  ·  Fotoğraf ve video", 11, MUTED, BG).pack(anchor="w", pady=(4, 0))
         self.button(header, "Veri kaynakları", self.show_sources).pack(side="right", anchor="n")
 
-        workspace = tk.Frame(self.window, bg=BG)
-        workspace.pack(fill="both", expand=True, padx=26, pady=(0, 23))
+        style = ttk.Style(self.window)
+        style.theme_use('clam')
+        style.configure('TNotebook', background=BG, borderwidth=0)
+        style.configure('TNotebook.Tab', padding=(18, 9), font=('Segoe UI', 11, 'bold'))
+        style.map('TNotebook.Tab', background=[('selected', PANEL)], foreground=[('selected', MINT)])
+        style.configure('Treeview', rowheight=30, font=('Segoe UI', 10), fieldbackground=PANEL)
+        style.configure('Treeview.Heading', font=('Segoe UI', 10, 'bold'), background=LINE)
+        style.map('Treeview', background=[('selected', '#DFEFE7')], foreground=[('selected', TEXT)])
+        self.tabs = ttk.Notebook(self.window)
+        self.tabs.pack(fill='both', expand=True, padx=24, pady=(0, 21))
+        gallery_page = tk.Frame(self.tabs, bg=BG, padx=10, pady=10)
+        analysis_page = tk.Frame(self.tabs, bg=BG, padx=10, pady=10)
+        self.tabs.add(gallery_page, text='İnternet testleri')
+        self.tabs.add(analysis_page, text='Kendi dosyamı analiz et')
+        self.analysis_page = analysis_page
+        self.gallery = InternetGallery(gallery_page, ROOT, self.open_gallery_sample)
+
+        workspace = tk.Frame(analysis_page, bg=BG)
+        workspace.pack(fill="both", expand=True)
         workspace.columnconfigure(1, weight=1)
         workspace.rowconfigure(0, weight=1)
         sidebar = tk.Frame(workspace, bg=PANEL, padx=17, pady=16, width=282)
         sidebar.grid(row=0, column=0, sticky="ns", padx=(0, 15))
         sidebar.pack_propagate(False)
 
-        self.label(sidebar, "Medya", 14, bold=True).pack(anchor="w", pady=(0, 9))
-        self.pick_button = self.button(sidebar, "Dosya seç", self.pick)
+        self.label(sidebar, "1  Dosyanı aç", 14, bold=True).pack(anchor="w", pady=(0, 9))
+        self.pick_button = self.button(sidebar, "Fotoğraf veya video seç", self.pick, primary=True)
         self.pick_button.pack(fill="x")
         self.name_label = self.label(sidebar, "Dosya seçilmedi", 10, MUTED, wraplength=240, justify="left")
         self.name_label.pack(anchor="w", pady=(8, 13))
-        demo = tk.Frame(sidebar, bg=PANEL)
-        demo.pack(fill="x")
-        self.lying_demo = self.button(demo, "Yatıyor örneği", lambda: self.load(ROOT / "examples/yatiyor.mp4"))
-        self.stand_demo = self.button(demo, "Ayakta örneği", lambda: self.load(ROOT / "examples/ayakta.mp4"))
-        self.lying_demo.pack(side="left", fill="x", expand=True, padx=(0, 3))
-        self.stand_demo.pack(side="left", fill="x", expand=True, padx=(3, 0))
         tk.Frame(sidebar, bg=LINE, height=1).pack(fill="x", pady=17)
 
-        self.label(sidebar, "Analiz bölgesi", 14, bold=True).pack(anchor="w")
+        self.label(sidebar, "2  İneği seç", 14, bold=True).pack(anchor="w")
         self.label(
-            sidebar, "İneğin tamamını kapsayan alanı önizleme üzerinden sürükleyerek seç.",
+            sidebar, "Gövde ve ayaklar içeride kalacak şekilde görüntüde bir kutu çiz.",
             10, MUTED, wraplength=238, justify="left",
         ).pack(anchor="w", pady=(6, 8))
-        self.region_label = self.label(sidebar, "Tam kare", 10, BLUE, bold=True)
+        self.region_label = self.label(sidebar, "Alan seçilmedi", 10, BLUE, bold=True)
         self.region_label.pack(anchor="w", pady=(0, 8))
         self.reset_button = self.button(sidebar, "Tam kareyi kullan", self.reset_roi)
         self.reset_button.pack(fill="x")
+        self.label(sidebar, "Tam kareyi, görüntüyü tek bir inek dolduruyorsa seç.",
+                   9, MUTED, wraplength=232, justify='left').pack(anchor='w', pady=(7, 0))
 
         action_area = tk.Frame(sidebar, bg=PANEL)
         action_area.pack(side="bottom", fill="x")
-        self.analyze_button = self.button(action_area, "Analiz et ve kaydet", self.start, primary=True)
+        self.analyze_button = self.button(action_area, "3  Analiz et", self.start, primary=True)
         self.analyze_button.pack(fill="x")
         self.cancel_button = self.button(action_area, "Analizi durdur", self.request_cancel)
         self.cancel_button.pack(fill="x", pady=(7, 0))
@@ -121,7 +143,8 @@ class Application:
         stage.grid(row=0, column=1, sticky="nsew")
         top = tk.Frame(stage, bg=PANEL)
         top.pack(fill="x", pady=(0, 9))
-        self.label(top, "Önizleme", 14, bold=True).pack(side="left")
+        self.preview_title = self.label(top, "Görüntü", 14, bold=True)
+        self.preview_title.pack(side="left")
         self.frame_info = self.label(top, "", 10, MUTED)
         self.frame_info.pack(side="right")
         self.canvas = tk.Canvas(stage, bg=CANVAS, highlightthickness=0, cursor="crosshair")
@@ -131,8 +154,6 @@ class Application:
         self.canvas.bind("<B1-Motion>", self.move_roi)
         self.canvas.bind("<ButtonRelease-1>", self.end_roi)
 
-        style = ttk.Style(stage)
-        style.theme_use("clam")
         style.configure("Posture.Horizontal.TProgressbar", troughcolor=BG, background=MINT,
                         bordercolor=BG, lightcolor=MINT, darkcolor=MINT, thickness=5)
         self.progress = ttk.Progressbar(stage, style="Posture.Horizontal.TProgressbar", maximum=100)
@@ -143,24 +164,28 @@ class Application:
         result = tk.Frame(stage, bg=PANEL)
         result.pack(fill="x")
         self.summary = []
-        for title, color in zip(LABELS, (BLUE, MINT)):
+        for title, color in zip(DISPLAY_LABELS, (BLUE, MINT, AMBER)):
             card = tk.Frame(result, bg=BG, padx=12, pady=7)
             card.pack(side="left", fill="x", expand=True, padx=(0, 6))
             self.label(card, title, 10, color, BG, bold=True).pack(anchor="w")
             value = self.label(card, "—", 16, background=BG, bold=True)
             value.pack(anchor="w")
             self.summary.append(value)
-        self.open_button = self.button(result, "Çıktıyı aç", self.open_output)
-        self.open_button.pack(side="right", padx=(5, 0))
+        output_actions = tk.Frame(result, bg=PANEL)
+        output_actions.pack(side='right', padx=(4, 0))
+        self.save_button = self.button(output_actions, 'Sonucu kaydet', self.save_output)
+        self.open_button = self.button(output_actions, 'Sonucu aç', self.open_output)
+        self.save_button.pack(side='left', padx=(0, 4))
+        self.open_button.pack(side='left')
         self.update_buttons()
 
     def update_buttons(self):
-        for button in (self.pick_button, self.lying_demo, self.stand_demo):
-            button.configure(state="disabled" if self.busy else "normal")
-        self.reset_button.configure(state="normal" if self.roi is not None and not self.busy else "disabled")
-        self.analyze_button.configure(state="normal" if self.source and not self.busy else "disabled")
+        self.pick_button.configure(state='disabled' if self.busy else 'normal')
+        self.reset_button.configure(state="normal" if self.frame is not None and not self.busy else "disabled")
+        self.analyze_button.configure(state="normal" if self.source and self.region_ready and not self.busy else "disabled")
         self.cancel_button.configure(state="normal" if self.busy and not self.cancel.is_set() else "disabled")
         self.open_button.configure(state="normal" if self.output and not self.busy else "disabled")
+        self.save_button.configure(state="normal" if self.output and not self.busy else "disabled")
 
     def report(self, text, color=MUTED):
         self.status.configure(text=text, fg=color)
@@ -178,37 +203,63 @@ class Application:
         messagebox.showinfo(
             "Veri kaynakları",
             "Eğitim: Nilmini Pusweli, HAMK. CC BY 4.0.\nhttps://doi.org/10.5281/zenodo.20426189\n\n"
-            "Örnek klipler: Huimin Liu, CattleBehaviours6. CC BY 4.0.\nhttps://doi.org/10.5281/zenodo.23064957",
+            "Test klipleri: Huimin Liu, CattleBehaviours6. CC BY 4.0.\nhttps://doi.org/10.5281/zenodo.23064957\n\n"
+            "Fotoğraf kredileri ve lisansları her test örneğinin altında bulunur.",
             parent=self.window,
         )
 
-    def load(self, path):
+    def open_gallery_sample(self, path, roi, expected):
+        self.tabs.select(self.analysis_page)
         if self.busy:
-            return
+            self.report('Devam eden analizin tamamlanmasını bekle.')
+        elif self.load(path, roi, expected):
+            self.start()
+
+    def load(self, path, roi=None, expected=None):
+        if self.busy:
+            return False
         try:
             self.frame = read_preview(path, path.suffix.lower() in VIDEO_TYPES)
         except (OSError, ValueError, cv2.error) as error:
             self.report(str(error), RED)
-            return
+            return False
         self.source = path
+        self.expected = expected
+        self.roi = roi
+        self.anchor = self.hover = None
+        self.region_ready = expected is not None
         self.name_label.configure(text=path.name)
         height, width = self.frame.shape[:2]
         media_type = "Video" if path.suffix.lower() in VIDEO_TYPES else "Fotoğraf"
         self.frame_info.configure(text=f"{media_type}  ·  {width} × {height}")
-        self.reset_roi()
+        self.clear_result()
+        self.region_label.configure(text='Testteki bölge' if roi else ('Tam kare' if self.region_ready else 'Alan seçilmedi'))
+        self.report(f'Gerçek duruş {DISPLAY_LABELS[expected]}. Analiz et tuşuna bas.' if expected is not None
+                    else 'İneğin etrafına kutu çiz veya Tam kareyi kullan tuşuna bas.')
+        self.render()
+        self.update_buttons()
+        return True
 
     def clear_result(self):
+        if self.output is not None:
+            try:
+                self.output.unlink(missing_ok=True)
+            except OSError:
+                pass
         self.output = None
         self.result_frame = None
+        self.preview_title.configure(text='Görüntü')
         self.progress.configure(value=0)
         for value in self.summary:
             value.configure(text="—")
 
     def reset_roi(self):
         self.roi = self.anchor = self.hover = None
+        self.region_ready = True
+        self.expected = None
         self.region_label.configure(text="Tam kare")
         self.clear_result()
-        self.report("İnek kadrajı dolduruyorsa tam kareyle analiz edebilirsin.")
+        self.report('Tam kare seçildi. Analiz et tuşuna bas.')
         self.render()
         self.update_buttons()
 
@@ -217,7 +268,7 @@ class Application:
         canvas.delete("all")
         width, height = max(1, canvas.winfo_width()), max(1, canvas.winfo_height())
         if self.frame is None:
-            canvas.create_text(width / 2, height / 2, text="Bir fotoğraf veya video seç", fill=MUTED,
+            canvas.create_text(width / 2, height / 2, text="Başlamak için bir fotoğraf veya video aç", fill='#D6EBE1',
                                font=("Segoe UI", 13))
             return
         source = self.result_frame if self.result_frame is not None else self.frame
@@ -246,7 +297,7 @@ class Application:
             return
         x, y, dw, dh, w, h = self.canvas_map
         self.canvas.create_rectangle(x+x1*dw/w, y+y1*dh/h, x+x2*dw/w, y+y2*dh/h,
-                                     outline=BLUE, width=2, tags="selection")
+                                     outline='#A4FFDA', width=3, tags="selection")
 
     def source_point(self, event):
         x, y, dw, dh, w, h = self.canvas_map
@@ -275,27 +326,20 @@ class Application:
         width, height = abs(x2-x1), abs(y2-y1)
         if min(width, height) >= 8:
             self.roi = (min(x1, x2), min(y1, y2), width, height)
+            self.region_ready = True
+            self.expected = None
             self.region_label.configure(text=f"Özel bölge  ·  {width} × {height} piksel")
             self.report("Bölge seçildi. Analizi başlatabilirsin.")
         self.draw_selection()
         self.update_buttons()
 
     def start(self):
-        if self.busy or not self.source:
+        if self.busy or not self.source or not self.region_ready:
             return
         video = self.source.suffix.lower() in VIDEO_TYPES
         extension = ".mp4" if video else ".png"
-        location = filedialog.asksaveasfilename(
-            parent=self.window, title="Sonucu kaydet", defaultextension=extension,
-            initialfile=f"{self.source.stem}_sonuc{extension}",
-            filetypes=[("MP4 video", "*.mp4")] if video else [("PNG görüntü", "*.png")],
-        )
-        if not location:
-            return
-        target = Path(location)
-        if target.resolve() == self.source.resolve() or target.suffix.lower() != extension:
-            self.report(f"Girdi dosyasından farklı bir {extension} çıktı seç.", RED)
-            return
+        self.job_number += 1
+        target = Path(self.work_dir.name) / f'analiz-{self.job_number}{extension}'
         self.clear_result()
         self.busy = True
         self.cancel.clear()
@@ -307,22 +351,22 @@ class Application:
     def run_job(self, source, target, frame, roi, video):
         try:
             if video:
-                counts = analyze_video(MODEL, source, target, roi, on_progress=self.progress_update,
+                counts = analyze_video(VIDEO_MODEL, source, target, roi, on_progress=self.progress_update,
                                        is_cancelled=self.cancel.is_set)
                 annotated = read_preview(target, True)
             else:
-                label, annotated = analyze_image(MODEL, frame, roi)
+                label, annotated = analyze_image(PHOTO_MODEL, frame, roi)
                 if self.cancel.is_set():
                     raise AnalysisCancelled()
                 encoded, image = cv2.imencode(".png", annotated)
                 if not encoded:
                     raise ValueError("PNG çıktısı oluşturulamadı.")
                 target.write_bytes(image.tobytes())
-                counts = [int(label == i) for i in range(len(LABELS))]
+                counts = [int(label == i) for i in range(len(DISPLAY_LABELS))]
             self.jobs.put(("done", (target, annotated, counts, video)))
         except AnalysisCancelled:
             self.jobs.put(("stopped", None))
-        except (OSError, ValueError, cv2.error) as error:
+        except (OSError, ValueError, KeyError, cv2.error) as error:
             self.jobs.put(("error", str(error)))
 
     def progress_update(self, done, total):
@@ -344,8 +388,16 @@ class Application:
                 self.progress.configure(value=100)
                 for label, count in zip(self.summary, counts):
                     label.configure(text=f"{count} kare" if video else ("✓" if count else "—"))
-                status = f"{sum(counts)} kare işlendi" if video else LABELS[counts.index(1)]
-                self.report(f"{status}  ·  {self.output.name} kaydedildi", MINT)
+                if video:
+                    self.preview_title.configure(text='Analiz sonucu')
+                    self.report(f'{sum(counts)} kare işlendi. Sonucu açabilir veya kaydedebilirsin.', MINT)
+                else:
+                    index = counts.index(1)
+                    label = DISPLAY_LABELS[index]
+                    self.preview_title.configure(text=f'Tahmin  {label}')
+                    expected = f'  ·  Gerçek duruş {DISPLAY_LABELS[self.expected]}' if self.expected is not None else ''
+                    color = AMBER if index == 2 else (RED if self.expected is not None and self.expected != index else MINT)
+                    self.report(f'{label}{expected}', color)
                 self.render()
             elif kind == "stopped":
                 self.report("Analiz durduruldu.")
@@ -354,7 +406,7 @@ class Application:
                 self.report(f"Analiz tamamlanamadı. {value}", RED)
             self.update_buttons()
         if self.closing and not self.busy:
-            self.window.destroy()
+            self.destroy()
         else:
             self.window.after(60, self.poll)
 
@@ -373,12 +425,44 @@ class Application:
             except OSError as error:
                 self.report(str(error), RED)
 
+    def save_output(self):
+        if not self.output:
+            return
+        extension = self.output.suffix
+        location = filedialog.asksaveasfilename(
+            parent=self.window, title='Sonucu kaydet', defaultextension=extension,
+            initialfile=f'{self.source.stem}_sonuc{extension}',
+            filetypes=[('MP4 video','*.mp4')] if extension=='.mp4' else [('PNG görüntü','*.png')],
+        )
+        if not location:
+            return
+        path = Path(location)
+        if path.resolve() == self.source.resolve() or path.suffix.lower() != extension:
+            self.report(f'Girdiden farklı bir {extension} çıktı seç.', RED)
+            return
+        try:
+            with tempfile.NamedTemporaryFile(dir=path.parent, suffix=extension, delete=False) as stream:
+                staging = Path(stream.name)
+            try:
+                shutil.copyfile(self.output, staging)
+                staging.replace(path)
+            finally:
+                staging.unlink(missing_ok=True)
+        except OSError as error:
+            self.report(str(error), RED)
+        else:
+            self.report(f'{path.name} kaydedildi.', MINT)
+
+    def destroy(self):
+        self.work_dir.cleanup()
+        self.window.destroy()
+
     def close(self):
         if self.busy:
             self.closing = True
             self.request_cancel()
         else:
-            self.window.destroy()
+            self.destroy()
 
 
 def main():

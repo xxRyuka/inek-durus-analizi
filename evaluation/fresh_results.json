@@ -1,0 +1,1100 @@
+{
+  "downloaded_photo_candidates": 193,
+  "video_frames_per_clip": 11,
+  "photos": {
+    "total": 97,
+    "correct": 75,
+    "wrong": 3,
+    "review": 19,
+    "previous_model": {
+      "accuracy": 0.711340206185567,
+      "macro_f1": 0.7021929824561404,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.7288135593220338,
+          "recall": 0.7818181818181819,
+          "f1": 0.7543859649122807,
+          "support": 55
+        },
+        "Ayakta": {
+          "precision": 0.6842105263157895,
+          "recall": 0.6190476190476191,
+          "f1": 0.65,
+          "support": 42
+        }
+      },
+      "confusion_matrix": [
+        [
+          43,
+          12
+        ],
+        [
+          16,
+          26
+        ]
+      ]
+    },
+    "new_model_forced": {
+      "accuracy": 0.9484536082474226,
+      "macro_f1": 0.9478998818347835,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.9807692307692307,
+          "recall": 0.9272727272727272,
+          "f1": 0.9532710280373832,
+          "support": 55
+        },
+        "Ayakta": {
+          "precision": 0.9111111111111111,
+          "recall": 0.9761904761904762,
+          "f1": 0.9425287356321839,
+          "support": 42
+        }
+      },
+      "confusion_matrix": [
+        [
+          51,
+          4
+        ],
+        [
+          1,
+          41
+        ]
+      ]
+    },
+    "samples": [
+      {
+        "id": "N001",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N003",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N005",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N006",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "wrong"
+      },
+      {
+        "id": "N007",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N008",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N009",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N012",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N015",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N016",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N022",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N023",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N025",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N026",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N027",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N030",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N031",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N032",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N034",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N036",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N040",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N042",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N044",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N049",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N050",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N052",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N053",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "wrong"
+      },
+      {
+        "id": "N055",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N058",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N059",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N060",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N061",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N062",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N063",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N065",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N066",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N067",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N069",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N070",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N073",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N074",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N075",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N076",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N077",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N078",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N079",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N081",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N088",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N091",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N093",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N094",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N095",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N097",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N098",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N099",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N100",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N101",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N103",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N104",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N105",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N107",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N108",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N116",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N117",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N119",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N125",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N126",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N132",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N133",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N134",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N135",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N137",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N140",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N141",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N142",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "wrong"
+      },
+      {
+        "id": "N144",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N145",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N146",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N147",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N148",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N149",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N150",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N151",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N152",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N153",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N154",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N155",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N156",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N158",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N161",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N162",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N163",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N165",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "N167",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N169",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "N173",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "N174",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      }
+    ]
+  },
+  "videos": {
+    "total": 24,
+    "correct": 19,
+    "wrong": 4,
+    "review": 1,
+    "previous_model": {
+      "accuracy": 0.625,
+      "macro_f1": 0.6079854809437386,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.7142857142857143,
+          "recall": 0.4166666666666667,
+          "f1": 0.5263157894736842,
+          "support": 12
+        },
+        "Ayakta": {
+          "precision": 0.5882352941176471,
+          "recall": 0.8333333333333334,
+          "f1": 0.6896551724137931,
+          "support": 12
+        }
+      },
+      "confusion_matrix": [
+        [
+          5,
+          7
+        ],
+        [
+          2,
+          10
+        ]
+      ]
+    },
+    "new_model_forced": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8285714285714285,
+      "class_scores": {
+        "Yatıyor": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571,
+          "support": 12
+        },
+        "Ayakta": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 12
+        }
+      },
+      "confusion_matrix": [
+        [
+          12,
+          0
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    "samples": [
+      {
+        "id": "V001",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V002",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V003",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V004",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V005",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V006",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V007",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V008",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 2,
+        "verdict": "review"
+      },
+      {
+        "id": "V009",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V010",
+        "expected": 0,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V011",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V012",
+        "expected": 0,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "correct"
+      },
+      {
+        "id": "V013",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "wrong"
+      },
+      {
+        "id": "V014",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V015",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "wrong"
+      },
+      {
+        "id": "V016",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "wrong"
+      },
+      {
+        "id": "V017",
+        "expected": 1,
+        "previous_model": 0,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V018",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V019",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V020",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 0,
+        "prediction": 0,
+        "verdict": "wrong"
+      },
+      {
+        "id": "V021",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V022",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V023",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      },
+      {
+        "id": "V024",
+        "expected": 1,
+        "previous_model": 1,
+        "proposed": 1,
+        "prediction": 1,
+        "verdict": "correct"
+      }
+    ]
+  }
+}

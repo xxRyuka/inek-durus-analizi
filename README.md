@@ -1,86 +1,58 @@
 # İnek Duruş Analizi
 
-Bu çevrimdışı masaüstü uygulaması, bir fotoğraftaki veya kayıtlı videodaki ineği **Yatıyor** ya da **Ayakta** olarak sınıflandırır. OpenCV ile HOG özellikleri çıkarır ve doğrusal SVM kullanır. Sürükleyerek analiz bölgesi seçilebilir. Çıktı olarak etiketli PNG veya MP4 ve duruş başına kare sayısı alınabilir.
+Çevrimdışı Windows uygulaması bir fotoğraf veya kayıtlı videoda seçilen ineği **Yatıyor** ya da **Ayakta** olarak sınıflandırır. Modelin kararı sınıra yakınsa sonuç **Kontrol gerekli** olarak görünür.
 
-## Uygulamayı çalıştır
+## Uygulamayı aç
 
-Windows için hazırlanan `InekDurusAnalizi.exe` doğrudan açılır. Kaynak kodu çalıştırmak için proje klasöründe [uv](https://docs.astral.sh/uv/) ile şu komutları kullanın.
+Windows paketi, model ve tüm test örneklerini içerir. `dist/InekDurusAnalizi.exe` dosyasını açabilir veya projeyi [uv](https://docs.astral.sh/uv/) ile kaynak koddan çalıştırabilirsin.
 
 ```powershell
 uv sync
 uv run python uygulama.py
 ```
 
-1. **Dosya seç** ile kendi medyanızı açın veya hazır örneklerden birini seçin.
-2. Önizlemede, ineğin gövdesini ve ayaklarını kapsayan alanı sürükleyin. Videoda ayağa kalktığında veya yattığında kullanacağı alanı da seçime dahil edin.
-3. **Analiz et ve kaydet** ile PNG veya MP4 seçin. Tamamlandığında **Çıktıyı aç** ile sonucu görüntüleyin.
+- **İnternet testleri** ilk açılan sekmedir. Fotoğraf ve video listesinden bir örnek seçerek **Gerçek duruş**, **Model tahmini** ve sonucun doğru, hatalı ya da kontrole açık olduğunu görebilirsin. **Bu örneği analiz et** düğmesi aynı dosyayla modeli yeniden çalıştırır.
+- **Kendi dosyamı analiz et** sekmesinde önce dosyayı aç, ardından ineğin gövdesini ve ayaklarını kapsayan bir kutu çiz. İnek kadrajı dolduruyorsa **Tam kareyi kullan** düğmesine bas. **Analiz et** sonucu ekranda gösterir. İstersen **Sonucu kaydet** ile PNG veya sessiz MP4 çıktısı alabilirsin.
 
-Videoda sabit kamera ve seçilen alan içinde kalan bir inek hedeflenir. Kısa duruş geçişlerinde ve ineğin örtüldüğü karelerde tek başına etiket yanıltıcı olabilir. Çıktı kaynak kare hızını kullanır ve sessizdir.
+Video, sabit kamerada seçilen bölgede kalan bir ineği hedefler. Birden çok ineğin bulunduğu görüntüde test edilecek hayvanı kutuyla seç.
 
-## Sunum demosu
-
-Uygulamadaki iki örnekle sırasıyla **Yatıyor** ve **Ayakta** tahminini gösterin. [20 saniyelik hazır demo](outputs/demo.mp4) iki gerçek klipteki etiketleri gösterir. Sonuçları anlatırken tek kaynak ahır testini, başka ahırdan kısa klipleri ve bağımsız internet fotoğraflarını ayrı ölçümler olarak kullanın.
-
-## Windows paketi ve komut satırı
-
-Windows PowerShell'de `./build_windows.ps1`, model ile iki örneği içeren `dist/InekDurusAnalizi.exe` dosyasını oluşturur. Komut satırında video çalıştırmak için aşağıdaki örneği kullanın.
+Windows paketini yeniden oluşturmak için `./build_windows.ps1` çalıştır. Python komut satırıyla video işlemek için şu komutu kullan.
 
 ```powershell
-uv run python inek_durus.py video --girdi kayit.mp4 --cikti outputs/kayit_sonuc.mp4 --bolge-sec
+uv run python inek_durus.py video --girdi kayit.mp4 --cikti outputs/sonuc.mp4 --bolge-sec
 ```
 
-Açılan pencerede dikdörtgeni çizin ve **Enter** tuşuna basın. `--roi 120 80 320 240` biçiminde piksel koordinatı da verilebilir. İneğe önceden kırpılmış videolarda bölge seçimi atlanabilir.
+## Yeni internet testleri
 
-## Modeli yeniden eğitme
+Wikimedia Commons'tan 193 aday görsel toplandı. Belirgin tekrarlar, sanat eserleri ve duruşu güvenilir biçimde seçilemeyen kareler elendikten sonra **97 fotoğraf** kaldı. Model çalıştırılmadan önce, her fotoğrafta bir ineğin kutusu ve duruşu görsel olarak işaretlendi. Fotoğraflardan 55'i yatıyor, 42'si ayakta. [Fotoğraf kaynakları, lisansları ve etiketleri](evaluation/fresh.json)
 
-[HAMK veri arşivini](https://zenodo.org/records/20426189) `data/CowAnalysis_Dataset.zip` konumuna koyun. ZIP dosyasını açmanıza gerek yoktur.
+**24 test klibi**, CattleBehaviours6 içinden iki temel duruş dengeli olacak şekilde ayrıldı. Klip sonucu, zaman boyunca eşit aralıkla alınan 11 karenin çoğunluğuyla oluşturuldu. Uygulamanın kendi dosya analizi tüm kareleri işler. [Klip kaynakları ve etiketleri](evaluation/clips.json)
 
-```powershell
-uv run python inek_durus.py egit
-```
+| Eğitimden ayrı örnekler | Önceki model | Yeni model, her örneğe karar verildiğinde |
+| --- | ---: | ---: |
+| Fotoğraf, elle seçilen inek bölgesi | 69/97 (%71,1) | 92/97 (%94,8) |
+| Video klibi, 11 kare çoğunluğu | 15/24 (%62,5) | 20/24 (%83,3) |
 
-Eğitim `outputs/model.xml` ve `outputs/sonuclar.json` dosyalarını oluşturur. Veri arşivindeki hazır kutular inek görüntülerini kırpmak için kullanılır. Görüntüler griye çevrilir, en-boy oranı korunarak 64×64 boyutuna getirilir ve HOG betimleyicisi çıkarılır. OpenCV'nin doğrusal SVM'i bu betimleyicilerden iki duruşu öğrenir. Eğitim sırasında yatay yansıma ve biraz genişletilmiş kutular da kullanılır. Video tahmininde varsayılan olarak beş karelik çoğunluk filtresi uygulanır. `--pencere 1` doğrudan kare tahminini gösterir.
+Uygulamada düşük skorlu tahminler kontrol için işaretlendiğinde fotoğraf sayımı **75 doğru · 3 hatalı · 19 kontrol gerekli**, klip sayımı **19 doğru · 4 hatalı · 1 kontrol gerekli**. Tablo eşit koşullarda yapılan iki sınıflı karşılaştırmayı gösterir. Uygulama ise kontrol durumunu ayrı gösterir. Ölçümler seçilen fotoğrafları ve klipleri temsil eder. [Örnek bazında sonuçlar](evaluation/fresh_results.json)
 
-## Değerlendirme
+![Yeni fotoğraf ve video testleri](evaluation/sunum_sonuclari.png)
 
-### Kaynak ahır ve ayrı video klipleri
+## Eğitim ve tekrar üretim
 
-Arşivde aynı kaydın kareleri iki klasöre dağıldığı için kayıt önekleriyle yeni bir ayrım yapıldı. Eğitim, doğrulama ve test kümeleri sırasıyla 515, 112 ve 142 görüntü içerir. SVM'in `C` değeri doğrulama kümesindeki macro F1'e göre seçildi. 6.500 yinelemeli iki ek eğitim denemesi doğrulamada %84,0 ve %83,1 macro F1 verdi. Bu nedenle %85,6 doğrulama macro F1 sağlayan model korundu.
+Yeni modeller OpenCV DNN ile hazır MobileNetV2 özelliklerini çıkarır ve doğrusal SVM kullanır. Fotoğraf modeli ayrıca HOG kullanır ve HAMK ahır kayıtlarıyla önceki internet fotoğraflarının bir bölümünden öğrenir. Eski fotoğrafların geliştirme ayrımı fotoğrafçıya göre, HAMK ayrımı kaynak kayda göre yapıldı. Video modeli için HAMK desteğiyle 96 eğitim klibi ve 32 doğrulama klibi kullanıldı. Yeni test klipleri bu iki gruptan ayrı tutuldu. [Fotoğraf eğitimi](evaluation/validation_v2.json) · [Video eğitim dosyaları](evaluation/video_training.json) · [Video doğrulaması](evaluation/validation_video.json)
 
-Test kümesindeki 1.402 inek kutusunda doğruluk **%81,0**, macro F1 **%80,5** çıktı. Doğrulama kümesinde seçilen `C` değeri `0.05`.
-
-| Duruş | Kesinlik | Duyarlılık | F1 | Test örneği |
-| --- | ---: | ---: | ---: | ---: |
-| Yatıyor | %78,5 | %89,3 | %83,6 | 760 |
-| Ayakta | %84,9 | %71,0 | %77,4 | 642 |
-
-Başka bir ahırdan gelen 18 kırpılmış klipte, kare tahminlerinin çoğunluğu **15 klipte** kaynak etiketiyle eşleşti. Yatıyor için 3/6, ayakta için 12/12 klip doğru çıktı. Demo, her iki duruş için doğru işlenen birer klibi gösterir. [Kutu düzeyindeki sonuçlar](outputs/sonuclar.json) · [Klip düzeyindeki sonuçlar](outputs/video_testi.json)
-
-### Bağımsız internet fotoğrafları
-
-Wikimedia Commons'tan 126 aday görsel indirildi. Pozu belirsiz, çok küçük, tekrar eden veya kadrajda tek bir hedef seçilemeyen örnekler elendi. Kalan **78 fotoğrafın** her biri için bir inek elle seçildi. İlk tahminden önce **42 Yatıyor** ve **36 Ayakta** etiketi ve hedef kutusu kaydedildi. Fotoğrafların tamamı eğitim kümesinin dışındadır. [Görsel kaynakları, lisansları ve etiketleri](evaluation/commons.json)
-
-| Aynı 78 fotoğraf üzerinde | Doğru | Doğruluk | Macro F1 |
-| --- | ---: | ---: | ---: |
-| Elle seçilen inek bölgesi | 59 | %75,6 | %75,1 |
-| Her yönde %15 genişletilmiş bölge | 59 | %75,6 | %74,7 |
-| Tam fotoğraf | 56 | %71,8 | %68,8 |
-
-Seçilen bölgede 42 yatışın 35'i ve 36 ayakta örneğinin 24'ü doğru bulundu. En sık hata, ayaktaki bir ineğin yatıyor olarak etiketlenmesiydi. Fotoğraf kümesinin tek bir görsel incelemeyle etiketlenmesi ve zor vakaların bir bölümünün elenmesi, sonuçların tüm saha görüntülerine genellenmesini sınırlar. [Fotoğraf bazında tahminler](evaluation/commons_results.json)
-
-![Bağımsız fotoğraf testinde bölgeye göre doğruluk ve karışıklık matrisi](evaluation/sunum_sonuclari.png)
+[HAMK arşivini](https://zenodo.org/records/20426189) `data/CowAnalysis_Dataset.zip` konumuna koy. Ardından aşağıdaki komutları kullan. Son iki komut hazır modelle ve depodaki test dosyalarıyla çalışır.
 
 ```powershell
-uv run python degerlendir.py
+uv run python egit_v2.py
+uv run python egit_video.py --video-arsivi data/CattleBehaviours6.zip
+uv run python yeni_testler.py
 uv run python -m unittest discover -s tests -v
 ```
 
-İlk bağımsız değerlendirme manifestteki fotoğrafları internetteki kaynaklarından alır ve `data/commons` altına önbelleğe yazar.
-
 ## Veri kaynakları
 
-Nilmini Pusweli, *Dataset for A Computer Vision-based system for dairy cow behaviour monitoring in a barn environment* (2026). 769 görüntü ve 8.722 duruş kutusu. Veri seti [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) lisansıyla dağıtılır. [Zenodo kaydı](https://doi.org/10.5281/zenodo.20426189)
-
-Huimin Liu, *CattleBehaviours6* (2026), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Demo girdileri `lying-ruminating/00107.mp4` ve `standing-ruminating/00242.mp4` kliplerinden alınmıştır. Demo için bu kliplere tahmin etiketleri eklendi ve iki klip bir videoda birleştirildi. [Zenodo kaydı](https://doi.org/10.5281/zenodo.23064957)
-
-Wikimedia Commons görselleri kendi dosya sayfalarında belirtilen lisanslar altında yayımlanmıştır. Yaratıcı, dosya sayfası ve lisans bilgileri [fotoğraf manifestinde](evaluation/commons.json) yer alır.
+- Nilmini Pusweli, HAMK ahır görüntüleri. CC BY 4.0. [Zenodo](https://zenodo.org/records/20426189)
+- Huimin Liu, CattleBehaviours6. CC BY 4.0. Test klipleri kaynak MP4 dosyalarıdır. [Zenodo](https://zenodo.org/records/23064957)
+- Wikimedia Commons. Test görselleri yeniden boyutlandırılmış JPEG kopyalarıdır. Her görsel için yaratıcı, dosya sayfası ve lisans bilgileri galeride ve manifestte yer alır. [Manifest](evaluation/fresh.json)
+- ONNX Model Zoo MobileNetV2. Apache 2.0. Özellik ağına yapılan değişiklikler model notunda yer alır. [Model notu](models/NOTICE.md)

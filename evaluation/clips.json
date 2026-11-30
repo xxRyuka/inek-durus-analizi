@@ -1,0 +1,221 @@
+{
+  "source": "CattleBehaviours6",
+  "samples": [
+    {
+      "id": "V001",
+      "source": "lying-ruminating/00152.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V002",
+      "source": "lying-ruminating/00286.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V003",
+      "source": "lying-ruminating/00178.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V004",
+      "source": "lying-ruminating/00013.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V005",
+      "source": "lying-ruminating/00030.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V006",
+      "source": "lying-ruminating/00246.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V007",
+      "source": "lying-self-grooming/00106.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V008",
+      "source": "lying-self-grooming/00002.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V009",
+      "source": "lying-self-grooming/00028.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V010",
+      "source": "lying-self-grooming/00133.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V011",
+      "source": "lying-self-grooming/00037.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V012",
+      "source": "lying-self-grooming/00129.mp4",
+      "class_id": 0,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V013",
+      "source": "standing-ruminating/00027.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V014",
+      "source": "standing-ruminating/00291.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V015",
+      "source": "standing-ruminating/00017.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V016",
+      "source": "standing-ruminating/00058.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V017",
+      "source": "standing-ruminating/00199.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V018",
+      "source": "standing-ruminating/00239.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V019",
+      "source": "standing-self-grooming/00188.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V020",
+      "source": "standing-self-grooming/00060.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V021",
+      "source": "standing-self-grooming/00152.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V022",
+      "source": "standing-self-grooming/00162.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V023",
+      "source": "standing-self-grooming/00277.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    },
+    {
+      "id": "V024",
+      "source": "standing-self-grooming/00329.mp4",
+      "class_id": 1,
+      "media_type": "video",
+      "page": "https://zenodo.org/records/23064957",
+      "artist": "Huimin Liu",
+      "license": "CC BY 4.0"
+    }
+  ]
+}

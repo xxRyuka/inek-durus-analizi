@@ -1,0 +1,434 @@
+{
+  "selected": {
+    "c": 8,
+    "svm": "posture.xml",
+    "backbone": "mobilenetv2-features.onnx",
+    "image_side": 160,
+    "hog_weight": 0.7,
+    "review_margin": 0.512748658657074
+  },
+  "training_samples": {
+    "barn_train": 4848,
+    "barn_test": 1402,
+    "barn_validation": 1006,
+    "photo_train": 1160,
+    "photo_validation": 20
+  },
+  "photo_train_ids": [
+    "W003",
+    "W016",
+    "W022",
+    "W061",
+    "W122",
+    "W004",
+    "W005",
+    "W012",
+    "W014",
+    "W018",
+    "W019",
+    "W032",
+    "W035",
+    "W043",
+    "W045",
+    "W006",
+    "W047",
+    "W009",
+    "W010",
+    "W023",
+    "W034",
+    "W013",
+    "W053",
+    "W113",
+    "W115",
+    "W117",
+    "W118",
+    "W121",
+    "W123",
+    "W124",
+    "W126",
+    "W017",
+    "W021",
+    "W024",
+    "W027",
+    "W033",
+    "W044",
+    "W046",
+    "W050",
+    "W051",
+    "W054",
+    "W056",
+    "W062",
+    "W066",
+    "W071",
+    "W089",
+    "W090",
+    "W076",
+    "W079",
+    "W081",
+    "W092",
+    "W096",
+    "W100",
+    "W102",
+    "W103",
+    "W108",
+    "W114",
+    "W116"
+  ],
+  "photo_validation_ids": [
+    "W082",
+    "W101",
+    "W028",
+    "W110",
+    "W041",
+    "W070",
+    "W107",
+    "W025",
+    "W065",
+    "W049",
+    "W007",
+    "W048",
+    "W095",
+    "W106",
+    "W080",
+    "W060",
+    "W105",
+    "W002",
+    "W069",
+    "W098"
+  ],
+  "trials": [
+    {
+      "hog_weight": 0,
+      "c": 5,
+      "barn": {
+        "accuracy": 0.8747514910536779,
+        "macro_f1": 0.8726244453019487,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8360927152317881,
+            "recall": 0.9492481203007519,
+            "f1": 0.8890845070422535,
+            "support": 532
+          },
+          "Ayakta": {
+            "precision": 0.9328358208955224,
+            "recall": 0.7911392405063291,
+            "f1": 0.8561643835616438,
+            "support": 474
+          }
+        },
+        "confusion_matrix": [
+          [
+            505,
+            27
+          ],
+          [
+            99,
+            375
+          ]
+        ]
+      },
+      "photo": {
+        "accuracy": 0.9,
+        "macro_f1": 0.898989898989899,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "support": 10
+          },
+          "Ayakta": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      },
+      "selection_macro_f1": 0.8858071721459239
+    },
+    {
+      "hog_weight": 0.35,
+      "c": 2,
+      "barn": {
+        "accuracy": 0.8807157057654076,
+        "macro_f1": 0.8784950782052057,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8377049180327869,
+            "recall": 0.9605263157894737,
+            "f1": 0.8949211908931699,
+            "support": 532
+          },
+          "Ayakta": {
+            "precision": 0.946969696969697,
+            "recall": 0.7911392405063291,
+            "f1": 0.8620689655172413,
+            "support": 474
+          }
+        },
+        "confusion_matrix": [
+          [
+            511,
+            21
+          ],
+          [
+            99,
+            375
+          ]
+        ]
+      },
+      "photo": {
+        "accuracy": 0.9,
+        "macro_f1": 0.898989898989899,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8333333333333334,
+            "recall": 1.0,
+            "f1": 0.9090909090909091,
+            "support": 10
+          },
+          "Ayakta": {
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8888888888888888,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            2,
+            8
+          ]
+        ]
+      },
+      "selection_macro_f1": 0.8887424885975523
+    },
+    {
+      "hog_weight": 0.35,
+      "c": 8,
+      "barn": {
+        "accuracy": 0.8866799204771372,
+        "macro_f1": 0.8843762098335269,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8392857142857143,
+            "recall": 0.9718045112781954,
+            "f1": 0.9006968641114983,
+            "support": 532
+          },
+          "Ayakta": {
+            "precision": 0.9615384615384616,
+            "recall": 0.7911392405063291,
+            "f1": 0.8680555555555556,
+            "support": 474
+          }
+        },
+        "confusion_matrix": [
+          [
+            517,
+            15
+          ],
+          [
+            99,
+            375
+          ]
+        ]
+      },
+      "photo": {
+        "accuracy": 0.95,
+        "macro_f1": 0.949874686716792,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "support": 10
+          },
+          "Ayakta": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "selection_macro_f1": 0.9171254482751594
+    },
+    {
+      "hog_weight": 0.7,
+      "c": 2,
+      "barn": {
+        "accuracy": 0.8846918489065606,
+        "macro_f1": 0.8823477222867466,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.8376623376623377,
+            "recall": 0.9699248120300752,
+            "f1": 0.8989547038327527,
+            "support": 532
+          },
+          "Ayakta": {
+            "precision": 0.958974358974359,
+            "recall": 0.7890295358649789,
+            "f1": 0.8657407407407407,
+            "support": 474
+          }
+        },
+        "confusion_matrix": [
+          [
+            516,
+            16
+          ],
+          [
+            100,
+            374
+          ]
+        ]
+      },
+      "photo": {
+        "accuracy": 0.95,
+        "macro_f1": 0.949874686716792,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "support": 10
+          },
+          "Ayakta": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "selection_macro_f1": 0.9161112045017693
+    },
+    {
+      "hog_weight": 0.7,
+      "c": 8,
+      "barn": {
+        "accuracy": 0.8876739562624254,
+        "macro_f1": 0.8853575127548061,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.839546191247974,
+            "recall": 0.9736842105263158,
+            "f1": 0.9016536118363795,
+            "support": 532
+          },
+          "Ayakta": {
+            "precision": 0.9640102827763496,
+            "recall": 0.7911392405063291,
+            "f1": 0.8690614136732329,
+            "support": 474
+          }
+        },
+        "confusion_matrix": [
+          [
+            518,
+            14
+          ],
+          [
+            99,
+            375
+          ]
+        ]
+      },
+      "photo": {
+        "accuracy": 0.95,
+        "macro_f1": 0.949874686716792,
+        "class_scores": {
+          "Yatıyor": {
+            "precision": 0.9090909090909091,
+            "recall": 1.0,
+            "f1": 0.9523809523809523,
+            "support": 10
+          },
+          "Ayakta": {
+            "precision": 1.0,
+            "recall": 0.9,
+            "f1": 0.9473684210526315,
+            "support": 10
+          }
+        },
+        "confusion_matrix": [
+          [
+            10,
+            0
+          ],
+          [
+            1,
+            9
+          ]
+        ]
+      },
+      "selection_macro_f1": 0.917616099735799
+    }
+  ],
+  "barn_test": {
+    "accuracy": 0.8901569186875892,
+    "macro_f1": 0.8861821018893388,
+    "class_scores": {
+      "Yatıyor": {
+        "precision": 0.8351769911504425,
+        "recall": 0.993421052631579,
+        "f1": 0.9074519230769231,
+        "support": 760
+      },
+      "Ayakta": {
+        "precision": 0.9899598393574297,
+        "recall": 0.7679127725856698,
+        "f1": 0.8649122807017544,
+        "support": 642
+      }
+    },
+    "confusion_matrix": [
+      [
+        755,
+        5
+      ],
+      [
+        149,
+        493
+      ]
+    ]
+  }
+}

@@ -7,7 +7,7 @@ import os
 import re
 import shutil
 import tempfile
-from collections import deque
+from collections import Counter, deque
 from pathlib import Path
 from xml.etree import ElementTree
 from zipfile import BadZipFile, ZipFile
@@ -15,9 +15,12 @@ from zipfile import BadZipFile, ZipFile
 import cv2
 import numpy as np
 
+from posture_features import MobileNetFeatures, combine_features, normalized_rows
+
 
 LABELS = ("Yatıyor", "Ayakta")
-VIDEO_LABELS = ("Yatiyor", "Ayakta")
+DISPLAY_LABELS = (*LABELS, "Kontrol gerekli")
+VIDEO_LABELS = ("Yatiyor", "Ayakta", "Kontrol gerekli")
 GROUPS = {
     "train": (1, 3, 4, 6, 7, 8, 9),
     "validation": (5, 10),
@@ -45,7 +48,7 @@ def features(image):
 
 def box_crop(image, box, margin):
     center_x, center_y, box_width, box_height = box
-    height, width = image.shape
+    height, width = image.shape[:2]
     half_width = box_width * (0.5 + margin)
     half_height = box_height * (0.5 + margin)
     left = max(0, math.floor((center_x - half_width) * width))
@@ -194,7 +197,7 @@ def train(archive, output_dir):
 
 def draw_prediction(frame, roi, class_id):
     left, top, width, height = roi
-    color = ((222, 156, 57), (73, 205, 112))[class_id]
+    color = ((222, 156, 57), (73, 205, 112), (83, 181, 255))[class_id]
     cv2.rectangle(frame, (left, top), (left + width - 1, top + height - 1), color, 2)
     font_size = max(0.48, min(1.0, frame.shape[1] / 800))
     label = VIDEO_LABELS[class_id]
@@ -210,16 +213,51 @@ class AnalysisCancelled(Exception):
     """Kullanıcı devam eden video analizini durdurdu."""
 
 
-def load_model(path):
+def read_svm(path):
     storage = cv2.FileStorage(path.read_text(encoding="utf-8"), cv2.FILE_STORAGE_READ | cv2.FILE_STORAGE_MEMORY)
     try:
         model = cv2.ml.SVM_create()
         model.read(storage.getFirstTopLevelNode())
-        if not model.isTrained() or model.getVarCount() != HOG.getDescriptorSize():
-            raise ValueError("Dosya, bu projeye ait bir HOG/SVM modeli olmalı.")
+        if not model.isTrained():
+            raise ValueError("Eğitilmiş duruş modeli okunamadı.")
         return model
     finally:
         storage.release()
+
+
+def load_model(path):
+    model = read_svm(path)
+    if model.getVarCount() != HOG.getDescriptorSize():
+        raise ValueError("HOG/SVM modelinin özellik boyutu uyuşmuyor.")
+    return model
+
+
+class PosturePredictor:
+    def __init__(self, svm, backbone=None, hog_weight=0, review_margin=0):
+        self.svm = svm
+        self.backbone = backbone
+        self.hog_weight = hog_weight
+        self.review_margin = review_margin
+
+    def classify(self, crops):
+        hog = np.asarray([features(image) for image in crops], dtype=np.float32)
+        rows = hog
+        if self.backbone is not None:
+            rows = combine_features(self.backbone(crops), normalized_rows(hog), self.hog_weight)
+        forced = self.svm.predict(rows)[1].ravel().astype(np.int32)
+        if self.review_margin == 0:
+            return forced, forced.copy()
+        distance = np.abs(self.svm.predict(rows, flags=cv2.ml.STAT_MODEL_RAW_OUTPUT)[1].ravel())
+        return forced, np.where(distance < self.review_margin, 2, forced)
+
+
+def load_predictor(path):
+    if path.suffix.lower() != '.json':
+        return PosturePredictor(load_model(path))
+    config = json.loads(path.read_text(encoding='utf-8'))
+    svm = read_svm(path.parent / config['svm'])
+    backbone = MobileNetFeatures(path.parent / config['backbone'], config['image_side'])
+    return PosturePredictor(svm, backbone, config['hog_weight'], config['review_margin'])
 
 
 def open_capture(path, work_dir):
@@ -258,15 +296,24 @@ def checked_roi(frame, roi):
     return left, top, width, height
 
 
+def roi_from_bounds(frame, bounds):
+    if bounds is None:
+        return None
+    height, width = frame.shape[:2]
+    x1, y1, x2, y2 = bounds
+    x, y = round(x1 * width), round(y1 * height)
+    return checked_roi(frame, (x, y, round(x2 * width)-x, round(y2 * height)-y))
+
+
 def predict_roi(model, frame, roi):
     left, top, width, height = roi
     crop = frame[top:top + height, left:left + width]
-    return int(model.predict(features(crop)[None, :])[1][0, 0])
+    return int(model.classify([crop])[1][0])
 
 
 def analyze_image(model_path, frame, roi=None):
     roi = checked_roi(frame, roi)
-    class_id = predict_roi(load_model(model_path), frame, roi)
+    class_id = predict_roi(load_predictor(model_path), frame, roi)
     annotated = frame.copy()
     draw_prediction(annotated, roi, class_id)
     return class_id, annotated
@@ -294,12 +341,12 @@ def analyze_video(
 
     with tempfile.TemporaryDirectory(prefix="inek-video-") as work_dir:
         work_dir = Path(work_dir)
-        model = load_model(model_path)
+        model = load_predictor(model_path)
         capture = open_capture(input_path, work_dir)
 
         writer = None
         result = work_dir / "result.mp4"
-        counts = [0, 0]
+        counts = [0, 0, 0] if model.review_margin else [0, 0]
         try:
             ok, frame = capture.read()
             if not ok:
@@ -336,9 +383,9 @@ def analyze_video(
                     raise ValueError("Videonun kare boyutları işlem sırasında değişti.")
                 class_id = predict_roi(model, frame, roi)
                 history.append(class_id)
-                votes = sum(history) * 2
-                if votes != len(history):
-                    class_id = int(votes > len(history))
+                majority, votes = Counter(history).most_common(1)[0]
+                if class_id < 2 and majority < 2 and votes * 2 > len(history):
+                    class_id = majority
                 draw_prediction(frame, roi, class_id)
                 if frame_width != output_width or frame_height != output_height:
                     frame = cv2.copyMakeBorder(
@@ -373,6 +420,7 @@ def analyze_video(
 
 
 def main():
+    cv2.setNumThreads(4)
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     training = commands.add_parser("egit", help="HAMK arşivinden modeli eğit ve test et.")
@@ -382,7 +430,7 @@ def main():
     video = commands.add_parser("video", help="Bir MP4 dosyasında seçilen bölgeyi sınıflandır.")
     video.add_argument("--girdi", type=Path, required=True)
     video.add_argument("--cikti", type=Path, required=True)
-    video.add_argument("--model", type=Path, default=Path("outputs/model.xml"))
+    video.add_argument("--model", type=Path, default=Path("models/video-posture.json"))
     regions = video.add_mutually_exclusive_group()
     regions.add_argument("--roi", type=int, nargs=4, metavar=("X", "Y", "GENİŞLİK", "YÜKSEKLİK"))
     regions.add_argument("--bolge-sec", action="store_true", help="İlk karede fare ile bölge seç.")
@@ -396,7 +444,8 @@ def main():
             if args.pencere < 1:
                 parser.error("--pencere en az 1 olmalı.")
             counts = analyze_video(args.model, args.girdi, args.cikti, args.roi, args.bolge_sec, args.pencere)
-            print(f"{sum(counts)} kare işlendi. Yatıyor: {counts[0]}, ayakta: {counts[1]}. Çıktı: {args.cikti}")
+            summary = ', '.join(f'{state}: {count}' for state, count in zip(DISPLAY_LABELS, counts))
+            print(f"{sum(counts)} kare işlendi. {summary}. Çıktı: {args.cikti}")
     except (OSError, ValueError, KeyError, RuntimeError, BadZipFile, cv2.error) as error:
         parser.exit(1, f"Hata: {error}\n")
 
