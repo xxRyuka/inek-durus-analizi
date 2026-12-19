@@ -1,20 +1,39 @@
-$ErrorActionPreference = 'Stop'
+﻿$ErrorActionPreference = 'Stop'
 Push-Location -LiteralPath $PSScriptRoot
 try {
+    if (-not (Test-Path -LiteralPath 'assets/cattle_vision.ico')) {
+        uv run --no-sync python scripts/generate_app_icon.py
+    }
+
     $options = @(
-        '--noconfirm', '--log-level=WARN', '--onefile', '--windowed',
-        '--name', 'InekDurusAnalizi',
-        '--add-data', 'models:models',
-        '--add-data', 'evaluation/fresh.json:evaluation',
-        '--add-data', 'evaluation/clips.json:evaluation',
-        '--add-data', 'evaluation/fresh_results.json:evaluation',
-        '--add-data', 'evaluation/photos:evaluation/photos',
-        '--add-data', 'evaluation/clips:evaluation/clips',
-        'uygulama.py'
+        '--noconfirm', '--log-level=WARN', '--onedir', '--windowed',
+        '--name', 'CattleVision',
+        '--icon', 'assets/cattle_vision.ico',
+        '--paths', 'src',
+        '--add-data', 'models/manifest.json;models',
+        '--add-data', 'models/cow_detector.onnx;models',
+        '--add-data', 'models/posture_classifier.onnx;models',
+        '--add-data', 'assets/cattle_vision.ico;assets',
+        '--add-data', 'assets/cattle_vision.png;assets',
+        '--exclude-module', 'torch',
+        '--exclude-module', 'torchvision',
+        '--exclude-module', 'ultralytics',
+        '--exclude-module', 'timm',
+        '--exclude-module', 'PySide6.QtWebEngineCore',
+        '--exclude-module', 'PySide6.QtWebEngineWidgets',
+        '--exclude-module', 'PySide6.QtPdf',
+        '--exclude-module', 'matplotlib',
+        '--exclude-module', 'pytest',
+        'src/cattle_vision/ui/app.py'
     )
-    uv run --with pyinstaller==6.22.3 python -m PyInstaller @options
+
+    if (Test-Path -LiteralPath 'models/posture_fast.onnx') {
+        $options += @('--add-data', 'models/posture_fast.onnx;models')
+    }
+
+    uv run --with pyinstaller python -m PyInstaller @options
     if ($LASTEXITCODE -ne 0) { throw 'Windows paketi oluşturulamadı.' }
-    Get-Item -LiteralPath 'dist/InekDurusAnalizi.exe'
+    Get-Item -LiteralPath 'dist/CattleVision/CattleVision.exe'
 } finally {
     Pop-Location
 }

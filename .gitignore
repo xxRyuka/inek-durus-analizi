@@ -1,7 +1,11 @@
-/.venv/
-/data/
-/build/
-/dist/
-/InekDurusAnalizi.spec
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+.pytest_cache/
+build/
+dist/
+runs/
+data/
+outputs/
+test_medya/
+*.onnx.data

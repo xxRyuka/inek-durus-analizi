@@ -1,7 +1,0 @@
-{
-  "svm": "video-posture.xml",
-  "backbone": "mobilenetv2-features.onnx",
-  "image_side": 160,
-  "hog_weight": 0.7,
-  "review_margin": 0.13852393627166748
-}

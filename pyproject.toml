@@ -1,8 +1,52 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
 [project]
-name = "inek-durus-analizi"
-version = "1.0.0"
-requires-python = ">=3.11,<3.15"
+name = "cattle-vision"
+version = "2.3.0"
+description = "Sığır duruş ve davranış analizi için modüler görüntü işleme platformu"
+readme = "README.md"
+requires-python = ">=3.11,<3.14"
 dependencies = [
-    "numpy>=2,<3",
-    "opencv-python>=4.12,<5",
+    "numpy>=2.0,<3",
+    "onnxruntime-directml>=1.20,<2; sys_platform == 'win32'",
+    "onnxruntime>=1.20,<2; sys_platform != 'win32'",
+    "opencv-python>=4.10,<5",
+    "pillow>=11.0,<13",
+    "PySide6>=6.8,<7",
 ]
+
+[project.scripts]
+cattle-vision = "cattle_vision.ui.app:main"
+cattle-vision-cli = "cattle_vision.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3,<10",
+]
+train = [
+    "onnx>=1.17,<2",
+    "onnxscript>=0.2",
+    "scikit-learn>=1.5,<2",
+    "timm>=1.0.15,<2",
+    "torch>=2.7.0",
+    "torchvision>=0.22.0",
+    "ultralytics>=8.3.100,<9",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cattle_vision"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128", group = "train" }
+torchvision = { index = "pytorch-cu128", group = "train" }

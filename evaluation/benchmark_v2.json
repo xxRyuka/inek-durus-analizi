@@ -1,0 +1,189 @@
+{
+  "model_version": "2.3.0",
+  "active_provider": "DmlExecutionProvider",
+  "speed_benchmark_15cow_barn": {
+    "provider": "DmlExecutionProvider",
+    "accurate_ms": 75.4,
+    "accurate_fps": 13.3,
+    "fast_ms": 46.8,
+    "fast_fps": 21.3
+  },
+  "hamk_test_gt_boxes": {
+    "samples": 1402,
+    "accuracy": 0.9593,
+    "macro_f1": 0.9588,
+    "lying_recall": 0.9947,
+    "standing_recall": 0.9174,
+    "confusion_matrix": [
+      [
+        756,
+        4
+      ],
+      [
+        53,
+        589
+      ]
+    ]
+  },
+  "hamk_test_auto_end_to_end": {
+    "gt_cows": 1402,
+    "detection_recall_iou45": 0.8688,
+    "samples": 1218,
+    "accuracy": 0.9901,
+    "macro_f1": 0.9898,
+    "lying_recall": 0.9972,
+    "standing_recall": 0.9799,
+    "confusion_matrix": [
+      [
+        718,
+        2
+      ],
+      [
+        10,
+        488
+      ]
+    ]
+  },
+  "fresh_97_photos_gt_box": {
+    "samples": 97,
+    "accuracy": 0.9897,
+    "macro_f1": 0.9895,
+    "lying_recall": 0.9818,
+    "standing_recall": 1.0,
+    "confusion_matrix": [
+      [
+        54,
+        1
+      ],
+      [
+        0,
+        42
+      ]
+    ],
+    "uncertain_count": 2
+  },
+  "fresh_97_photos_auto": {
+    "target_cow_detected": 89,
+    "detection_rate": 0.9175,
+    "avg_ms_per_photo_both_modes": 129.5,
+    "samples": 89,
+    "accuracy": 0.9888,
+    "macro_f1": 0.9887,
+    "lying_recall": 0.9787,
+    "standing_recall": 1.0,
+    "confusion_matrix": [
+      [
+        46,
+        1
+      ],
+      [
+        0,
+        42
+      ]
+    ]
+  },
+  "clips_24_auto": {
+    "detected_clips": 24,
+    "detection_rate": 1.0,
+    "samples": 24,
+    "accuracy": 0.9167,
+    "macro_f1": 0.9161,
+    "lying_recall": 1.0,
+    "standing_recall": 0.8333,
+    "confusion_matrix": [
+      [
+        12,
+        0
+      ],
+      [
+        2,
+        10
+      ]
+    ]
+  },
+  "clips_24_full_frame": {
+    "samples": 24,
+    "accuracy": 0.9167,
+    "macro_f1": 0.9161,
+    "lying_recall": 1.0,
+    "standing_recall": 0.8333,
+    "confusion_matrix": [
+      [
+        12,
+        0
+      ],
+      [
+        2,
+        10
+      ]
+    ]
+  },
+  "negative_non_cow_test": {
+    "tested_images": 4,
+    "false_positive_cows": 0,
+    "passed": true
+  },
+  "real_negative_sheep_horse_barn_test": {
+    "tested_images": 12,
+    "clean_zero_fp": 11,
+    "false_positive_files": [
+      {
+        "file": "negatif_02_koyun.jpg",
+        "cows": 8
+      }
+    ]
+  },
+  "fast_profile_benchmark": {
+    "hamk_test_gt_boxes": {
+      "samples": 1402,
+      "accuracy": 0.9358,
+      "macro_f1": 0.9345,
+      "lying_recall": 0.9934,
+      "standing_recall": 0.8676,
+      "confusion_matrix": [
+        [
+          755,
+          5
+        ],
+        [
+          85,
+          557
+        ]
+      ]
+    },
+    "fresh_97_photos_gt_box": {
+      "samples": 97,
+      "accuracy": 0.9072,
+      "macro_f1": 0.9046,
+      "lying_recall": 0.9455,
+      "standing_recall": 0.8571,
+      "confusion_matrix": [
+        [
+          52,
+          3
+        ],
+        [
+          6,
+          36
+        ]
+      ]
+    },
+    "clips_24_auto": {
+      "samples": 24,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "lying_recall": 1.0,
+      "standing_recall": 1.0,
+      "confusion_matrix": [
+        [
+          12,
+          0
+        ],
+        [
+          0,
+          12
+        ]
+      ]
+    }
+  }
+}

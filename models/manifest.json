@@ -1,0 +1,324 @@
+{
+  "version": "2.3.0",
+  "description": "CattleVision v2.3 — 3-Sınıflı Dedektör (cow/person/other) + 3-Sınıflı Veto Sınıflandırıcılar + IoS Çift-Kutu Bastırma + ByteTrack Re-ID",
+  "trained_at": "2026-12-02T20:26:04+00:00",
+  "detector": {
+    "path": "cow_detector.onnx",
+    "input_size": 640,
+    "cow_class_ids": [
+      0
+    ],
+    "default_confidence": 0.34,
+    "nms_iou": 0.5,
+    "nested_ios_threshold": 0.8,
+    "confuser_margin": 0.08,
+    "architecture": "yolo11"
+  },
+  "classifier": {
+    "path": "posture_classifier.onnx",
+    "input_size": 224,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "temperature": 0.8072,
+    "crop_margin": 0.08,
+    "default_review_threshold": 0.65,
+    "not_cow_threshold": 0.5,
+    "architecture": "convnext_tiny",
+    "class_order": [
+      "lying",
+      "standing",
+      "not_cow"
+    ]
+  },
+  "classifier_profiles": {
+    "accurate": {
+      "path": "posture_classifier.onnx",
+      "input_size": 224,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "temperature": 0.8072,
+      "crop_margin": 0.08,
+      "default_review_threshold": 0.65,
+      "not_cow_threshold": 0.5,
+      "architecture": "convnext_tiny",
+      "class_order": [
+        "lying",
+        "standing",
+        "not_cow"
+      ]
+    },
+    "fast": {
+      "path": "posture_fast.onnx",
+      "input_size": 224,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "temperature": 0.7867,
+      "crop_margin": 0.08,
+      "default_review_threshold": 0.65,
+      "not_cow_threshold": 0.5,
+      "architecture": "efficientnet_b0",
+      "class_order": [
+        "lying",
+        "standing",
+        "not_cow"
+      ]
+    }
+  },
+  "metrics": {
+    "detector_val": {
+      "architecture": "yolo11",
+      "backbone": "yolo11s",
+      "classes": [
+        "cow",
+        "person",
+        "other_animal"
+      ],
+      "cow_class_ids": [
+        0
+      ],
+      "onnx_path": "cow_detector.onnx",
+      "input_size": 640,
+      "val_map50_all": 0.7897,
+      "val_map50_cow": 0.912,
+      "val_map50_person": 0.6541,
+      "val_map50_other_animal": 0.8031,
+      "val_precision": 0.7776,
+      "val_recall": 0.7096
+    },
+    "classifier_val": {
+      "barn_f1": 0.986,
+      "barn_acc": 0.9861,
+      "photo_f1": 1.0,
+      "photo_acc": 1.0,
+      "video_f1": 0.9687,
+      "video_acc": 0.9688,
+      "not_cow_f1": 0.9871,
+      "not_cow_recall": 0.9746,
+      "balanced_domain_f1": 0.9855
+    },
+    "classifier_fast_val": {
+      "barn_f1": 0.9602,
+      "barn_acc": 0.9583,
+      "photo_f1": 0.8007,
+      "photo_acc": 0.7,
+      "video_f1": 0.9937,
+      "video_acc": 0.9938,
+      "not_cow_f1": 0.9863,
+      "not_cow_recall": 0.9936,
+      "balanced_domain_f1": 0.9352
+    },
+    "independent_benchmark": {
+      "model_version": "2.3.0",
+      "active_provider": "DmlExecutionProvider",
+      "speed_benchmark_15cow_barn": {
+        "provider": "DmlExecutionProvider",
+        "accurate_ms": 75.4,
+        "accurate_fps": 13.3,
+        "fast_ms": 46.8,
+        "fast_fps": 21.3
+      },
+      "hamk_test_gt_boxes": {
+        "samples": 1402,
+        "accuracy": 0.9593,
+        "macro_f1": 0.9588,
+        "lying_recall": 0.9947,
+        "standing_recall": 0.9174,
+        "confusion_matrix": [
+          [
+            756,
+            4
+          ],
+          [
+            53,
+            589
+          ]
+        ]
+      },
+      "hamk_test_auto_end_to_end": {
+        "gt_cows": 1402,
+        "detection_recall_iou45": 0.8688,
+        "samples": 1218,
+        "accuracy": 0.9901,
+        "macro_f1": 0.9898,
+        "lying_recall": 0.9972,
+        "standing_recall": 0.9799,
+        "confusion_matrix": [
+          [
+            718,
+            2
+          ],
+          [
+            10,
+            488
+          ]
+        ]
+      },
+      "fresh_97_photos_gt_box": {
+        "samples": 97,
+        "accuracy": 0.9897,
+        "macro_f1": 0.9895,
+        "lying_recall": 0.9818,
+        "standing_recall": 1.0,
+        "confusion_matrix": [
+          [
+            54,
+            1
+          ],
+          [
+            0,
+            42
+          ]
+        ],
+        "uncertain_count": 2
+      },
+      "fresh_97_photos_auto": {
+        "target_cow_detected": 89,
+        "detection_rate": 0.9175,
+        "avg_ms_per_photo_both_modes": 129.5,
+        "samples": 89,
+        "accuracy": 0.9888,
+        "macro_f1": 0.9887,
+        "lying_recall": 0.9787,
+        "standing_recall": 1.0,
+        "confusion_matrix": [
+          [
+            46,
+            1
+          ],
+          [
+            0,
+            42
+          ]
+        ]
+      },
+      "clips_24_auto": {
+        "detected_clips": 24,
+        "detection_rate": 1.0,
+        "samples": 24,
+        "accuracy": 0.9167,
+        "macro_f1": 0.9161,
+        "lying_recall": 1.0,
+        "standing_recall": 0.8333,
+        "confusion_matrix": [
+          [
+            12,
+            0
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      },
+      "clips_24_full_frame": {
+        "samples": 24,
+        "accuracy": 0.9167,
+        "macro_f1": 0.9161,
+        "lying_recall": 1.0,
+        "standing_recall": 0.8333,
+        "confusion_matrix": [
+          [
+            12,
+            0
+          ],
+          [
+            2,
+            10
+          ]
+        ]
+      },
+      "negative_non_cow_test": {
+        "tested_images": 4,
+        "false_positive_cows": 0,
+        "passed": true
+      },
+      "real_negative_sheep_horse_barn_test": {
+        "tested_images": 12,
+        "clean_zero_fp": 11,
+        "false_positive_files": [
+          {
+            "file": "negatif_02_koyun.jpg",
+            "cows": 8
+          }
+        ]
+      },
+      "fast_profile_benchmark": {
+        "hamk_test_gt_boxes": {
+          "samples": 1402,
+          "accuracy": 0.9358,
+          "macro_f1": 0.9345,
+          "lying_recall": 0.9934,
+          "standing_recall": 0.8676,
+          "confusion_matrix": [
+            [
+              755,
+              5
+            ],
+            [
+              85,
+              557
+            ]
+          ]
+        },
+        "fresh_97_photos_gt_box": {
+          "samples": 97,
+          "accuracy": 0.9072,
+          "macro_f1": 0.9046,
+          "lying_recall": 0.9455,
+          "standing_recall": 0.8571,
+          "confusion_matrix": [
+            [
+              52,
+              3
+            ],
+            [
+              6,
+              36
+            ]
+          ]
+        },
+        "clips_24_auto": {
+          "samples": 24,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "lying_recall": 1.0,
+          "standing_recall": 1.0,
+          "confusion_matrix": [
+            [
+              12,
+              0
+            ],
+            [
+              0,
+              12
+            ]
+          ]
+        }
+      }
+    }
+  }
+}
