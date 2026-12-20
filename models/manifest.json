@@ -1,18 +1,18 @@
 {
-  "version": "2.3.0",
-  "description": "CattleVision v2.3 — 3-Sınıflı Dedektör (cow/person/other) + 3-Sınıflı Veto Sınıflandırıcılar + IoS Çift-Kutu Bastırma + ByteTrack Re-ID",
-  "trained_at": "2026-12-02T20:26:04+00:00",
+  "version": "2.4.0",
+  "description": "CattleVision v2.4 — Kalabalık Çoklu-İnek Odaklı 3-Sınıflı YOLO11m@800px + Birleşik Grup Kutusu Reddi + 3-Sınıflı Veto Sınıflandırıcılar + ByteTrack Re-ID",
+  "trained_at": "2026-12-20T16:06:16+00:00",
   "detector": {
     "path": "cow_detector.onnx",
-    "input_size": 640,
+    "input_size": 800,
     "cow_class_ids": [
       0
     ],
     "default_confidence": 0.34,
-    "nms_iou": 0.5,
+    "nms_iou": 0.6,
     "nested_ios_threshold": 0.8,
     "confuser_margin": 0.08,
-    "architecture": "yolo11"
+    "architecture": "yolo11m"
   },
   "classifier": {
     "path": "posture_classifier.onnx",
@@ -91,7 +91,7 @@
   "metrics": {
     "detector_val": {
       "architecture": "yolo11",
-      "backbone": "yolo11s",
+      "backbone": "yolo11m",
       "classes": [
         "cow",
         "person",
@@ -101,13 +101,13 @@
         0
       ],
       "onnx_path": "cow_detector.onnx",
-      "input_size": 640,
-      "val_map50_all": 0.7897,
-      "val_map50_cow": 0.912,
-      "val_map50_person": 0.6541,
-      "val_map50_other_animal": 0.8031,
-      "val_precision": 0.7776,
-      "val_recall": 0.7096
+      "input_size": 800,
+      "val_map50_all": 0.7948,
+      "val_map50_cow": 0.9118,
+      "val_map50_person": 0.694,
+      "val_map50_other_animal": 0.7785,
+      "val_precision": 0.7891,
+      "val_recall": 0.7252
     },
     "classifier_val": {
       "barn_f1": 0.986,
@@ -132,14 +132,14 @@
       "balanced_domain_f1": 0.9352
     },
     "independent_benchmark": {
-      "model_version": "2.3.0",
+      "model_version": "2.4.0",
       "active_provider": "DmlExecutionProvider",
       "speed_benchmark_15cow_barn": {
         "provider": "DmlExecutionProvider",
-        "accurate_ms": 75.4,
-        "accurate_fps": 13.3,
-        "fast_ms": 46.8,
-        "fast_fps": 21.3
+        "accurate_ms": 55.9,
+        "accurate_fps": 17.9,
+        "fast_ms": 61.2,
+        "fast_fps": 16.3
       },
       "hamk_test_gt_boxes": {
         "samples": 1402,
@@ -160,20 +160,20 @@
       },
       "hamk_test_auto_end_to_end": {
         "gt_cows": 1402,
-        "detection_recall_iou45": 0.8688,
-        "samples": 1218,
-        "accuracy": 0.9901,
-        "macro_f1": 0.9898,
-        "lying_recall": 0.9972,
-        "standing_recall": 0.9799,
+        "detection_recall_iou45": 0.868,
+        "samples": 1217,
+        "accuracy": 0.9885,
+        "macro_f1": 0.988,
+        "lying_recall": 0.9973,
+        "standing_recall": 0.9754,
         "confusion_matrix": [
           [
-            718,
+            728,
             2
           ],
           [
-            10,
-            488
+            12,
+            475
           ]
         ]
       },
@@ -196,22 +196,22 @@
         "uncertain_count": 2
       },
       "fresh_97_photos_auto": {
-        "target_cow_detected": 89,
-        "detection_rate": 0.9175,
-        "avg_ms_per_photo_both_modes": 129.5,
-        "samples": 89,
-        "accuracy": 0.9888,
-        "macro_f1": 0.9887,
-        "lying_recall": 0.9787,
+        "target_cow_detected": 92,
+        "detection_rate": 0.9485,
+        "avg_ms_per_photo_both_modes": 185.7,
+        "samples": 92,
+        "accuracy": 0.9891,
+        "macro_f1": 0.989,
+        "lying_recall": 0.9808,
         "standing_recall": 1.0,
         "confusion_matrix": [
           [
-            46,
+            51,
             1
           ],
           [
             0,
-            42
+            40
           ]
         ]
       },
@@ -219,14 +219,14 @@
         "detected_clips": 24,
         "detection_rate": 1.0,
         "samples": 24,
-        "accuracy": 0.9167,
-        "macro_f1": 0.9161,
-        "lying_recall": 1.0,
+        "accuracy": 0.875,
+        "macro_f1": 0.8748,
+        "lying_recall": 0.9167,
         "standing_recall": 0.8333,
         "confusion_matrix": [
           [
-            12,
-            0
+            11,
+            1
           ],
           [
             2,
@@ -258,11 +258,19 @@
       },
       "real_negative_sheep_horse_barn_test": {
         "tested_images": 12,
-        "clean_zero_fp": 11,
+        "clean_zero_fp": 9,
         "false_positive_files": [
+          {
+            "file": "negatif_01_koyun.jpg",
+            "cows": 1
+          },
           {
             "file": "negatif_02_koyun.jpg",
             "cows": 8
+          },
+          {
+            "file": "negatif_07_at.jpg",
+            "cows": 2
           }
         ]
       },
@@ -303,14 +311,14 @@
         },
         "clips_24_auto": {
           "samples": 24,
-          "accuracy": 1.0,
-          "macro_f1": 1.0,
-          "lying_recall": 1.0,
+          "accuracy": 0.9583,
+          "macro_f1": 0.9583,
+          "lying_recall": 0.9167,
           "standing_recall": 1.0,
           "confusion_matrix": [
             [
-              12,
-              0
+              11,
+              1
             ],
             [
               0,

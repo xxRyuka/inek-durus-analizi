@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "cattle-vision"
-version = "2.3.0"
+version = "2.4.0"
 description = "Sığır duruş ve davranış analizi için modüler görüntü işleme platformu"
 readme = "README.md"
 requires-python = ">=3.11,<3.14"

@@ -292,13 +292,24 @@ def test_feedback_store_saves_crop_and_jsonl(tmp_path: Path) -> None:
 
 
 def test_nested_ios_duplicate_suppression() -> None:
-    # Büyük inek kutusu + içinde kalan küçük kafa/gövde parçası (IoS=1.0, IoU=0.25) + ayrı komşu inek
+    # 1) Tek inek + içinde kalan küçük kafa/gövde parçası (IoS=1.0, IoU=0.25) + ayrı komşu inek
     full_cow = Detection(BoundingBox(100, 100, 300, 300), 0.85)
     nested_part = Detection(BoundingBox(120, 120, 220, 220), 0.45)
     neighbor_cow = Detection(BoundingBox(280, 110, 480, 310), 0.78)  # Hafif sınır örtüşmesi (~%9)
     kept = YoloOnnxDetector._suppress_nested_duplicates([full_cow, neighbor_cow, nested_part], ios_threshold=0.80)
     assert len(kept) == 2
     assert full_cow in kept and neighbor_cow in kept and nested_part not in kept
+
+    # 2) Birleşik Grup Kutusu Reddi: 2 ayrı ineği kapsayan dev kutunun güveni daha yüksek bile olsa
+    #    dev grup kutusu elenmeli, 2 bireysel inek korunmalı!
+    merged_group = Detection(BoundingBox(100, 100, 420, 300), 0.82)
+    cow_left = Detection(BoundingBox(105, 108, 255, 295), 0.62)
+    cow_right = Detection(BoundingBox(265, 112, 415, 296), 0.54)
+    kept_multi = YoloOnnxDetector._suppress_nested_duplicates(
+        [merged_group, cow_left, cow_right], ios_threshold=0.80
+    )
+    assert len(kept_multi) == 2
+    assert cow_left in kept_multi and cow_right in kept_multi and merged_group not in kept_multi
 
 
 def test_stage2_not_cow_veto_and_watch_zone() -> None:

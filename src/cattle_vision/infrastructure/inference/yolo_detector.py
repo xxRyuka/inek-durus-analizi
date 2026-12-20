@@ -178,9 +178,51 @@ class YoloOnnxDetector:
 
     @staticmethod
     def _suppress_nested_duplicates(detections: list[Detection], ios_threshold: float) -> list[Detection]:
-        """Tek sığır üzerinde oluşan iç içe/kısmi çift kutuları (IoS tabanlı) genel biçimde bastırır."""
+        """İki aşamalı geometrik filtre:
+        1) Birleşik Grup Kutusu Reddi: Büyük bir kutunun içinde 2+ birbirinden ayrı sığır kutusu
+           varsa (toplam alan >= %35), güveni daha yüksek olsa bile dev grup kutusunu siler ve
+           bireysel inekleri korur.
+        2) Tek Sığır Parça Bastırma (IoS): Kalan kutularda tek bir sığırın içinde oluşan küçük
+           baş/gövde parçalarını bastırır.
+        """
+        if len(detections) <= 1:
+            return detections
+
+        # Aşama 1: 2+ ayrı ineği tek kutuda birleştiren dev kapsayıcı kutuları tespit et ve ele
+        composite_drop: set[int] = set()
+        for i, outer in enumerate(detections):
+            outer_area = outer.bbox.area
+            if outer_area <= 0.0:
+                continue
+            inners = [
+                det
+                for j, det in enumerate(detections)
+                if j != i
+                and det.bbox.area <= outer_area * 0.78
+                and det.bbox.ios(outer.bbox) >= 0.72
+            ]
+            if len(inners) < 2:
+                continue
+
+            # İç kutular arasından birbirinden gerçekten ayrı bireyleri seç
+            distinct: list[Detection] = []
+            for cand in sorted(inners, key=lambda d: -d.confidence):
+                if all(
+                    cand.bbox.iou(sel.bbox) < 0.45 and cand.bbox.ios(sel.bbox) < 0.75
+                    for sel in distinct
+                ):
+                    distinct.append(cand)
+
+            if len(distinct) >= 2:
+                covered = sum(d.bbox.area for d in distinct)
+                if covered >= outer_area * 0.35:
+                    composite_drop.add(i)
+
+        remaining = [det for i, det in enumerate(detections) if i not in composite_drop]
+
+        # Aşama 2: Tek sığır üzerinde oluşan iç içe/kısmi çift kutuları (IoS tabanlı) bastır
         kept: list[Detection] = []
-        for cand in detections:
+        for cand in remaining:
             suppressed = False
             for existing in kept:
                 ios = cand.bbox.ios(existing.bbox)

@@ -1,10 +1,11 @@
-"""3-Sınıflı (0: cow, 1: person, 2: other_animal) genel YOLO11s sığır dedektörü eğitir ve ONNX'e aktarır.
+"""v2.4 — Kalabalık Çoklu-İnek Ayrımı Odaklı 3-Sınıflı (0: cow, 1: person, 2: other_animal) YOLO11m @ 800px Dedektör Eğitimi.
 
-Önyargısız ve genel çalışması için:
-- İnsan sınıfı (`1: person`) kesinlikle diğer hayvanlardan ayrı tutulur (1.100+ COCO insan sahnesi + insan+sığır ortak sahneleri).
-- Koyun, at, köpek, kedi, kuş, fil vb. hayvanlar (`2: other_animal`) açıkça ayrı eğitilir.
-- Gürültülü tam-kare fallback kutuları kaldırılarak tek ineğin 2 kutuya bölünmesi önlenir.
-- Üretimde YoloOnnxDetector yalnızca sınıf 0 (`cow`) tespitlerini marj ve IoS kontrolüyle yayınlar.
+v2.3 -> v2.4 temel iyileştirmeler:
+- COCO 2017 `train2017` temiz sığır sahneleri (~1.900+ görüntü, ~8.000+ sıkı bireysel kutu, iscrowd=0) entegre edilir.
+- Çoklu-inek (>=3 sığır) sahneleri ve UniqueData/HAMK kalabalık sürüleri yüksek ağırlıkla eğitilir.
+- 2+ bireysel ineği tek dev kutuda birleştiren kaba/bileşik etiketler eğitim setinden otomatik ayıklanır.
+- Daha güçlü omurga (`YOLO11m`), yüksek çözünürlük (`800×800`), tam ağ ince ayarı (`freeze=0`),
+  `mosaic=1.0` + `copy_paste=0.20`, sıkı kutu cezası (`box=8.5`) ve `36 epoch` kosinüs LR ile RTX 5070'te eğitilir.
 """
 
 from __future__ import annotations
@@ -22,6 +23,9 @@ COCO_PERSON_ID = 0
 COCO_COW_ID = 19
 COCO_OTHER_ANIMAL_IDS = [14, 15, 16, 17, 18, 20, 21, 22, 23]
 
+INPUT_SIZE = 800
+BACKBONE_NAME = "yolo11m"
+
 
 def _box_iou_xyxy(a: list[float], b: list[float]) -> float:
     ix1, iy1 = max(a[0], b[0]), max(a[1], b[1])
@@ -32,6 +36,53 @@ def _box_iou_xyxy(a: list[float], b: list[float]) -> float:
     area_a = max(0.0, a[2] - a[0]) * max(0.0, a[3] - a[1])
     area_b = max(0.0, b[2] - b[0]) * max(0.0, b[3] - b[1])
     return inter / max(1e-9, area_a + area_b - inter)
+
+
+def _box_ios_xyxy(a: list[float], b: list[float]) -> float:
+    ix1, iy1 = max(a[0], b[0]), max(a[1], b[1])
+    ix2, iy2 = min(a[2], b[2]), min(a[3], b[3])
+    inter = max(0.0, ix2 - ix1) * max(0.0, iy2 - iy1)
+    if inter <= 0:
+        return 0.0
+    area_a = max(0.0, a[2] - a[0]) * max(0.0, a[3] - a[1])
+    area_b = max(0.0, b[2] - b[0]) * max(0.0, b[3] - b[1])
+    smaller = min(area_a, area_b)
+    return inter / max(1e-9, smaller)
+
+
+def _box_area(b: list[float]) -> float:
+    return max(0.0, b[2] - b[0]) * max(0.0, b[3] - b[1])
+
+
+def _remove_composite_cow_boxes(labeled: list[tuple[int, list[float]]]) -> list[tuple[int, list[float]]]:
+    """Eğitim etiketlerinde 2+ ayrı bireysel ineği içine alan birleşik grup kutularını temizler."""
+    cow_indices = [i for i, (cid, _) in enumerate(labeled) if cid == 0]
+    if len(cow_indices) < 3:
+        return labeled
+
+    drop: set[int] = set()
+    for i in cow_indices:
+        outer = labeled[i][1]
+        o_area = _box_area(outer)
+        if o_area <= 0:
+            continue
+        inners = [
+            labeled[j][1]
+            for j in cow_indices
+            if j != i and _box_area(labeled[j][1]) <= o_area * 0.78 and _box_ios_xyxy(labeled[j][1], outer) >= 0.75
+        ]
+        if len(inners) < 2:
+            continue
+        distinct: list[list[float]] = []
+        for cand in sorted(inners, key=_box_area, reverse=True):
+            if all(_box_iou_xyxy(cand, sel) < 0.45 for sel in distinct):
+                distinct.append(cand)
+        if len(distinct) >= 2 and sum(_box_area(d) for d in distinct) >= o_area * 0.35:
+            drop.add(i)
+
+    if not drop:
+        return labeled
+    return [item for i, item in enumerate(labeled) if i not in drop]
 
 
 def _to_yolo_line(cls_id: int, box: list[float]) -> str:
@@ -50,15 +101,16 @@ def _write_yolo_sample(
     lbl_dir: Path,
     stem: str,
 ) -> None:
+    cleaned = _remove_composite_cow_boxes(labeled_boxes)
     dst_img = img_dir / f"{stem}.jpg"
     dst_lbl = lbl_dir / f"{stem}.txt"
     if not dst_img.exists():
         shutil.copyfile(src_img, dst_img)
-    lines = [_to_yolo_line(cid, box) for cid, box in labeled_boxes]
+    lines = [_to_yolo_line(cid, box) for cid, box in cleaned]
     dst_lbl.write_text("\n".join(lines) + ("\n" if lines else ""), encoding="utf-8")
 
 
-def _generate_synthetic_negatives(img_dir: Path, lbl_dir: Path, count: int = 50) -> None:
+def _generate_synthetic_negatives(img_dir: Path, lbl_dir: Path, count: int = 40) -> None:
     rng = np.random.default_rng(42)
     for i in range(count):
         stem = f"synth_neg_{i:03d}"
@@ -100,7 +152,7 @@ def _extract_coco_boxes(
     allow_cow: bool,
     allow_person: bool,
     allow_other: bool,
-    conf_cow: float = 0.35,
+    conf_cow: float = 0.32,
     conf_non_cow: float = 0.30,
 ) -> list[tuple[int, list[float]]]:
     h, w = img.shape[:2]
@@ -114,7 +166,15 @@ def _extract_coco_boxes(
     if not query_ids:
         return []
 
-    res = coco_model.predict(img, classes=query_ids, conf=min(conf_cow, conf_non_cow), device=device, verbose=False)[0]
+    res = coco_model.predict(
+        img,
+        classes=query_ids,
+        conf=min(conf_cow, conf_non_cow),
+        iou=0.60,
+        imgsz=INPUT_SIZE,
+        device=device,
+        verbose=False,
+    )[0]
     if res.boxes is None or len(res.boxes) == 0:
         return []
     out: list[tuple[int, list[float]]] = []
@@ -123,7 +183,7 @@ def _extract_coco_boxes(
     confs = res.boxes.conf.cpu().numpy()
     for xyxy, cid, cf in zip(xyxys, clss, confs):
         cand = [float(xyxy[0] / w), float(xyxy[1] / h), float(xyxy[2] / w), float(xyxy[3] / h)]
-        if (cand[2] - cand[0]) < 0.03 or (cand[3] - cand[1]) < 0.03:
+        if (cand[2] - cand[0]) < 0.02 or (cand[3] - cand[1]) < 0.02:
             continue
         if cid == COCO_COW_ID and allow_cow and cf >= conf_cow:
             out.append((0, cand))
@@ -134,6 +194,22 @@ def _extract_coco_boxes(
     return out
 
 
+def _resolve_base_weights(root: Path) -> str:
+    pretrained_dir = root / "data" / "prepared_v2" / "pretrained"
+    pretrained_dir.mkdir(parents=True, exist_ok=True)
+    target = pretrained_dir / f"{BACKBONE_NAME}.pt"
+    if target.is_file():
+        return str(target)
+    # Ultralytics ilk kullanımda ağırlığı indirir; önbellek için pretrained/ içine kopyala
+    print(f"Ön-eğitimli {BACKBONE_NAME}.pt hazırlanıyor (~40 MB)...", flush=True)
+    _ = YOLO(f"{BACKBONE_NAME}.pt")
+    downloaded = Path(f"{BACKBONE_NAME}.pt")
+    if downloaded.is_file():
+        shutil.move(str(downloaded), str(target))
+        return str(target)
+    return f"{BACKBONE_NAME}.pt"
+
+
 def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, base_weights: str) -> Path:
     if yolo_root.exists():
         shutil.rmtree(yolo_root)
@@ -142,13 +218,41 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
         (yolo_root / "labels" / split).mkdir(parents=True, exist_ok=True)
 
     manifest = json.loads(prepared_manifest.read_text(encoding="utf-8"))
-    print(f"COCO önden eğitimli model ({base_weights}) ile 3-sınıflı (cow/person/other_animal) veri seti hazırlanıyor...", flush=True)
+    print(f"COCO önden eğitimli model ({base_weights}) ile v2.4 kalabalık çoklu-inek veri seti hazırlanıyor...", flush=True)
     coco_model = YOLO(base_weights)
     device = 0 if torch.cuda.is_available() else "cpu"
 
     stats: dict[str, int] = {}
 
-    # 1. HAMK ahır kareleri (class 0 = cow — 2x ağırlıkla ahır recall'ı güçlü koru)
+    # 1. COCO 2017 TRAIN temiz sığır sahneleri (~1.900+ görüntü, iscrowd=0 sıkı bireysel kutular!)
+    coco_tr_path = root / "data" / "external" / "coco_train_cows" / "coco_train_cows_manifest.json"
+    if coco_tr_path.is_file():
+        coco_tr = json.loads(coco_tr_path.read_text(encoding="utf-8"))
+        for rec in coco_tr.get("records", []):
+            img_path = Path(rec["image_path"])
+            if not img_path.is_file():
+                continue
+            split = rec["split"]
+            labeled = [(int(b["cls"]), b["box_norm"]) for b in rec.get("boxes", [])]
+            if not any(cid == 0 for cid, _ in labeled):
+                continue
+            cow_n = int(rec.get("cow_count", sum(1 for cid, _ in labeled if cid == 0)))
+            # Kalabalık çoklu-inek (3+ sığır) sahnelerini 2x vurgula!
+            repeats = 2 if (split == "train" and cow_n >= 3) else 1
+            for rep in range(repeats):
+                _write_yolo_sample(
+                    img_path,
+                    labeled,
+                    yolo_root / "images" / split,
+                    yolo_root / "labels" / split,
+                    f"{rec['id']}_r{rep}",
+                )
+                key = f"cocotr_{'crowd' if cow_n >= 3 else 'std'}_{split}"
+                stats[key] = stats.get(key, 0) + 1
+    else:
+        print("UYARI: coco_train_cows_manifest.json bulunamadı; mevcut verilerle devam ediliyor.", flush=True)
+
+    # 2. HAMK kalabalık ahır kareleri (ortalama 12.3 sığır/kare — 2x ağırlık)
     for idx, rec in enumerate(manifest["hamk_frames"]):
         split = rec["split"]
         if split not in ("train", "val"):
@@ -165,29 +269,49 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
             )
             stats[f"hamk_{split}"] = stats.get(f"hamk_{split}", 0) + 1
 
-    # 2. UniqueData çoklu-inek mera görüntüleri (50 görüntü, 1031 gerçek kutu)
+    # 3. UniqueData çoklu-inek sürü görüntüleri (ortalama 20 sığır/kare — 4x ağırlık)
     for rec in manifest.get("uniquedata_frames", []):
         split = rec["split"]
         boxes = [(0, b) for b in rec["boxes_norm"]]
-        repeats = 3 if split == "train" else 1
+        repeats = 4 if split == "train" else 1
         for rep in range(repeats):
-            _write_yolo_sample(Path(rec["image_path"]), boxes, yolo_root / "images" / split, yolo_root / "labels" / split, f"{rec['id']}_r{rep}")
+            _write_yolo_sample(
+                Path(rec["image_path"]),
+                boxes,
+                yolo_root / "images" / split,
+                yolo_root / "labels" / split,
+                f"{rec['id']}_r{rep}",
+            )
             stats[f"ud_{split}"] = stats.get(f"ud_{split}", 0) + 1
 
-    # 3. Wikimedia Commons (GT sığır + aynı karedeki insan/hayvan destek kutuları!)
+    # 4. Wikimedia Commons — Kaba gt_roi birden fazla ineği kapsıyorsa sıkı bireysel kutularla değiştir!
     for rec in manifest["commons_frames"]:
         split = rec["split"]
         img_path = Path(rec["image_path"])
-        labeled: list[tuple[int, list[float]]] = [(0, rec["gt_roi"])]
+        gt_roi = rec["gt_roi"]
         img = cv2.imdecode(np.fromfile(img_path, dtype=np.uint8), cv2.IMREAD_COLOR)
+        labeled: list[tuple[int, list[float]]] = []
         if img is not None:
             extras = _extract_coco_boxes(
-                coco_model, img, device, allow_cow=True, allow_person=True, allow_other=True, conf_cow=0.35, conf_non_cow=0.35
+                coco_model, img, device, allow_cow=True, allow_person=True, allow_other=True, conf_cow=0.30, conf_non_cow=0.35
             )
-            for cid, cand in extras:
-                if all(_box_iou_xyxy(cand, ex[1]) < 0.45 for ex in labeled):
-                    labeled.append((cid, cand))
-        repeats = 3 if split == "train" else 1
+            cow_extras = [b for cid, b in extras if cid == 0]
+            inners_in_gt = [
+                b for b in cow_extras
+                if _box_area(b) <= _box_area(gt_roi) * 0.78 and _box_ios_xyxy(b, gt_roi) >= 0.70
+            ]
+            if len(inners_in_gt) >= 2:
+                # Kaba ROI birden fazla ineği birleştiriyormuş -> bireysel COCO kutularını kullan!
+                labeled = list(extras)
+            else:
+                labeled = [(0, gt_roi)]
+                for cid, cand in extras:
+                    if all(_box_iou_xyxy(cand, ex[1]) < 0.45 for ex in labeled):
+                        labeled.append((cid, cand))
+        else:
+            labeled = [(0, gt_roi)]
+
+        repeats = 2 if split == "train" else 1
         for rep in range(repeats):
             _write_yolo_sample(
                 img_path,
@@ -198,7 +322,7 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
             )
             stats[f"commons_{split}"] = stats.get(f"commons_{split}", 0) + 1
 
-    # 4. Animals-10 ek açık alan sığırları (hem sığır hem yanında varsa insan!)
+    # 5. Animals-10 açık alan sığırları
     for rec in manifest.get("animals10_cows", []):
         split = rec["split"]
         img_path = Path(rec["image_path"])
@@ -206,13 +330,13 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
         if img is None:
             continue
         boxes = _extract_coco_boxes(
-            coco_model, img, device, allow_cow=True, allow_person=True, allow_other=False, conf_cow=0.38, conf_non_cow=0.35
+            coco_model, img, device, allow_cow=True, allow_person=True, allow_other=False, conf_cow=0.36, conf_non_cow=0.35
         )
         if any(cid == 0 for cid, _ in boxes):
             _write_yolo_sample(img_path, boxes, yolo_root / "images" / split, yolo_root / "labels" / split, rec["id"])
             stats[f"a10_cow_{split}"] = stats.get(f"a10_cow_{split}", 0) + 1
 
-    # 5. CattleBehaviours6 üst açı video kareleri — YALNIZCA temiz tespitli kutular (gürültülü tam-kare fallback yok!)
+    # 6. CattleBehaviours6 üst açı video kareleri (temiz kutular)
     for rec in manifest["video_frames"]:
         split = rec["split"]
         img_path = Path(rec["image_path"])
@@ -222,25 +346,32 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
         boxes = _extract_coco_boxes(
             coco_model, img, device, allow_cow=True, allow_person=False, allow_other=False, conf_cow=0.32
         )
-        # Yalnızca tek bütün sığırı kapsayan temiz kutuları al (kısmi kafa/sırt kutularını ekleme!)
-        clean_boxes = [
-            (cid, b) for cid, b in boxes
-            if (b[2] - b[0]) * (b[3] - b[1]) >= 0.22
-        ]
+        clean_boxes = [(cid, b) for cid, b in boxes if _box_area(b) >= 0.14]
         if not clean_boxes:
             continue
         _write_yolo_sample(img_path, clean_boxes, yolo_root / "images" / split, yolo_root / "labels" / split, f"clip_{rec['id']}")
         stats[f"video_{split}"] = stats.get(f"video_{split}", 0) + 1
 
-    # 6. COCO GENEL (1.100+ İNSAN SAHNESİ + SIĞIR+İNSAN ORTAK SAHNELERİ + DİĞER HAYVANLAR + SAF ARKA PLAN!)
+    # 7. COCO val genel (insan + diğer hayvan + arka plan + sığır — negatif oranı dengeli!)
+    person_train_kept = 0
+    bg_train_kept = 0
     for rec in manifest.get("coco_general_frames", []):
         img_path = Path(rec["image_path"])
         if not img_path.is_file():
             continue
         split = rec["split"]
+        bucket = rec.get("bucket", "gen")
+        if split == "train" and bucket == "person":
+            if person_train_kept >= 750:
+                continue
+            person_train_kept += 1
+        elif split == "train" and bucket == "bg":
+            if bg_train_kept >= 200:
+                continue
+            bg_train_kept += 1
+
         labeled = [(int(b["cls"]), b["box_norm"]) for b in rec.get("boxes", [])]
-        # Sığır içeren COCO sahnelerini (özellikle sığır+insan birlikte olanları) 3x vurgula!
-        repeats = 3 if (rec.get("bucket") == "cow" and split == "train") else 1
+        repeats = 2 if (bucket == "cow" and split == "train") else 1
         for rep in range(repeats):
             _write_yolo_sample(
                 img_path,
@@ -249,11 +380,16 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
                 yolo_root / "labels" / split,
                 f"{rec['id']}_r{rep}",
             )
-            stats[f"coco_{rec.get('bucket', 'gen')}_{split}"] = stats.get(f"coco_{rec.get('bucket', 'gen')}_{split}", 0) + 1
+            stats[f"coco_{bucket}_{split}"] = stats.get(f"coco_{bucket}_{split}", 0) + 1
 
-    # 7. Animals-10 KARIŞTIRICI HAYVANLAR (koyun/at/köpek/kedi/tavuk/fil -> 2: other_animal; karede insan varsa 1: person!)
+    # 8. Animals-10 KARIŞTIRICI HAYVANLAR (koyun/at/köpek/kedi/tavuk/fil -> 2: other_animal)
+    confuser_train_kept = 0
     for rec in manifest.get("animals10_confusers", []):
         split = rec["split"]
+        if split == "train":
+            if confuser_train_kept >= 450:
+                continue
+            confuser_train_kept += 1
         img_path = Path(rec["image_path"])
         img = cv2.imdecode(np.fromfile(img_path, dtype=np.uint8), cv2.IMREAD_COLOR)
         if img is None:
@@ -264,7 +400,7 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
         _write_yolo_sample(img_path, boxes, yolo_root / "images" / split, yolo_root / "labels" / split, rec["id"])
         stats[f"confuser_{split}"] = stats.get(f"confuser_{split}", 0) + 1
 
-    # 8. COCO128 (ek insan=1, hayvan=2 ve boş arka plan sahneleri)
+    # 9. COCO128 + sentetik negatifler
     coco128_img = root / "data" / "external" / "coco128" / "images" / "train2017"
     coco128_lbl = root / "data" / "external" / "coco128" / "labels" / "train2017"
     if coco128_img.is_dir():
@@ -289,9 +425,8 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
             _write_yolo_sample(img_p, boxes_c, yolo_root / "images" / split, yolo_root / "labels" / split, f"coco128_{img_p.stem}")
             stats[f"coco128_{split}"] = stats.get(f"coco128_{split}", 0) + 1
 
-    # 9. Sentetik boş ahır / mera / gürültü negatifleri
-    _generate_synthetic_negatives(yolo_root / "images" / "train", yolo_root / "labels" / "train", count=50)
-    _generate_synthetic_negatives(yolo_root / "images" / "val", yolo_root / "labels" / "val", count=15)
+    _generate_synthetic_negatives(yolo_root / "images" / "train", yolo_root / "labels" / "train", count=40)
+    _generate_synthetic_negatives(yolo_root / "images" / "val", yolo_root / "labels" / "val", count=12)
 
     yaml_path = yolo_root / "dataset.yaml"
     yaml_path.write_text(
@@ -304,47 +439,58 @@ def build_yolo_dataset(root: Path, prepared_manifest: Path, yolo_root: Path, bas
         f"  2: other_animal\n",
         encoding="utf-8",
     )
-    print("YOLO v2.3 (3-sınıf: cow / person / other_animal) veri seti hazır:", dict(sorted(stats.items())), flush=True)
+    print("YOLO v2.4 (kalabalık çoklu-inek + 3 sınıf) veri seti hazır:", dict(sorted(stats.items())), flush=True)
     return yaml_path
 
 
 def train_and_export(root: Path, *, rebuild_dataset: bool = False) -> dict:
     prepared = root / "data" / "prepared_v2" / "prepared_manifest.json"
-    yolo_root = root / "data" / "prepared_v2" / "yolo_cow_dataset_v23"
-    local_weights = root / "data" / "prepared_v2" / "pretrained" / "yolo11s.pt"
-    base_weights = str(local_weights) if local_weights.is_file() else "yolo11s.pt"
+    yolo_root = root / "data" / "prepared_v2" / "yolo_cow_dataset_v24"
+    base_weights = _resolve_base_weights(root)
 
     yaml_path = yolo_root / "dataset.yaml"
     if rebuild_dataset or not yaml_path.is_file():
         yaml_path = build_yolo_dataset(root, prepared, yolo_root, base_weights)
     else:
-        print(f"Hazır 3-sınıflı YOLO veri seti kullanılıyor: {yaml_path}", flush=True)
+        print(f"Hazır v2.4 YOLO veri seti kullanılıyor: {yaml_path}", flush=True)
+
     device = 0 if torch.cuda.is_available() else "cpu"
-    print(f"YOLO11s v2.3 (3 sınıf: cow / person / other_animal) eğitimi başlıyor (device={device})...", flush=True)
+    print(
+        f"{BACKBONE_NAME.upper()} v2.4 @ {INPUT_SIZE}px (3 sınıf: cow / person / other_animal) "
+        f"eğitimi başlıyor (device={device})...",
+        flush=True,
+    )
 
     model = YOLO(base_weights)
     results = model.train(
         data=str(yaml_path),
-        epochs=12,
-        imgsz=640,
-        batch=12,
+        epochs=25,
+        imgsz=INPUT_SIZE,
+        batch=8,
         device=device,
-        workers=0,
-        amp=False,
-        freeze=4,
-        lr0=0.002,
-        lrf=0.05,
-        mosaic=0.75,
-        close_mosaic=3,
-        mixup=0.08,
+        workers=4,
+        amp=True,
+        freeze=0,
+        optimizer="AdamW",
+        lr0=0.0012,
+        lrf=0.02,
+        cos_lr=True,
+        warmup_epochs=3.0,
+        box=8.5,
+        cls=0.6,
+        mosaic=1.0,
+        close_mosaic=5,
+        erasing=0.20,
+        mixup=0.05,
+        scale=0.55,
         degrees=8.0,
         fliplr=0.5,
         hsv_h=0.015,
         hsv_s=0.45,
         hsv_v=0.35,
-        patience=5,
+        patience=7,
         project=str(root / "data" / "prepared_v2" / "runs"),
-        name="cow_detector_yolo11s_v23",
+        name=f"cow_detector_{BACKBONE_NAME}_v24",
         exist_ok=True,
         verbose=True,
     )
@@ -354,10 +500,11 @@ def train_and_export(root: Path, *, rebuild_dataset: bool = False) -> dict:
 
     val_metrics = best_model.val(
         data=str(yaml_path),
-        imgsz=640,
+        imgsz=INPUT_SIZE,
+        iou=0.60,
         device=device,
         project=str(root / "data" / "prepared_v2" / "runs"),
-        name="val_yolo11s_v23",
+        name=f"val_{BACKBONE_NAME}_v24",
         exist_ok=True,
         verbose=False,
     )
@@ -374,7 +521,7 @@ def train_and_export(root: Path, *, rebuild_dataset: bool = False) -> dict:
     exported = Path(
         best_model.export(
             format="onnx",
-            imgsz=640,
+            imgsz=INPUT_SIZE,
             opset=17,
             simplify=False,
             dynamic=False,
@@ -387,16 +534,20 @@ def train_and_export(root: Path, *, rebuild_dataset: bool = False) -> dict:
     import onnxruntime as ort
 
     sess = ort.InferenceSession(target_onnx.read_bytes(), providers=["CPUExecutionProvider"])
-    out_shape = sess.run(None, {sess.get_inputs()[0].name: np.zeros((1, 3, 640, 640), dtype=np.float32)})[0].shape
-    print(f"ONNX dedektör (v2.3) doğrulandı: {target_onnx} ({target_onnx.stat().st_size / 1e6:.1f} MB, shape={out_shape})", flush=True)
+    out_shape = sess.run(None, {sess.get_inputs()[0].name: np.zeros((1, 3, INPUT_SIZE, INPUT_SIZE), dtype=np.float32)})[0].shape
+    print(
+        f"ONNX dedektör (v2.4 {BACKBONE_NAME}@{INPUT_SIZE}) doğrulandı: "
+        f"{target_onnx} ({target_onnx.stat().st_size / 1e6:.1f} MB, shape={out_shape})",
+        flush=True,
+    )
 
     summary = {
         "architecture": "yolo11",
-        "backbone": "yolo11s",
+        "backbone": BACKBONE_NAME,
         "classes": ["cow", "person", "other_animal"],
         "cow_class_ids": [0],
         "onnx_path": target_onnx.name,
-        "input_size": 640,
+        "input_size": INPUT_SIZE,
         "val_map50_all": round(float(val_metrics.box.map50), 4),
         "val_map50_cow": round(cow_map50, 4),
         "val_map50_person": round(person_map50, 4),

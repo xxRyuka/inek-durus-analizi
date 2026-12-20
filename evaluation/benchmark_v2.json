@@ -1,12 +1,12 @@
 {
-  "model_version": "2.3.0",
+  "model_version": "2.4.0",
   "active_provider": "DmlExecutionProvider",
   "speed_benchmark_15cow_barn": {
     "provider": "DmlExecutionProvider",
-    "accurate_ms": 75.4,
-    "accurate_fps": 13.3,
-    "fast_ms": 46.8,
-    "fast_fps": 21.3
+    "accurate_ms": 55.9,
+    "accurate_fps": 17.9,
+    "fast_ms": 61.2,
+    "fast_fps": 16.3
   },
   "hamk_test_gt_boxes": {
     "samples": 1402,
@@ -27,20 +27,20 @@
   },
   "hamk_test_auto_end_to_end": {
     "gt_cows": 1402,
-    "detection_recall_iou45": 0.8688,
-    "samples": 1218,
-    "accuracy": 0.9901,
-    "macro_f1": 0.9898,
-    "lying_recall": 0.9972,
-    "standing_recall": 0.9799,
+    "detection_recall_iou45": 0.868,
+    "samples": 1217,
+    "accuracy": 0.9885,
+    "macro_f1": 0.988,
+    "lying_recall": 0.9973,
+    "standing_recall": 0.9754,
     "confusion_matrix": [
       [
-        718,
+        728,
         2
       ],
       [
-        10,
-        488
+        12,
+        475
       ]
     ]
   },
@@ -63,22 +63,22 @@
     "uncertain_count": 2
   },
   "fresh_97_photos_auto": {
-    "target_cow_detected": 89,
-    "detection_rate": 0.9175,
-    "avg_ms_per_photo_both_modes": 129.5,
-    "samples": 89,
-    "accuracy": 0.9888,
-    "macro_f1": 0.9887,
-    "lying_recall": 0.9787,
+    "target_cow_detected": 92,
+    "detection_rate": 0.9485,
+    "avg_ms_per_photo_both_modes": 185.7,
+    "samples": 92,
+    "accuracy": 0.9891,
+    "macro_f1": 0.989,
+    "lying_recall": 0.9808,
     "standing_recall": 1.0,
     "confusion_matrix": [
       [
-        46,
+        51,
         1
       ],
       [
         0,
-        42
+        40
       ]
     ]
   },
@@ -86,14 +86,14 @@
     "detected_clips": 24,
     "detection_rate": 1.0,
     "samples": 24,
-    "accuracy": 0.9167,
-    "macro_f1": 0.9161,
-    "lying_recall": 1.0,
+    "accuracy": 0.875,
+    "macro_f1": 0.8748,
+    "lying_recall": 0.9167,
     "standing_recall": 0.8333,
     "confusion_matrix": [
       [
-        12,
-        0
+        11,
+        1
       ],
       [
         2,
@@ -125,11 +125,19 @@
   },
   "real_negative_sheep_horse_barn_test": {
     "tested_images": 12,
-    "clean_zero_fp": 11,
+    "clean_zero_fp": 9,
     "false_positive_files": [
+      {
+        "file": "negatif_01_koyun.jpg",
+        "cows": 1
+      },
       {
         "file": "negatif_02_koyun.jpg",
         "cows": 8
+      },
+      {
+        "file": "negatif_07_at.jpg",
+        "cows": 2
       }
     ]
   },
@@ -170,14 +178,14 @@
     },
     "clips_24_auto": {
       "samples": 24,
-      "accuracy": 1.0,
-      "macro_f1": 1.0,
-      "lying_recall": 1.0,
+      "accuracy": 0.9583,
+      "macro_f1": 0.9583,
+      "lying_recall": 0.9167,
       "standing_recall": 1.0,
       "confusion_matrix": [
         [
-          12,
-          0
+          11,
+          1
         ],
         [
           0,

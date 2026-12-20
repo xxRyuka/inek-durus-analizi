@@ -1,4 +1,4 @@
-# CattleVision · Sığır Duruş ve Davranış Analizi Platformu (v2.3)
+# CattleVision · Sığır Duruş ve Davranış Analizi Platformu (v2.4)
 
 **CattleVision**, fotoğraf, video ve canlı kamera (Webcam / RTSP IP ahır kamerası / Ahır Video Simülasyonu) akışlarındaki tüm sığırları **otomatik tespit eden**, 3 sınıflı (`cow` / `person` / `other_animal`) dedektör + 3 sınıflı (`Yatıyor` / `Ayakta` / `Sığır Değil` veto) sınıflandırıcı ile yanlış alarmları süzen, **ByteTrack (Onay Kapılı) + Görsel Re-ID** ile takip eden modüler bir görüntü işleme motoru (Python SDK + CLI) ve PySide6 (Qt 6) masaüstü uygulamasıdır.
 
@@ -71,11 +71,11 @@ src/cattle_vision/
 
 ---
 
-## Model Mimarisi (v2.3.0), GPU Hızı ve Bağımsız Test Sonuçları
+## Model Mimarisi (v2.4.0), GPU Hızı ve Bağımsız Test Sonuçları
 
-Tüm eğitim kaynakları açık ve ticari kullanıma uygun lisanslara sahiptir (HAMK CC BY 4.0, CattleBehaviours6 1.762 klip CC BY 4.0, UniqueData 1.031 mera kutusu, COCO 2017 val 1.935 genel insan/hayvan/arka plan sahnesi, Rapidata/Animals-10, COCO128 ve Wikimedia Commons):
+Tüm eğitim kaynakları açık ve ticari kullanıma uygun lisanslara sahiptir (COCO 2017 `train2017` `1.833` temiz `iscrowd=0` sığır sahnesi / `6.075` bireysel kutu, HAMK CC BY 4.0, CattleBehaviours6 1.762 klip CC BY 4.0, UniqueData 1.031 mera kutusu, COCO 2017 val 1.935 genel insan/hayvan/arka plan sahnesi, Rapidata/Animals-10, COCO128 ve Wikimedia Commons):
 
-1. **Dedektör (`models/cow_detector.onnx`, 37,9 MB):** **3-sınıflı (`0: cow`, `1: person`, `2: other_animal`)** YOLO11s (`Sığır val mAP50: %91,2`, `Diğer Hayvan: %80,3`, `İnsan: %65,4`) + karıştırıcı marjı + iç içe çift-kutu bastırma (`IoS >= 0.80`).
+1. **Dedektör (`models/cow_detector.onnx`, 80,5 MB):** **3-sınıflı (`0: cow`, `1: person`, `2: other_animal`)** **`YOLO11m @ 800×800`** (`Sığır val mAP50: %91,2`, `Diğer Hayvan: %77,9`, `İnsan: %69,4`) + karıştırıcı marjı + kalabalık `nms_iou=0.60` + **Birleşik Grup Kutusu Reddi + IoS çift-kutu bastırma**.
 2. **Hassas Profil (`models/posture_classifier.onnx`, 106,2 MB):** **3-sınıflı (`lying`, `standing`, `not_cow`)** + çift çıktılı (`logits` + `768-D` Re-ID embedding) **ImageNet-22k ConvNeXt-Tiny** (`T=0.807`, `not_cow` val F1 `%99,6`).
 3. **Hızlı Profil (`models/posture_fast.onnx`, 15,3 MB):** **3-sınıflı (`lying`, `standing`, `not_cow`)** + çift çıktılı (`logits` + `1280-D` Re-ID embedding) **EfficientNet-B0** (`T=0.787`, `not_cow` val F1 `%98,9`).
 
@@ -83,22 +83,19 @@ Tüm eğitim kaynakları açık ve ticari kullanıma uygun lisanslara sahiptir (
 
 | Profil | Gecikme (`DmlExecutionProvider`) | Kare Hızı |
 | --- | --- | --- |
-| **Hassas (`ConvNeXt-Tiny`, 3-sınıf + Re-ID)** | **`75,4 ms`** | **`13,3 FPS`** |
-| **Hızlı (`EfficientNet-B0`, 3-sınıf + Re-ID)** | **`46,8 ms`** | **`21,3 FPS`** |
+| **Hassas (`YOLO11m@800` + `ConvNeXt-Tiny`)** | **`55,9 ms`** | **`17,9 FPS`** |
+| **Hızlı (`YOLO11m@800` + `EfficientNet-B0`)** | **`61,2 ms`** | **`16,3 FPS`** |
 
 ### Bağımsız Test Setleri ([evaluation/benchmark_v2.json](evaluation/benchmark_v2.json))
 
-| Bağımsız Test Seti | Hızlı Profil (`EfficientNet-B0`, 15 MB) | **Hassas Profil (`ConvNeXt-Tiny`, 106 MB)** |
+| Bağımsız Test Seti | v2.3 (`YOLO11s@640`) | **v2.4 (`YOLO11m@800`)** |
 | --- | --- | --- |
-| **HAMK Ahır Testi (1.402 sığır, GT kutu)** | Doğruluk `%93,6` · F1 `%93,5` | **`%95,9`** · F1 **`%95,9`** |
-| **HAMK Ahır Testi (Tam Otomatik)** | — | Tespit `%86,9` · Doğruluk **`%99,0`** · F1 **`%99,0`** |
-| **97 Yeni Wikimedia Fotoğrafı (GT kutu)** | `%90,7` · Yatıyor `%94,6` | **`%99,0`** (`96/97`) · Ayakta **`%100,0`** |
-| **97 Yeni Wikimedia Fotoğrafı (Tam Otomatik)** | — | Tespit `%91,8` · Doğruluk **`%98,9`** (`88/89`) · Ayakta **`%100,0`** |
-| **24 Yeni Video Klibi (Otomatik)** | **`%100,0` (`24/24`)** | **`%91,7` (`22/24`, Yatıyor `%100`)** |
-| **Sentetik Negatif (4 görsel)** | **Geçti (`0/4` FP)** | **Geçti (`0/4` FP)** |
-| **Gerçek Negatif (At/Koyun/Boş Ahır — 12 foto)** | — | **`11/12` sıfır yanlış alarm** *(tüm atlar ve boş ahır/meralar %100 temiz)* |
-| **45 Test Fotoğrafında İç İçe Çift Kutu (`IoS >= 0.80`)** | — | **`0` çift kutu** *(v2.2'de `21` idi)* |
-| **İnsan + Sığır Videosu (`internet_video_04`)** | — | **`0` insan yanlış alarmı** · `peak: 4 → 1` · `izler: 26 → 5` |
+| **25 Yeni Çoklu-İnek Ahır/Sürü Fotosu** | `72` bireysel sığır | **`149` bireysel sığır (`+%107`)** |
+| **97 Yeni Wikimedia Fotoğrafı (Tam Otomatik)** | Tespit `%91,8` (`89/97`) · Doğruluk `%98,9` | **Tespit `%94,9` (`92/97`) · Doğruluk `%98,9` (Ayakta `%100`)** |
+| **HAMK Ahır Testi (1.402 sığır, Tam Otomatik)** | Tespit `%86,9` · Doğruluk `%99,0` | **Tespit `%86,8` · Doğruluk `%98,9` (Yatıyor `%99,7`)** |
+| **24 Yeni Video Klibi (Otomatik — Hızlı / Hassas)** | `%100,0` / `%91,7` | **`%95,8` / `%87,5` (Tam Kare `%91,7`)** |
+| **Sentetik Negatif (4 görsel)** | Geçti (`0/4` FP) | **Geçti (`0/4` FP)** |
+| **İnsan + Sığır Videosu (`internet_video_04`)** | `0` insan FP · `izler: 5` | **`0` insan FP · `izler: 3`** |
 
 ---
 
